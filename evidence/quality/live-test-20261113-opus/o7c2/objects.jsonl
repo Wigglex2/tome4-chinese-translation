@@ -1,6 +1,0 @@
-{"kind":"talent","name_shown":"危机感知","english":"Danger Sense","where":"巅峰(1) 技能说明（o7c 截图）","method":"debug-ui","result":"issue","screen":"shots/psv-ds-c.png"}
-{"kind":"item","name_shown":"冰冻之 (+15%)恐惧编织的精灵丝绸长袍","english":"dreadwoven elven-silk robe of frost","where":"巅峰(1) 物品栏 悬停+Ctrl比较（装备中：亚麻长袍）","method":"debug-ui","result":"ok","screen":"shots/001605-robecmp-c.png"}
-{"kind":"item","name_shown":"地狱的龙骨元素法杖","english":"infernal dragonbone elemental staff","where":"巅峰(1) 物品栏 悬停+Ctrl比较（装备中：榆木群星法杖）","method":"debug-ui","result":"ok","screen":"shots/001633-stfcmp-c.png"}
-{"kind":"monster","name_shown":"埃兰达","english":"Elandar","where":"巅峰(1) 地图悬停提示（控制台放置）","method":"debug-ui","result":"ok","screen":"shots/001758-boss-c.png"}
-{"kind":"other","name_shown":"角色面板：埃兰达 / 技能页列表","english":"Character Sheet (Elandar) talents tab","where":"巅峰(1) 控制台打开 CharacterSheet.new(M)","method":"debug-ui","result":"ok","screen":"shots/001915-cstal-c.png"}
-{"kind":"talent","name_shown":"奥术重组","english":"Arcane Reconstruction (Elandar)","where":"巅峰(1) 埃兰达角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/001925-taltip-c.png"}

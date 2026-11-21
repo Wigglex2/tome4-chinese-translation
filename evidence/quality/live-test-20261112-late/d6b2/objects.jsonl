@@ -1,4 +1,0 @@
-{"kind":"monster","name_shown":"天谴龙幼仔","english":"scourge drake hatchling","where":"天灾之穴 1 层 地图悬停提示","method":"debug-ui","result":"ok","screen":"shots/d6b2-mon1-tooltip.png"}
-{"kind":"monster","name_shown":"—","english":"luminous horror","where":"console actor enumeration only","method":"console","result":"not_reached","screen":null}
-{"kind":"item","name_shown":"—","english":null,"where":"debug Create Items 未执行","method":"debug-ui","result":"not_reached","screen":null}
-{"kind":"effect","name_shown":"—","english":null,"where":"未触发","method":"debug-ui","result":"not_reached","screen":null}

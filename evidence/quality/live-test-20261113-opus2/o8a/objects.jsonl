@@ -1,9 +1,0 @@
-{"kind":"other","name_shown":"角色面板：埃兰达 攻击页","english":"Character Sheet: Elandar (Attack)","where":"巅峰(1)","method":"debug-ui","result":"ok","screen":"shots/063402-e1atk-c.png"}
-{"kind":"other","name_shown":"角色面板：埃兰达 防御页","english":"Character Sheet: Elandar (Defense)","where":"巅峰(1)","method":"debug-ui","result":"ok","screen":"shots/063406-e1def-c.png"}
-{"kind":"talent","name_shown":"石化皮肤","english":"Stone Skin","where":"巅峰(1) 埃兰达角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/063501-e1stone-t.png"}
-{"kind":"talent","name_shown":"暗影圣诗","english":"Hymn of Shadows","where":"巅峰(1) 埃兰达角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/063539-e1chant-t.png"}
-{"kind":"talent","name_shown":"时间加速","english":"Haste (Increases the caster's global speed)","where":"巅峰(1) 埃兰达角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/063542-e1haste-t.png"}
-{"kind":"monster","name_shown":"艾格尼尔","english":"Argoniel","where":"巅峰(1) 地图悬停","method":"debug-ui","result":"ok","screen":"shots/063610-e2hover-c.png"}
-{"kind":"other","name_shown":"角色面板：艾格尼尔 技能页","english":"Character Sheet: Argoniel (Talents)","where":"巅峰(1)","method":"debug-ui","result":"ok","screen":"shots/063641-e2tal-c.png"}
-{"kind":"talent","name_shown":"无尽灾厄","english":"Endless Woes","where":"巅峰(1) 艾格尼尔角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/063655-e2woe-t.png"}
-{"kind":"talent","name_shown":"毁伤","english":"Ruin","where":"巅峰(1) 艾格尼尔角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/063658-e2ruin-t.png"}

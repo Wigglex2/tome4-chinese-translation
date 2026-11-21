@@ -1,7 +1,0 @@
-{"kind":"monster","name_shown":"议会成员托马克","english":"Council Member Tormak","where":"烟雾宫殿(1)/角色面板 常规+技能页","method":"debug-ui","result":"ok","screen":"shots/004223-cstal-s.png"}
-{"kind":"talent","name_shown":"太阳风","english":"Solar Wind","where":"托马克角色面板 技能页悬停","method":"debug-ui","result":"ok","screen":"shots/tt1-solarwind-c.png"}
-{"kind":"talent","name_shown":"黄昏降临","english":"Crepuscule","where":"托马克角色面板 技能页悬停","method":"debug-ui","result":"ok","screen":"shots/tt2-crep-c.png"}
-{"kind":"talent","name_shown":"强壮体魄","english":"Massive Physique","where":"升级窗口 蒸汽科技/铁匠 悬停","method":"debug-ui","result":"ok","screen":"shots/tt3-smith-c.png"}
-{"kind":"talent","name_shown":"治疗学","english":"Therapeutics","where":"升级窗口 蒸汽科技/化学 悬停（说明面板，含配方列表）","method":"debug-ui","result":"ok","screen":"shots/tt-chem-c.png"}
-{"kind":"talent","name_shown":"铁匠","english":"Smith","where":"升级窗口 蒸汽科技/物理 悬停（说明面板，含配方列表）","method":"debug-ui","result":"ok","screen":"shots/tt-phys-c.png"}
-{"kind":"other","name_shown":"升级窗口（技能树列表）","english":null,"where":"升级窗口（控制台打开 LevelupDialog）","method":"debug-ui","result":"ok","screen":"shots/lvl2-left-c.png"}

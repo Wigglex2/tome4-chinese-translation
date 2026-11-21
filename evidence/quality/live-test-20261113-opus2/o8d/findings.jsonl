@@ -1,1 +1,0 @@
-{"id":"o8d-01","category":"format","severity":"minor","screen":"shots/063547-tink2-status.png","where":"配件制造界面（CreateTinker，控制台打开）→ 配方列表「状态」列","shown":"可制作材质等级(5)（未选中行显示为「可制作材质等§」截断，选中行滚动显示「|作材质等级(5)」）","english":"create tier( %s )","locale":"tome-orcs.lua:8213","issue":"状态列宽仅 20%，中文 9 字+括号超出列宽，未选中行被截断看不到可制作的最高等级数字；英文原文可完整显示。","suggestion":"可制作至%s级（或 可制作(≤%s)）","verified":true}

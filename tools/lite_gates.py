@@ -8,7 +8,8 @@ The full tools/ci-gates.sh (tool unit tests included, about 170 s) runs instead 
   - tools/, tests/ or i18n/ differ from the tree recorded at the last full PASS, or
   - FULL_EVERY batches have passed since the last full PASS, or --full is given.
 
-usage: tools/lite_gates.py BATCH [--full]      writes evidence/lite-review/batches/BATCH/gates.json
+usage: tools/lite_gates.py BATCH [--full]      writes evidence/lite-review/batches/BATCH/gates.json ONLY on full PASS;
+                                               subset runs and failed runs write .artifacts/i18n/lite-review/batches/BATCH/gates.json
        tools/lite_gates.py BATCH --mark        after committing a batch whose full run passed, record HEAD's
                                                tools/tests/i18n trees in full-gates.json
 """
@@ -18,6 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LITE = ROOT / 'evidence/lite-review'
+SCRATCH = ROOT / '.artifacts/i18n/lite-review/batches'
 STATE = LITE / 'full-gates.json'          # last full PASS: batch, commit, trees
 FULL_EVERY = 10
 TRANSLATION_PATHS = (re.compile(r'[^/]+\.lua'), re.compile(r'terminology/[^/]+\.tsv'), re.compile(r'evidence/lite-review/.+'))
@@ -139,9 +141,10 @@ def main():
                               '05-production-shadow-surface-ledger-tests'],
                   'skip_basis': 'tool unit-test groups test tools/ and tests/ code with fixtures; unchanged since the '
                                 'last full PASS recorded in full-gates.json'}
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(record, ensure_ascii=False, indent=1) + '\n')
-    print('GATES', 'PASS' if ok else 'FAIL', record['mode'])
+    target = out if (record['mode'] == 'full' and ok) else (SCRATCH / a.batch / 'gates.json')
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(record, ensure_ascii=False, indent=1) + '\n')
+    print('GATES', 'PASS' if ok else 'FAIL', record['mode'], '->', target.relative_to(ROOT))
     sys.exit(0 if ok else 1)
 
 

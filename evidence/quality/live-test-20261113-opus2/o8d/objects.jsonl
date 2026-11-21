@@ -1,9 +1,0 @@
-{"kind":"other","name_shown":"配件（制造界面列表）","english":"Tinkers","where":"Palace of Fumes 1 / CreateTinker","method":"debug-ui","result":"ok","screen":"shots/063421-tinkhov-c.png"}
-{"kind":"item","name_shown":"精神刺激装置（配方说明）","english":"Mind Stimulator? (tinker recipe)","where":"CreateTinker right pane","method":"debug-ui","result":"ok","screen":"shots/063439-tinkdesc-c.png"}
-{"kind":"other","name_shown":"无法创造 精神刺激装置(1) / 需要2个铁块","english":"Impossible to create %s(%s) / requires %d %s","where":"CreateTinker create popup","method":"debug-ui","result":"ok","screen":"shots/063503-tinkfail-c2.png"}
-{"kind":"item","name_shown":"痛苦压制药剂（配方说明，材质等级勾选框）","english":"Pain Suppressor Salve (recipe)","where":"CreateTinker","method":"debug-ui","result":"issue","screen":"shots/063547-tink2-c.png"}
-{"kind":"item","name_shown":"惊人的痛苦压制药剂 [强度 290]（制作结果，物品栏悬停）","english":"Pain Suppressor Salve tier 5","where":"物品栏 ShowEquipInven","method":"debug-ui","result":"ok","screen":"shots/063703-invhov-c.png"}
-{"kind":"other","name_shown":"配件制造完成：惊人的痛苦压制药剂 [强度 290]（日志）","english":null,"where":"game.log [LOG]","method":"console","result":"ok","screen":null}
-{"kind":"monster","name_shown":"议会成员托马克 角色面板-防御页","english":"Council Member Tormak (Defense tab)","where":"Palace of Fumes 1 / CharacterSheet(M)","method":"debug-ui","result":"ok","screen":"shots/063812-csatk2-combo.png"}
-{"kind":"monster","name_shown":"议会成员托马克 角色面板-攻击页","english":"Council Member Tormak (Attack tab)","where":"Palace of Fumes 1 / CharacterSheet(M)","method":"debug-ui","result":"ok","screen":"shots/063812-csatk2-combo.png"}
-{"kind":"talent","name_shown":"托马克技能页 2 条未看过技能悬停","english":null,"where":"CharacterSheet 技能页","method":"debug-ui","result":"not_reached","screen":"shots/063834-cstal300-lay.png"}

@@ -1,9 +1,0 @@
-{"item":"快捷回复对话的「[离开]」","result":"not_reached","method":"debug-assisted","screen":null,"log":null,"note":"会话预算先触上限，未前往 Mark of the Spellblaze 与大腐化者对话。"}
-{"item":"捕熊陷阱效果说明的「定身」","result":"not_reached","method":"console","screen":null,"log":null,"note":"未触发；需 Rogue 陷阱系技能，本角色（狂战士）无法自然获得。"}
-{"item":"效果类型「其他」（打盹）","result":"not_reached","method":"console","screen":null,"log":null,"note":"未触发。"}
-{"item":"效果子类型「寄生」（凛霜冰魂）","result":"not_reached","method":"console","screen":null,"log":null,"note":"未触发。"}
-{"item":"Embers 压力强化型防斩击作战服效果说明","result":"not_reached","method":"console","screen":null,"log":null,"note":"未触发。"}
-{"item":"物品增伤和减伤行中的「活物」","result":"pass","method":"debug-assisted","screen":"shots/153438-blade2-c.png","log":"#LIGHT_BLUE#物品：#LAST# #FFD700##UID:16465:0#战争领主格纳哥的杀戮之刃#LAST#: #LIGHT_BLUE#[3229] player {INVEN，槽位 2} 位于 (0, 19)","note":"用调试菜单「制造物品」生成神器并放入玩家物品栏（调试菜单到达 + 正常悬停查看）。提示框显示「对特定类型增伤：+20% 活物」与「降低特定来源伤害：+20% 活物」，均为「活物」不是「生命」。Ctrl 比较模式与存读档复查未做。"}
-{"item":"混乱苔藓说明文字","result":"not_reached","method":"natural","screen":null,"log":null,"note":"未覆盖。"}
-{"item":"主城普通 NPC 对话与商店界面","result":"not_reached","method":"debug-assisted","screen":null,"log":null,"note":"未覆盖。"}
-{"item":"存读档回归（悬停复查神器）","result":"not_reached","method":"natural","screen":null,"log":null,"note":"未执行。"}

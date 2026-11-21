@@ -1,1 +1,0 @@
-{"id":"cls07-01","category":"awkward","severity":"minor","screen":"shots/070650-cast2.png","where":"CLS072 心灵杀手 Drem：按 4 施放「念力之握」弹出的选物对话框标题","shown":"念力之握抓握哪件物品？","english":"Telekinetically grasp which item?","locale":"mod-tome.lua:27554","issue":"把副词 Telekinetically 译成技能名「念力之握」，再接「抓握」，语义重复生硬（「念力之握抓握」）；已查证技能名 Telekinetic Grasp＝念力之握。","suggestion":"用念力抓取哪件物品？","verified":true}

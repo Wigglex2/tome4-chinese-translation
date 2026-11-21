@@ -1,8 +1,0 @@
-{"kind":"effect","name_shown":"减速","english":"Slow","where":"沃尔部落1层 右侧效果图标悬停→右下提示框","method":"debug-ui","result":"ok","screen":"shots/063537-eff1b-c.png"}
-{"kind":"effect","name_shown":"眩晕","english":"Dazed","where":"沃尔部落1层 右侧效果图标悬停→右下提示框","method":"debug-ui","result":"ok","screen":"shots/063555-eff2-c.png"}
-{"kind":"effect","name_shown":"魔法光环","english":"Sorcerous Aura (EFF_ZONE_AURA_VOR)","where":"沃尔部落1层 右侧效果图标悬停→右下提示框","method":"debug-ui","result":"ok","screen":"shots/063653-eff3-c.png"}
-{"kind":"monster","name_shown":"部落高阶大地法师沃尔","english":"Vor, Grand Geomancer of the Pride","where":"沃尔部落1层 地图悬停","method":"debug-ui","result":"ok","screen":"shots/063607-vor1-c.png"}
-{"kind":"item","name_shown":"指令水晶球（元素）","english":"Elemental Orb (Orb of Command)","where":"物品栏悬停（调试移入）","method":"debug-ui","result":"ok","screen":"shots/063736-orb-c.png"}
-{"kind":"item","name_shown":"元素王冠 (0 闪避，10 护甲)","english":"Crown of the Elements","where":"物品栏悬停（调试移入）；Ctrl比较无对比面板（头部空）","method":"debug-ui","result":"ok","screen":"shots/063804-crown-c.png"}
-{"kind":"monster","name_shown":"部落高阶大地法师沃尔（角色面板·技能页）","english":"Vor, Grand Geomancer of the Pride","where":"角色面板（控制台打开CharacterSheet）技能[T]页","method":"debug-ui","result":"ok","screen":"shots/063913-cstal-c.png"}
-{"kind":"talent","name_shown":"冰雪风暴","english":"Ice Storm","where":"沃尔角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/063930-tal1-c.png"}

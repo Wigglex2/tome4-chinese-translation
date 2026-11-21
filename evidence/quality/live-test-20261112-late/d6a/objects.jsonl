@@ -1,9 +1,0 @@
-{"kind":"monster","name_shown":"硬壳蜘蛛（蜘蛛族 / 蜘蛛，分级：小怪，等级：35）","english":"chitinous spider (spiderkin)","where":"沃尔部落(1) 观察模式提示","method":"debug-ui","result":"ok","screen":"shots/155533-vor1.png"}
-{"kind":"effect","name_shown":"魔法光环（在硬壳蜘蛛的临时状态效果中列出）","english":"Sorcerous Aura","where":"沃尔部落(1) 怪物提示","method":"debug-ui","result":"ok","screen":"shots/155533-vor1.png"}
-{"kind":"other","name_shown":"地板（距离：1）/ 视线内 / 被照亮区域 / 地板 / 地板","english":"Floor (dist: 1)","where":"沃尔部落(1) 观察模式提示","method":"debug-ui","result":"ok","screen":"shots/155533-vor1.png"}
-{"kind":"other","name_shown":"沃尔部落 (1)","english":"Vor Pride (1)","where":"沃尔部落(1) 右上角区域名","method":"debug-ui","result":"ok","screen":"shots/155533-vor1.png"}
-{"kind":"other","name_shown":"升级：player，等级 1 / 属性：3 / 职业点：2 / 技能树解锁点：0 / 通用点：1","english":"Levelup: player, level 1 / Stats / Class points / Category points / Generic points","where":"升级界面（出生时）","method":"debug-ui","result":"ok","screen":"shots/153730-lu2-z.png"}
-{"kind":"other","name_shown":"角色创建（已解锁：20/20 职业，4/4 种族技能，11/26 其他，0/2 外观）/ 游玩！","english":"Character creation","where":"角色创建界面","method":"debug-ui","result":"ok","screen":"shots/153322-cc1-L.png"}
-{"kind":"other","name_shown":"Tales of Maj'Eyal: Age of Ascendancy 说明段落（英文）","english":"This is the Age of Ascendancy. ...","where":"新游戏→模块说明面板","method":"debug-ui","result":"issue","screen":"shots/153251-ng1-c.png"}
-{"kind":"talent","name_shown":"（未查看：未到达）","english":null,"where":"沃尔部落","method":"debug-ui","result":"not_reached","screen":null}
-{"kind":"item","name_shown":"（未查看：未到达）","english":null,"where":"沃尔部落","method":"debug-ui","result":"not_reached","screen":null}

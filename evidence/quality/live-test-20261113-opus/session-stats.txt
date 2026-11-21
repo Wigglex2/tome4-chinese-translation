@@ -1,9 +1,0 @@
-o7a images=16 image_b64_MB=2.1 toolCalls=61 max_line_MB=0.82 file=90628816-d1fc-4417-8bc2-e42ccbb38eb7.jsonl
-o7b images=18 image_b64_MB=3.1 toolCalls=72 max_line_MB=0.75 file=90e72f04-244a-43c0-96bc-c1922ae24d23.jsonl
-o7c images=9 image_b64_MB=2.1 toolCalls=27 max_line_MB=1.28 file=4fdd91e7-ea71-454a-99a9-98bd39c7f9d0.jsonl
-o7d images=17 image_b64_MB=1.2 toolCalls=62 max_line_MB=0.59 file=42a6a657-a2f8-4d0e-a25b-2c92f3b5e73a.jsonl
-o7c2 images=17 image_b64_MB=2.9 toolCalls=81 max_line_MB=0.85 file=aea26910-8b7e-4e60-a586-1970c2c8b00d.jsonl
-o7a2 images=17 image_b64_MB=3.5 toolCalls=69 max_line_MB=0.92 file=8555d640-cc63-4754-b708-aaecc3ae4f7c.jsonl
-o7b2 images=15 image_b64_MB=2.8 toolCalls=71 max_line_MB=0.94 file=df3dae33-bda1-495a-9bac-037c8a42f6bd.jsonl
-o7d2 images=8 image_b64_MB=1.0 toolCalls=21 max_line_MB=0.56 file=5cebe422-d640-4d02-9b0b-8488df669e09.jsonl
-o7d3 images=14 image_b64_MB=2.3 toolCalls=45 max_line_MB=0.87 file=06e2f77c-4a4b-4c55-88a2-1c7b7ca0b12d.jsonl

@@ -1,4 +1,0 @@
-dk1 images=31 image_b64_MB=9.5 file_MB=9.9 max_line_MB=1.22 toolCalls=109 last=2026-11-11T15:36:57.683Z
-dk2 images=31 image_b64_MB=5.8 file_MB=6.3 max_line_MB=1.15 toolCalls=123 last=2026-11-11T15:37:53.356Z
-dk3 images=25 image_b64_MB=10.8 file_MB=11.4 max_line_MB=2.16 toolCalls=169 last=2026-11-11T15:55:42.154Z
-dk4 images=28 image_b64_MB=7.8 file_MB=8.2 max_line_MB=1.16 toolCalls=108 last=2026-11-11T15:34:40.613Z

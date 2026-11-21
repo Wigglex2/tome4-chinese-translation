@@ -1,4 +1,0 @@
-{"kind":"item","name_shown":"沃瑞钽锁甲 (5 闪避，10 护甲) <惊人的第二皮肤>","english":"voratun mail armour with attached Amazing Second Skin","where":"烟雾宫殿(1)/物品栏 身体栏悬停","method":"debug-ui","result":"ok","screen":"shots/003754-armor-c.png"}
-{"kind":"item","name_shown":"惊人的第二皮肤（已附着，配件槽悬停）","english":"Amazing Second Skin (attached tinker slot)","where":"烟雾宫殿(1)/物品栏 身体栏左侧配件槽悬停","method":"debug-ui","result":"ok","screen":"shots/003811-tslot-c.png"}
-{"kind":"monster","name_shown":null,"english":"Council Member Tormak (character sheet / talents)","where":"烟雾宫殿(1)","method":"debug-ui","result":"not_reached","screen":null}
-{"kind":"talent","name_shown":null,"english":"tinker/crafting talents (1-2)","where":"技能界面","method":"debug-ui","result":"not_reached","screen":null}

@@ -1,4 +1,0 @@
-o8a images=14 image_b64_MB=3.1 toolCalls=36 max_line_MB=0.80 file=d2eb9d23-4806-4b0c-aa46-0069dfade21a.jsonl
-o8b images=17 image_b64_MB=2.4 toolCalls=53 max_line_MB=0.79 file=bd5b484b-e948-47f7-9440-b2d98228f414.jsonl
-o8c images=11 image_b64_MB=1.7 toolCalls=41 max_line_MB=0.71 file=117069c0-a525-4063-9690-bed8171a07c9.jsonl
-o8d images=17 image_b64_MB=3.5 toolCalls=44 max_line_MB=1.06 file=a2e80b1e-dedc-40e7-85df-1e6e4fa34edb.jsonl

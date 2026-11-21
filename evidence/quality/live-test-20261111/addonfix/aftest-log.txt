@@ -1,6 +1,0 @@
-[AFTEST] dozing.type = otber -> 其他
-[AFTEST] rime.subtype = parasitic,cold,necrotic -> 寄生/寒冷/死灵
-[AFTEST] bear.long_desc = 被捕熊陷阱捕获：定身, 减速 (10%), 每回合受到 10.00 物理伤害
-[AFTEST] suit.long_desc = 受到攻击时，战服的马达会迅速将你移开，使你避开这次打击。
-[AFTEST] ring.desc = 类型：首饰/戒指 |  | #YELLOW#当使用或装备时：#LAST# | 对特定类型增伤：#LIGHT_GREEN#+3% #LAST#全部/#LIGHT_GREEN#+5% #LAST#活物/#LIGHT_GREEN#+7% #LAST#非活物 |
-[AFTEST] quick_reply0.answer = [离开]

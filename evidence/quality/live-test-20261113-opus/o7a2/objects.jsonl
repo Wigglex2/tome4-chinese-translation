@@ -1,9 +1,0 @@
-{"kind":"item","name_shown":"强化的屠杀之沃瑞钽匕首 (50-65 伤害，9 护甲穿透)","english":"reinforced voratun dagger of massacre (generated)","where":"沃尔部落(1) 物品栏悬停，对比已装备法杖","method":"debug-ui","result":"ok","screen":"shots/003810-dagcmp-c.png"}
-{"kind":"item","name_shown":"隔热的坚韧之龙皮腰带","english":"insulating drakeskin belt of toughness (generated)","where":"沃尔部落(1) 物品栏悬停（无已装备腰带，无对比项）","method":"debug-ui","result":"ok","screen":"shots/003831-beltcmp-c.png"}
-{"kind":"item","name_shown":"紫黄晶","english":"ametrine","where":"沃尔部落(1) 物品栏默认悬停提示","method":"debug-ui","result":"ok","screen":"shots/003752-inv4.png"}
-{"kind":"monster","name_shown":"冰霜兽人龙战士（角色面板：常规页）","english":"icy orc wyrmic","where":"沃尔部落(1) CharacterSheet.new(entities[4120])","method":"debug-ui","result":"ok","screen":"shots/003916-cs-L.png"}
-{"kind":"monster","name_shown":"冰霜兽人龙战士（角色面板：技能页）","english":"icy orc wyrmic","where":"沃尔部落(1) 角色面板 技能[T]","method":"debug-ui","result":"ok","screen":"shots/004034-cst2-L.png"}
-{"kind":"talent","name_shown":"冰肤术","english":"Icy Skin","where":"冰霜兽人龙战士 角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/004052-icyskin-c.png"}
-{"kind":"talent","name_shown":"兽人狂暴","english":"Orcish Fury","where":"冰霜兽人龙战士 角色面板技能页悬停","method":"debug-ui","result":"ok","screen":"shots/004119-orcfury-c.png"}
-{"kind":"talent","name_shown":"冻结（施放日志）","english":"Freeze","where":"高阶兽人冰霜术士 forceUseTalent 对玩家；仅 game.log [LOG]","method":"console","result":"ok","screen":null}
-{"kind":"effect","name_shown":"冰冻（豁免日志）/法术冲击（未在界面看到）","english":"Frozen / Spellshocked","where":"效果图标悬停未到达；仅 game.log 与 P.tmp","method":"console","result":"not_reached","screen":null}

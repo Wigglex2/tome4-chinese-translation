@@ -1,6 +1,0 @@
-{"kind":"item","name_shown":"脊笼 (5 闪避，8 护甲)","english":"Spinal Cage","where":"天灾之穴1 物品栏悬停","method":"debug-ui","result":"ok","screen":"shots/003815-hov-spinal-c.png"}
-{"kind":"item","name_shown":"利牙项环","english":"Fanged Collar","where":"天灾之穴1 物品栏悬停","method":"debug-ui","result":"issue","screen":"shots/003847-hov-collar-t.png"}
-{"kind":"item","name_shown":"脊笼（Ctrl 比较）","english":"Spinal Cage","where":"天灾之穴1 物品栏 Ctrl 比较","method":"debug-ui","result":"ok","screen":"shots/003937-cmp2-c.png"}
-{"kind":"talent","name_shown":"黑暗低语","english":"Dark Whispers","where":"天灾之穴1 快捷栏悬停","method":"debug-ui","result":"ok","screen":"shots/hk1-c.png"}
-{"kind":"talent","name_shown":"惊骇幻象","english":"Hideous Visions","where":"天灾之穴1 快捷栏悬停","method":"debug-ui","result":"ok","screen":"shots/hk2-c.png"}
-{"kind":"item","name_shown":"熵之魔杖 (1/1)","english":"Rod of Entropy","where":"天灾之穴1 物品栏悬停","method":"debug-ui","result":"ok","screen":"shots/004001-hov-rod-c.png"}

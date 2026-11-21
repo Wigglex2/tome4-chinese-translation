@@ -16,11 +16,8 @@ while :; do
   [ -f "$S/input.json" ] || S=evidence/lite-review/batches/$B
   nl=$(python3 -c "import json;print(len(json.load(open('$S/input.json')).get('lanes','AB')))")
   [ "$na" = "$nl" ] || { echo "NEEDS-ADJUDICATION $B"; grep -v '^{"tool"' $L | cut -c1-1500 | tail -8; exit 2; }
-  D=evidence/lite-review/batches/$B
-  mkdir -p "$D"
   n=$(python3 -c "import json;print(len(json.load(open('$S/input.json'))['entries']))")
   secs=$(python3 -c "import json;print(', '.join(json.load(open('$S/input.json'))['sections']))" 2>/dev/null || true)
-  echo '{"confirmed": [], "advisory": [], "rejected": [], "notes": "A and B returned no ISSUE."}' > $D/decision.json
   python3 -B tools/lite_review.py record $B || exit 1
   LEFT=$((LEFT-1)); NB=$(printf '%04d' $((10#$B+1)))
   [ $LEFT -gt 0 ] && NEXT=$NB || NEXT=

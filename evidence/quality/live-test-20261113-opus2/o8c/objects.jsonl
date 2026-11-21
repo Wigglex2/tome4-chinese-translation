@@ -1,6 +1,0 @@
-{"kind":"talent","name_shown":"失智冲击","english":"Sanity Warp","where":"天灾之穴1层/升级窗口悬停","method":"debug-ui","result":"ok","screen":"shots/063412-sw-hover-c2.png"}
-{"kind":"talent","name_shown":"心灵尖啸","english":"Cacophony","where":"天灾之穴1层/升级窗口悬停","method":"debug-ui","result":"ok","screen":"shots/063450-caco-hover-c.png"}
-{"kind":"talent","name_shown":"心灵尖啸（快捷栏悬停）","english":"Cacophony","where":"天灾之穴1层/快捷栏槽1悬停","method":"debug-ui","result":"ok","screen":"shots/063648-hk1-c.png"}
-{"kind":"talent","name_shown":"火焰充能（快捷栏悬停）","english":"Fire Infusion","where":"天灾之穴1层/快捷栏槽2悬停","method":"debug-ui","result":"ok","screen":"shots/063535-hk-hover-c2.png"}
-{"kind":"other","name_shown":"疯狂值资源栏 60% (18% 混沌度)","english":"%d%% (%d%% chaotic)","where":"天灾之穴1层/左上资源栏（P.insanity=60）","method":"debug-ui","result":"ok","screen":"shots/063715-res-c.png"}
-{"kind":"other","name_shown":"疯狂值（资源栏悬停提示）","english":"Insanity / Your mental insanity...","where":"天灾之穴1层/资源栏悬停","method":"debug-ui","result":"ok","screen":"shots/063728-inshover-c.png"}

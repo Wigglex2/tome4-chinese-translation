@@ -1,1 +1,0 @@
-{"confirmed": [], "rejected": [], "notes": "A (claude-opus-5-5) and B (codex gpt-6.1-sol) both OK for ab7b4bdb63c5, covering the upstream-key translation against its actual arguments (getDamageInc) and the add-on dedicated display key (3580885) English/Chinese against action; lane logs show both read context.json, the add-on files at 3580885 and sawmaiming.lua."}

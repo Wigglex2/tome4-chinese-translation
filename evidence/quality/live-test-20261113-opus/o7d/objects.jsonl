@@ -1,7 +1,0 @@
-{"kind":"item","name_shown":"惊人的第二皮肤","english":"amazing second skin","where":"烟雾宫殿(1)/物品栏悬停","method":"debug-ui","result":"ok","screen":"shots/000727-tip-e-c.png"}
-{"kind":"item","name_shown":"沃瑞钽火箭靴","english":"voratun rocket boots","where":"烟雾宫殿(1)/物品栏悬停","method":"debug-ui","result":"ok","screen":"shots/000729-tip-f-c2.png"}
-{"kind":"item","name_shown":"沃瑞钽电力反击装置","english":"voratun galvanic retributor","where":"烟雾宫殿(1)/物品栏悬停","method":"debug-ui","result":"ok","screen":"shots/000731-tip-g-c2.png"}
-{"kind":"other","name_shown":"安装到物品 对话框：你没有可供安装它的已装备物品。","english":null,"where":"烟雾宫殿(1)/物品栏/沃瑞钽电力反击装置→安装到物品","method":"debug-ui","result":"ok","screen":"shots/000801-attach-s.jpg"}
-{"kind":"item","name_shown":"库洛塔的龙鳞甲＋惊人的第二皮肤（装备提示中的配件行）","english":"Kroltar's Scales + amazing second skin","where":"烟雾宫殿(1)/物品栏装备人偶身体栏","method":"console","result":"not_reached","screen":null}
-{"kind":"monster","name_shown":"议会成员托马克(男性)","english":"Council Member Tormak","where":"烟雾宫殿(1)/地图悬停","method":"debug-ui","result":"ok","screen":"shots/combo1.jpg"}
-{"kind":"talent","name_shown":"工匠/配件技能说明","english":null,"where":"技能界面","method":"debug-ui","result":"not_reached","screen":null}

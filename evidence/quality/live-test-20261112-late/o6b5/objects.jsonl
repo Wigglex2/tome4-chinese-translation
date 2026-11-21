@@ -1,7 +1,0 @@
-{"kind":"item","name_shown":"金枪","english":"Golden Gun","where":"烟雾宫殿/物品栏悬停","method":"debug-ui","result":"ok","screen":"shots/160601-gun-l.png"}
-{"kind":"item","name_shown":"金枪（Ctrl比较）","english":"Golden Gun","where":"烟雾宫殿/物品栏Ctrl比较","method":"debug-ui","result":"ok","screen":"shots/160638-gunc-c2.png"}
-{"kind":"item","name_shown":"飞行背包","english":"Jetpack","where":"烟雾宫殿/物品栏悬停+Ctrl比较","method":"debug-ui","result":"issue","screen":"shots/160703-jetc-l.png"}
-{"kind":"item","name_shown":"医疗急救背心","english":"Medical Urgency Vest","where":"烟雾宫殿/物品栏悬停+Ctrl比较","method":"debug-ui","result":"ok","screen":"shots/160727-vestc-l.png"}
-{"kind":"item","name_shown":"便携式自动材料提取仪","english":"Automated Portable Extractor","where":"烟雾宫殿/物品栏悬停","method":"debug-ui","result":"issue","screen":"shots/160743-tk218-l.png"}
-{"kind":"item","name_shown":"洞穴炸弹","english":null,"where":"烟雾宫殿/物品栏悬停","method":"debug-ui","result":"ok","screen":"shots/160745-tk193-l.png"}
-{"kind":"item","name_shown":"铁质蒸汽枪（已装备）","english":"iron steamgun","where":"烟雾宫殿/物品栏人偶悬停","method":"debug-ui","result":"ok","screen":"shots/160807-mh-l.png"}
