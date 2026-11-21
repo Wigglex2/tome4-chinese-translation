@@ -1,7 +1,0 @@
-已按 FIX-1 逐字修改 target745；其余9条（含732）及范围外字节未变，逆向还原与 preimage 完全一致。
-
-固定源码确认显示值与实际削减使用不同技能参数；物理伤害仍受物理强度加成。
-
-strict lint：30308条，0错误、0警告；`git diff --check` 通过。无未决项，未 stage/commit、未创建 child。
-
-[完整报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-011-fix1-report.json)

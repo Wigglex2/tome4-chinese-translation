@@ -1,6 +1,0 @@
-{
-  "reason": "Host prepared default gpt-6-astra/xhigh/auto, then selected live MainReviewerSol gpt-5.6-sol/medium/auto-review. Profile guard rejected before any create. Preserve original prepared journal and wire response; prepare explicit matching runtime in new journal with unchanged frozen inputs.",
-  "external_create_occurred": false,
-  "superseded_journal": ".artifacts/i18n/continuation-20260922/review250-surface-children.json",
-  "replacement_journal": ".artifacts/i18n/continuation-20260922/review250-surface-children-sol.json"
-}

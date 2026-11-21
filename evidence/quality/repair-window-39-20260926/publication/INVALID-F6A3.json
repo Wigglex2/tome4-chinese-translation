@@ -1,9 +1,0 @@
-{
- "dispatch_id": "f6a3",
- "reason": "truncated/garbled result: first JSON object held 2 of 27 verdicts with a truncated key (38e3195b), followed by prose \"Correction — full ordered output follows:\" and a second object with empty verdicts; contextual_result_check.strict_json_bytes rejected (leading or trailing bytes) before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w39-20260926/raw-f6a3.txt",
- "raw_output_sha256": "733bca0646fe735a593781fddb2e71c458c24025b08e820e42bfccab5295d94b",
- "boundary": "8 native calls read-only (own envelope, v2 contract, anchored Orcs files); no repository writes",
- "status": "rejected; no review record published; fresh retry f6a4 (same role/purpose/workspace/lineage, FINAL_REVIEW cycle 6 attempt 4)",
- "host_note": "No verdict from this invalid output is adopted. Invalid attempts do not consume max_cycles."
-}

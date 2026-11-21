@@ -1,3 +1,0 @@
-第010包10条target/10个原confirmed claim完成。初始REVIEW9OK/1ISSUE确认念动伤害还需灵巧代替敏捷；宿主依据固定timedEffects/Actor.act撤回仅凭stored dur1推断急射移速1回合，恢复两回合文本并精确说明各目标行动重置额外回合。两项合并FIX-1。全量RE_REVIEW新增弓箭手技能获得时序问题，因未改动revision前轮OK/后轮ISSUE按AGENTS暂停；用户明确“同意”源码支持的单句提案与继续，USER-DECISION保留。fresh FIX-2仅修改该句，明确召唤时已掌握技能，等级取决于召唤时召唤者等级。随后全量RE_REVIEW及FINAL均10OK。共7个child全部确认归档；全部原始review/暂停记录保留，未复用结束child。
-
-固定core commit624a67329fe2ad440c5b344785a9c73fcf22ae63源码hash、精确摘录及数值消费者由宿主核验；当前包无DLC机制输入。保留实际反馈衰减/整体速度/临时效果固定Lua探针。LuaJIT全部非target字段、整包target范围外逐字节、各FIX逆向字节、placeholder/markup/newline/tab以及strict proposal通过。最终候选strict lint30308条0错误0警告、运行键冲突0/分类A1711 B0 C0、strictcoreaddon完整、真实DLC publish dry-run applied=false、claims及空白检查均通过。终审候选与门禁文件hash一致。无外部发布写入。

@@ -1,4 +1,0 @@
-{"schema":"host-rejection/1","key":"batch-8ea05b9d242eb9c5592b-contextual-000|full-000","provider":"grok","model":"grok-4.6",
- "reason":"Grok native-export parser (656b62e) fails on real session logs in >=5 ways; output cannot be harvested with validated provenance",
- "facts":["metadata.provider=acp","real event vocabulary","turn_started not at index 0","reasoning records lack content","user content is a list and prompt is split across user records"],
- "action":"abandon; re-dispatch contextual with codex/gpt-6-astra"}

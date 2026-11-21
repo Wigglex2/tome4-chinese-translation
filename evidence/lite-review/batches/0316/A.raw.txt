@@ -1,1 +1,0 @@
-{"batch":"0316","lane":"A","verdicts":[{"id":"991218ef2817","verdict":"OK"}]}

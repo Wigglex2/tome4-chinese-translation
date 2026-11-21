@@ -1,9 +1,0 @@
-{
-  "phase": "generate-adjudication",
-  "cause": "host decisions assembled before close_contextual populated contextual-raw; surface6 present but contextual4 absent",
-  "classification": "confirmed bounded input-assembly error; not translation or independent reviewer defect",
-  "correction": "reassembled from both closed raw streams with explicit 6+4 count; preserved failed frozen input and logs",
-  "complete_spec_sha256": "befd334d0a58242a97794e18d79c4b9365d2055b9b1ecbca18b4962e71441898",
-  "prior_import_succeeded": true,
-  "adjudicate_or_prepare_evidence_ran": false
-}

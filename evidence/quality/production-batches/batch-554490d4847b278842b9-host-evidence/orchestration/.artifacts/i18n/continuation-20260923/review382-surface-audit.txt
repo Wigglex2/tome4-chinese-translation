@@ -1,2 +1,0 @@
-== full-000 1 5ffbd2f8ce4adb4b2f0124b80c27366c9f3a30bfd6eeb584aaca6d2bb8bb11bb
-    "text(await tools.exec_command({cmd:\"cat docs/paseo-translation-surface-screen-v1-contract.md\",\"max_output_tokens\":20000}));text(await tools.exec_command({cmd:\"cat .ai/task/batch-554490d4847b278842b9/SURFACE-SCREEN-ENVELOPE-full-000.json\",\"max_output_tokens\":24000}));\n"

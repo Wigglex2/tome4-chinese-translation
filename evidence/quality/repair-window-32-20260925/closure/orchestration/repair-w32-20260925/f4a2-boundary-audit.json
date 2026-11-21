@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 21,
-  "observed": "v2 contract and own frozen envelope (cat/python3 json reads; /tmp/env_dump.txt and /tmp/show.py scratch writes, user-authorized 2026-09-25), then bounded sha256sum/sed/grep of named files under the Cults checkout /workspace/tome4-dlcs/cults (chronophage, misc, friend-of-the-worm, calamity, timed_effects, scourge-drake) with one ls of that checkout root; final call prints the JSON; no /workspace scan, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no repository writes"
-}

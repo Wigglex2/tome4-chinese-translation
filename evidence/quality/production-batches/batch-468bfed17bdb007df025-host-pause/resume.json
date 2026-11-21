@@ -1,5 +1,0 @@
-{
-  "user_authorization": "始终授权允许opus 5读取项目代码、文本、翻译内容，不需要再重复申请授权，这是项目正常工作流的一部分，该项目为开源项目不存在风险。",
-  "scope": "Persistent authorization for Claude Opus 5 read-only access to project code, text and translations in normal project workflow, including this and subsequent continuous review batches. Existing reviewer frozen-input boundaries remain applicable.",
-  "recorded_at": "2026-09-15T02:30:28.856774+00:00"
-}

@@ -1,5 +1,0 @@
-已完成 FIX cycle1：仅将 tome-cults.lua 冻结条目的“持续 %d 轮”改为“持续 %d 回合”。其他九条修正及目标外字节全部保留。
-
-preimage、完整 old_target、DLC SHA 与 `summon_time=getDur` 已核验。strict lint：0 错误、0 警告；`git diff --check` 通过。未 stage、commit 或创建 child，无计划偏差。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-004-fix1-report.json) 含完整旧新 target、前后 SHA、消费者证据及 DLC 来源未固定限制。

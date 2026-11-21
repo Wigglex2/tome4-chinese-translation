@@ -1,1 +1,0 @@
-{"contract":"translation_contextual_v2","candidate_identity":"b9979fa159b303d5dbc6b4546757a33d5e89016dad8fa869822efd32d9dd8387","verdicts":[{"revision_key":"43b06837b6b9407b245c97ee88339b209ddf8fe119fafff9548b7305a0236024","verdict":"ISSUE","observation":"原文“charges”表示可用充能次数，译为“叠加次数”将资源消耗机制误述为效果叠层。"}]}

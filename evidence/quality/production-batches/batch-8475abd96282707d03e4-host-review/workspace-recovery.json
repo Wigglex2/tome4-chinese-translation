@@ -1,8 +1,0 @@
-{
-  "failed_operation": "pre-dispatch CLI workspace lookup",
-  "error": "DAEMON_NOT_RUNNING / Transport closed 1006",
-  "children_created_before_failure": false,
-  "resolution": "Fresh MCP unique cwd workspace capture; TOME_PASEO_WORKSPACE=wks_420314270844170b used for stage and successful dispatch preparation",
-  "transport": "mcp",
-  "no_child_hang_claim": true
-}

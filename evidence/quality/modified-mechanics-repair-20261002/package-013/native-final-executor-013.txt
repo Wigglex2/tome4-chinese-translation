@@ -1,7 +1,0 @@
-已修改两个允许的 Lua 文件，共 9 条 target；32 个占位符及范围外字节核验通过。
-
-UPSTREAM026 保留原文、标为待裁决：DLC 虽计算减伤，固定 core 消费者却在结算后忽略其返回值，无法确认实际减伤。
-
-strict lint：0 错误、0 警告；`git diff --check` 通过。未 stage／commit，未创建 child。
-
-[完整执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-013-report.json)

@@ -1,9 +1,0 @@
-已在 `tome-cults.lua`、`tome-orcs.lua` 修复冻结的 10 条 target。
-
-- 33 个源码锚点 SHA 全部匹配；DLC 来源未固定已记录。
-- 其余字节及全部非 target 字段保持一致，前序修正保留。
-- strict lint：30308 条，0 错误、0 警告。
-- `git diff --check` 通过；运行键差异冲突为 0。
-- 无范围内未解决项；未 stage/commit，未创建 child。
-
-完整旧新译文、调用证据和核验结果见[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-004-report.json)。后续 proposal、构建和独立复审由 ORCHESTRATOR 执行。

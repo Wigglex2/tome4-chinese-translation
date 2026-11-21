@@ -1,7 +1,0 @@
-已修正 `tome-orcs.lua` 中本包 10 条 target，覆盖 10 个 confirmed claim；全部非 target 字段及范围外字节保持不变，此前各包修正已保留。
-
-验证通过：strict lint、10/10 strict proposal、6 组消费者边界探针、运行键分类、字节逆向证明及 `git diff --check`。
-
-固定 core commit 与冻结源码 SHA 已核对；DLC 来源版本仍未固定，报告已如实标注。未 stage/commit、未创建 child。
-
-完整成果：[executor-017-report.json](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-017-report.json)。

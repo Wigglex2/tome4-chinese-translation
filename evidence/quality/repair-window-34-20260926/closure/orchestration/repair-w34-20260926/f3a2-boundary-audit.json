@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 22,
-  "observed": "reads of its own frozen envelope, the v2 contract, Cults source under /workspace/tome4-dlcs/cults and the pinned main-game commit 624a673 via git show (22 native calls); /tmp scratch exports of its own envelope (authorized 2026-09-25); no repository write"
-}

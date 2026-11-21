@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "read its own envelope, the v2 contract, its own spilled tool-result file, and anchored Orcs talent files under /workspace/tome4-dlcs/orcs/tome-orcs (sha256sum, sed ranges, grep inside the checkout) in 12 calls; no writes, no terminals"
-}

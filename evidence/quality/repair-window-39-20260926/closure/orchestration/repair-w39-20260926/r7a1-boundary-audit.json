@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r7a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "12 native calls read-only (own envelope, v2 contract, anchored Orcs files steam/other.lua and steam/physics.lua); no repository writes"
-}

@@ -1,1 +1,0 @@
-{"batch":"0334","lane":"A","verdicts":[{"id":"6e728a9e9457","verdict":"OK"},{"id":"ecbf2431e272","verdict":"OK"},{"id":"698f19798ea0","verdict":"OK"}]}

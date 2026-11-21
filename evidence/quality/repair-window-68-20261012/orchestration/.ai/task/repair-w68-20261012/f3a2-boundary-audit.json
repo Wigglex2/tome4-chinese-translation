@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 18,
-  "observed": "18 native calls: read contract and frozen envelope; git show of pinned 624a673 (the flagged \"rm \" is a substring of \"Storm \" in a read-only git show/sed command); read Orcs source under /workspace/tome4-dlcs/orcs (one probe of a non-existent path); wrote scratch /tmp/f3a2.txt and /tmp/f3a2-out.json (allowed by user 2026-09-25). No repository writes."
-}

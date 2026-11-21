@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "12 native calls: read own envelope (python3 heredocs json.load only), the v2 contract, its own Claude tool-results spill file, and Cults source (ls of the checkout root, entropy/void/doom/rift.lua via sed -n/grep) under /workspace/tome4-dlcs/cults; no writes, no other task/review reads"
-}

@@ -1,4 +1,0 @@
-== full-000 1 aea3b5a243a4e2770c6d9f04d917cec0e1b244201104f33f870fb9350e15d8cf
-    "text(await tools.exec_command({cmd:\"cat docs/paseo-translation-surface-screen-v1-contract.md\",\"max_output_tokens\":20000}));text(await tools.exec_command({cmd:\"cat .ai/task/batch-0009fb571152fc15b9a2-surface-000/SURFACE-SCREEN-ENVELOPE-full-000.json\",\"max_output_tokens\":25000}));\n"
-== full-001 1 f395a849f3e977f7e22e6b4d9e87fbc2007014d98de27e10aa2c422d47299036
-    "text(await tools.exec_command({cmd:\"cat docs/paseo-translation-surface-screen-v1-contract.md\",\"max_output_tokens\":20000}));text(await tools.exec_command({cmd:\"cat .ai/task/batch-0009fb571152fc15b9a2-surface-001/SURFACE-SCREEN-ENVELOPE-full-001.json\",\"max_output_tokens\":24000}));\n"

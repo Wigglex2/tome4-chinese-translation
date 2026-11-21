@@ -1,1 +1,0 @@
-{"contract":"translation_contextual_v2","candidate_identity":"5ad7d6d089b9a8099b292a5f7ff4d8d5e77f3fd8ccd8c7d3f078cda7fdfd3d90","verdicts":[{"revision_key":"d702568f2cc884aa7ab656ac9c5720ca671b30ee997fe87982df455cf10f09c6","verdict":"ISSUE","observation":"目标距离与伤害的占位符次序颠倒：源码 tformat 的第 3、4 个参数依次为枯萎伤害和射程，译文却先出现射程的 %d、再出现伤害的 %0.2f，会把伤害值显示为距离，并把射程显示为伤害。"}]}

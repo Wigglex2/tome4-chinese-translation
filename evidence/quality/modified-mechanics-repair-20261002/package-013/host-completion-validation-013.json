@@ -1,8 +1,0 @@
-{
-  "exact_edits": 2,
-  "reverse_bytes_verified": true,
-  "source_files_verified": 6,
-  "tool_calls_audited": 17,
-  "tool_boundary": "writes confined to two authorized targets and own report/tmp; attempted absent DLC paths under core did not read core implementation; actual core source read through fixed git show",
-  "lint_failure": "confirmed ASCII separator missing in host-prescribed target, bounded correction authorized"
-}

@@ -1,7 +1,0 @@
-{
-  "dispatch_id": "re-review-1-a1",
-  "reason": "Read-boundary violation: native Bash searched evidence/quality/production-batches/*source-workset.json, not referenced by envelope. Strict JSON retained but not accepted.",
-  "native_audit": ".artifacts/i18n/modified-mechanics-repair-20261002/package-003/tool-audit-re-review-1-a1.json",
-  "raw_retained": ".ai/reviews/mmrfix-20261002-003/raw-re-review-1-a1.txt",
-  "accepted": false
-}

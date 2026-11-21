@@ -1,5 +1,0 @@
-已修正 tome-orcs.lua 中指定的 2 条 target，二者完全一致。
-
-固定 core 与 DLC SHA 核验、LuaJIT 消费者探针、字节逆向证明均通过；strict lint 为 0 错误、0 警告，`git diff --check` 通过。范围外字节及此前修正保留；未 stage、commit 或创建 child。
-
-DLC 来源／版本仍未固定，无其他未决项。完整成果见[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-014-companion-report.json)。

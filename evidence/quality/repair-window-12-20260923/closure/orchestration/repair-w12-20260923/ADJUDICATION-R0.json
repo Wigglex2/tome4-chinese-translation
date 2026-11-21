@@ -1,9 +1,0 @@
-{
-  "cycle": 0,
-  "stage": "REVIEW",
-  "raw_ok_count": 3,
-  "raw_issue_count": 0,
-  "decision": "no_fix_cycle_proceed_to_FINAL_REVIEW(1)",
-  "findings": [],
-  "recorded_at": "2026-09-23T10:24:56.716297+00:00"
-}

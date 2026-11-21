@@ -1,5 +1,0 @@
-已完成 FIX cycle2：仅将 `mod-tome.lua` 的冻结 Stalk target 按 `new_target` 逐字替换，补回猎物限定并统一“层”计数；其余 9 条及目标外全部字节不变。
-
-preimage、固定源码 SHA 和 Combat.lua 421–425 消费者核验通过。strict lint：30308 条，0 errors、0 warnings；`git diff --check` 通过。未 stage、commit 或创建 child，无计划偏差或未解决问题。
-
-前后 SHA、旧新 target、源码证据及检查结果已写入[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-003-fix2-report.json)。

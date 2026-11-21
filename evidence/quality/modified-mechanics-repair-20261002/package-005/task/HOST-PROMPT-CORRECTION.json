@@ -1,8 +1,0 @@
-{
-  "dispatch_id": "review-0-a2",
-  "actual_prompt_bytes": 920,
-  "limit": 800,
-  "cause": "Host appended operational constraints after build_contextual_prompt validation, invalidating canonical three-line prompt and byte limit",
-  "corrective_action": "Restore canonical builder, do not rewrite prior params/envelopes/raw; exclude a2; wait natural terminal and archive before fresh a3",
-  "recorded_at": "2026-10-02T10:12:40.606527+00:00"
-}

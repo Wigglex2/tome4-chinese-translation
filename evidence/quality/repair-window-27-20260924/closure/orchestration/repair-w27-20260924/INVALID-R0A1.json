@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "reason": "frozen envelope fixed_source_identity had noncanonical mixed form; contextual_result_check rejected before result acceptance",
-  "raw_output_path": ".ai/reviews/repair-w27-20260924/raw-r0a1.txt",
-  "status": "rejected; no review record published"
-}

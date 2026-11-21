@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 18,
-  "observed": "18 native tool calls; reads limited to envelope and Orcs DLC source (timed_effects/physical.lua, talents/steam/mechstar.lua, other.lua); workspace path appears only as cwd; no writes"
-}

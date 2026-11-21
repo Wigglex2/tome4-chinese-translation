@@ -1,9 +1,0 @@
-{"batch":"0485","lane":"A","verdicts":[
- {"id":"bad4fe5feb82","verdict":"OK"},
- {"id":"8500f330f5ad","verdict":"OK"},
- {"id":"9a45a7fa0b6b","verdict":"OK"},
- {"id":"bd05191cb522","verdict":"OK"},
- {"id":"caa0ab82e193","verdict":"OK"},
- {"id":"d9c970a59eba","verdict":"ISSUE","observation":"效果 ITEM_CHARM_EVASIVE（timed_effects/other.lua:250-251）由护符类物品词缀施加（general/objects/egos/charms.lua:277、294 who:setEffect(who.EFF_ITEM_CHARM_EVASIVE...)），这里的 Charm 是物品类别「护符」（库内 t(\"charm\", \"护符\", \"entity type\")），不是附魔（enchantment）。译作「附魔：」会误导玩家以为是装备附魔效果，并与库内已有的 charm=护符 冲突。同族 Charm: Piercing/Damage/Saves/Innervating 也有同样问题，应一并统一。","suggestion":"护符：躲闪"},
- {"id":"12316a837c65","verdict":"OK"}
-]}

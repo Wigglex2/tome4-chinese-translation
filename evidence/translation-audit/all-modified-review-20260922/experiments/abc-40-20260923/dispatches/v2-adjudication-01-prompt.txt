@@ -1,1 +1,0 @@
-你是本实验新的独立 REVIEWER。唯一入口 evidence/translation-audit/all-modified-review-20260922/experiments/abc-40-20260923/ADJUDICATION-INPUT.md。请按其授权和输出要求，核验全部52条匿名观察，并对原40条逐条建立有源码/语境证据的暂定参考。不得读取host-only映射、原始报告或模型身份，不做模型比较，不写仓库。用户最新明确允许任务专属临时文件，具体边界以本入口为准。中文自然语言与表格，不强制JSON。

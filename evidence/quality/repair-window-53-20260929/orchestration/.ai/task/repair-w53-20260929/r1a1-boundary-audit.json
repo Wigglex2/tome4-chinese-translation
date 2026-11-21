@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "read its frozen envelope and the v2 contract, plus pinned-commit t-engine4 git show of timed_effects/other.lua, agility.lua and cursed/darkness.lua (13 tool calls); one require_escalated read-only git show (the 'rm ' scan hit is the substring in 'permissions'); no writes"
-}

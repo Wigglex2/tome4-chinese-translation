@@ -1,5 +1,0 @@
-已完成：仅将 [mod-boot.lua:379](/workspace/tome4-chinese-translation/mod-boot.lua:379) 冻结 target 对齐为 frozen_target，补回“对恶魔改造适应尤其良好”的限定。
-
-baseline、固定 commit 源码及哈希核验通过；其他字节、字段与 parent 七条候选保持不变。严格 lint 检查 30308 条，0 错误、0 警告；`git diff --check` 通过。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-002-companion-report.json) 已写入。无计划偏差、无未解决问题；未 stage、commit 或创建 child。宿主后续验收仍待执行。

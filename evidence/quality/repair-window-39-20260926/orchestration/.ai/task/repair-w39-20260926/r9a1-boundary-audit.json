@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r9a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 20,
-  "observed": "20 native calls read-only (own envelope, v2 contract, Orcs checkout files destructicus.lua, steam/physics.lua, steam/steam.lua and talents/steam listing; two read commands requested sandbox escalation to reach the DLC checkout, read-only); scan hits 'rm ' are substrings of 'confirm' (false positive); no repository writes"
-}

@@ -1,5 +1,0 @@
-FIX cycle1 已完成：仅将 Mindwave 末句改为冻结的 new_target，明确“施加混乱时的检定强度”。
-
-preimage、源码核验及逆向字节验证通过；其余内容保持不变。strict lint：30,308 条，0 错误、0 警告；`git diff --check` 通过。未 stage、commit 或创建 child。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-014-fix1-report.json)含完整旧新译文、源码哈希及摘录。报告另记录了执行期间 `progress.json` 的外部变化，本次未写该文件。

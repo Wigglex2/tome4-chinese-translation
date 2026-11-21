@@ -1,8 +1,0 @@
-{
-  "frozen_at": "2026-09-21T23:43:58.050217+00:00",
-  "preflight_completed_at": "2026-09-21T23:43:21.770254+00:00",
-  "preflight_exit_code": 0,
-  "candidate_identity": "ac17f0f48d82c2f4d89d006ce72cf3ce3ac70717dce819f3cb2f416f1d302617",
-  "input_path": ".ai/task/batch246-host-contextual-20260921/CONTEXTUAL-ENVELOPE-final-full.json",
-  "draft_matches_payload": true
-}

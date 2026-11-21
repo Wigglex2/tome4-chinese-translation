@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r2a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "host read all 10 native tool calls: the frozen envelope, the v2 contract, scripts that parsed only the envelope (including its embedded terminology_snapshot records filtered by path, not the terminology/ files), one ls -a of the two envelope-named DLC roots (/workspace/tome4-dlcs/ashes-urhrok, /workspace/tome4-dlcs/orcs), git show of last-hope.lua at pinned 624a673, and SHA-256 checks of the envelope-bound DLC source files; no writes, no terminals, no translation or terminology file reads."
-}

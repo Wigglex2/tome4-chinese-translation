@@ -1,9 +1,0 @@
-{
-  "task_id": "mmrfix-20261002-004",
-  "candidate_identity": "91b3ca3e72e81232b818a47445c4f644eb61035b81e406fc06dca3db8fe21814",
-  "revision_key": "8eefe96e977fd12e0d9e85deebc6b11175220c74cabdb37c42864361c84129d3",
-  "user_instruction": "撤销终审疑点，同意收尾",
-  "decision": "declined",
-  "reason": "User accepts frozen args_order, actual dry-run artifact and pinned formatter evidence; original final-review ISSUE remains immutable.",
-  "resolved_at": "2026-10-02T09:56:50.755583+00:00"
-}

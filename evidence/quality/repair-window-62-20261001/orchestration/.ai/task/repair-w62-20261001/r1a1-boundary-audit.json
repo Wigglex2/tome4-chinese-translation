@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 7,
-  "observed": "7 tool calls: read frozen envelope, v2 contract, pinned t-engine4 Actor/Player.lua and public Ashes timed_effects.lua; no writes, no terminals; 53/53 OK"
-}

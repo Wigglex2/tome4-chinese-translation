@@ -1,5 +1,0 @@
-已按范围冲突停止：restorative 的两条关联显示名均为“振奋的”，统一修复需修改未冻结显示名。
-
-未修改译文；两份文件全部字节与 baseline 一致。固定源码锚点哈希已核对，strict lint 与 `git diff --check` 均通过。未 stage、commit 或创建 child。
-
-[报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-002-report.json)已记录全部 9 条／10 claim、源码证据及未解决项。

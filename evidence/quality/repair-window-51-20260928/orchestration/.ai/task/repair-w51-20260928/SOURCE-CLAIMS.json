@@ -1,4 +1,0 @@
-{
-  "20fa052d6c3f569c56a139a845e16a768b7b1562be6c5e92e0deed27395f1d63": "第361批确认（固定 commit 624a673 game/modules/tome/data/achievements/quests.lua:132 成就 They Came Back For Eyal \"…stopping you at the last moment from opening a portal to your mad patron sun.\"）：chats/sorcerer-end.lua:42/44/102 表明遥远太阳是玩家侍奉的主神（your patron），本库同族对话已把 patron sun 译作“太阳主上”（mod-tome.lua “你的心智已被太阳主上焚毁”）。现译“阻止了你为疯狂的太阳开启传送门”漏掉 your…patron，并把 a portal to（通往……的传送门）误作“为……开启”。改为“阻止了你开启通往你那疯狂的太阳主上的传送门”一类；“感谢夏·图尔人在最后一刻”与“，通关ToME。”保留。",
-  "59339a8b7f5d4c9a282d0997e8f039419658f5295f4ec4ae4a212d1cdc5347ae": "宿主补充（第337批 advisory，窗口50漏纳入；公开 Orcs tome-orcs/data/talents/uber/mag.lua:199 科技法师进阶说明列表项 \"- An Automated Portable Extractor (A.P.E.)\"）：现译“- 一个便携式自动材料提取仪。”漏译缩写 (A.P.E.)，并多出原文没有的句号；A.P.E. 是该物品在游戏界面中的通用简称（同 DLC 物品菜单 \"APE\" 相关文本均作“提取仪”指称）。只把该行改为“- 一个便携式自动材料提取仪（A.P.E.）”，保留 TAB 缩进；同条其他行（含 Archmages＝元素法师，牵涉 Archmage 待定裁决）一律不动。"
-}

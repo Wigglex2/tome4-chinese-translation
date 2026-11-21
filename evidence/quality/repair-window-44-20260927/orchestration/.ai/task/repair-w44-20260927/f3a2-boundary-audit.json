@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "9 native tool calls; reads limited to envelope, v2 contract, own tool-result scratch and Orcs DLC source (timed_effects/physical.lua, talents/steam/mechstar.lua, grep within tome4-dlcs/orcs); no writes"
-}

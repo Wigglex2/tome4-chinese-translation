@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 19,
-  "observed": "reads of its own frozen envelope, the v2 contract and Cults source files under /workspace/tome4-dlcs/cults (doom.lua, nether.lua, achievements) only (19 native calls); one /tmp scratch export of its own envelope (/tmp writes authorized 2026-09-25); no repository write"
-}

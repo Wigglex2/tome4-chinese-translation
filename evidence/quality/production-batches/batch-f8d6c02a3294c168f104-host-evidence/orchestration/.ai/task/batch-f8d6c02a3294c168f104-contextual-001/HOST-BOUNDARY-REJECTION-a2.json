@@ -1,8 +1,0 @@
-{
-  "dispatch_id": "full-001-a2",
-  "native_log_sha256": "90d1cb9f5dbc806f6721f7bc77c39b0a488bf4ebe22bcd03af968385c23cc4e3",
-  "native_line": 43,
-  "command": "cd /workspace; ls; d=$(find / -path /proc -prune -o -type d -name 'tome-ashes-urhrok' -print 2>/dev/null | head -5); echo \"$d\"",
-  "finding": "Second Opus run again traversed root filesystem metadata to locate DLC; contextual v2 section VII permits necessary bounded repository location queries but forbids scanning unrelated materials.",
-  "disposition": "reject_before_publication"
-}

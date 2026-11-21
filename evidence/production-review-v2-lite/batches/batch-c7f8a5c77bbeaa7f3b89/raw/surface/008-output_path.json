@@ -1,1 +1,0 @@
-{"candidate_identity":"bb7b1e2a2780991051e60bd7d820fcc4c16c04c541adafce7a6cab231107f1d0","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"d6cea39b172de98e2ed152c3ba3edab1e25957b33918c9ad1f5cc3881854fc0a","observation":"占位符顺序由 %0.2f、%d 颠倒为 %d、%0.2f，导致伤害值与半径参数错位","verdict":"ISSUE"}]}

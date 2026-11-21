@@ -1,3 +1,0 @@
-轻量审核 B（0137）。逐条审 evidence/lite-review/batches/0137/input.json 中的译文，有源码或语境证据的问题报 ISSUE，否则 OK。
-读完 docs/lite-review-reviewer.md 的规则后开始。核心源码只用固定提交（git -C /workspace/t-engine4 show 624a67329fe2ad440c5b344785a9c73fcf22ae63:<path>），DLC 读 /workspace/tome4-dlcs 下公开检出。
-仓库只读；把结果 JSON 写到 /tmp/lite-review/0137-B.json。最终回复只写一行摘要，不要贴 JSON：`0137 B: N verdicts, ISSUE k: [id, ...]`。

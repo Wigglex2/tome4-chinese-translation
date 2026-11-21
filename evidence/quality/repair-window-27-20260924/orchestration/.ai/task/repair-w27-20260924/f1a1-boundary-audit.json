@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "frozen input, contract, bounded source only; no root scan or current translation reads"
-}

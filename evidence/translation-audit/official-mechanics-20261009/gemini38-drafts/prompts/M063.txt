@@ -1,5 +1,0 @@
-EXECUTOR；本次仅返回一条修订译文，不用工具、不写文件、不创建子代理。只输出完整中文译文文本，不解释、不加编号或代码块。最小修改，保持占位符类型和参数语义、颜色标记，换行对齐英文；数值占位符前后留 ASCII 空格。
-英文：insidious poison infusion
-现译：阴险毒药纹身
-修正要求：物品名统一为阴险毒素纹身。
-源码事实：实体inscription_talent=INFUSION:_INSIDIOUS_POISON，直接授予misc/inscriptions.lua:1494-1496的Infusion: Insidious Poison，项目技能名为纹身：阴险毒素。

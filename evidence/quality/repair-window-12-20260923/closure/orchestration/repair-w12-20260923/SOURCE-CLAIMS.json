@@ -1,5 +1,0 @@
-{
-  "ed8673e41a": "birth/classes/warrior.lua:343 Brawler 描述：列举 pit-fighter、boxer、amateur practitioner 三类，译文漏 pit-fighter（地下格斗士/角斗拳手），且 the Brawler's skills 被泛化为“格斗技能”丢失职业名“格斗家”（classes.tsv:23 Brawler=格斗家）。整句修复。\n与 surface 同向的独立语境复核：birth/classes/warrior.lua:343 漏 pit-fighter；“门外汉”（外行）与 practitioner（实际习练者）相反；the Brawler's skills 被泛化为“格斗技能”，丢职业名“格斗家”。整句修复。",
-  "ed86ff05a4": "zones/town-point-zero/npcs.lua:134：A timeless elf…his age is impossible to determine；译文“中年精灵”凭空断定年龄，与后句“不知道他活了多久”自相矛盾。修为“一位看不出年岁的精灵”一类。\n与 surface 同向：town-point-zero/npcs.lua:134 A timeless elf…age is impossible to determine，“中年精灵”凭空断定年龄且与后句矛盾。修为“不显年岁的精灵”一类。",
-  "edc794ff97": "quests/starter-zones.lua:56 岱卡拉任务日志：the huge fire dragon that dwelled there，译文“这里的火龙”漏 huge（巨大的）且 there→“这里”视角偏差。修为“盘踞在那里的巨型火龙”一类。"
-}

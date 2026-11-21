@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f5a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "Read the f5a2 envelope and v2 contract, its own /tmp scratch extract (authorized), and files under /workspace/tome4-dlcs/orcs; no repository writes, no terminals."
-}

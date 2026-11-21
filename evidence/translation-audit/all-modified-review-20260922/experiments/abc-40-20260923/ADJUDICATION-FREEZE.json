@@ -1,8 +1,0 @@
-{
-  "observation_count": 52,
-  "blind_reference_sha256": "67b08548c17c12a8446d6a333137f397ed3ef8d3f88ce8373c943ae011516b6d",
-  "input_sha256": "439010563781b8ee95ecc56608e35cbc508cb2060cc3cd08d8a3d97203282ca7",
-  "mapping_sha256": "e2da00ccaf70bb340fd3c05767f6c6ba30c6881abb556aee2106336bcae55fac",
-  "model_identity_removed": true,
-  "note": "Opus first v2 is diagnostic only; identity/eligibility withheld from semantic adjudicator"
-}

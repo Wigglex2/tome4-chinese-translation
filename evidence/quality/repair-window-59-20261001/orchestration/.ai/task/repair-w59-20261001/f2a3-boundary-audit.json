@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 14,
-  "observed": "14 次只读调用：冻结 envelope f2a3、v2 契约、/workspace/t-engine4 固定 commit（git show/sed）与 /workspace/tome4-dlcs/orcs 有限源码；/tmp/f2a3.txt 为摘录 scratch（2026-09-25 授权）；扫描标记的 2 处 rm 为 Drolem、losgoroth form 字样误报；读取的术语记录来自 envelope terminology_snapshot；无写入、无终端。"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f8a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "8 native calls read-only (own envelope, v2 contract, /tmp scratch copy of the envelope — /tmp writes authorized 2026-09-25); no repository writes"
-}

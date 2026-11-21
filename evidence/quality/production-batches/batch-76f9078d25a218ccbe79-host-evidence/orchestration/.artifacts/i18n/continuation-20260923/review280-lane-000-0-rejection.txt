@@ -1,4 +1,0 @@
-LOG /home/paseo/.codex/sessions/2026/09/25/rollout-2026-09-25T07-06-23-01a0d762-fc5f-76b1-abd3-57fd5c533416.jsonl
-match False 20 20
-MISMATCH 11 55bb0228d518ccd1fe3e72d745741a1a43c0cd53bb775ed0f5eacd7628b534c7 55bb0228d518ccd1fe3e72d745741a1a43c0cd53bb775d0f5eacd7628b534c7
-issues [('54a6a1b06c', 'ISSUE'), ('54ef1fbfc9', 'ISSUE'), ('55dedd2404', 'ISSUE'), ('5666e9d827', 'ISSUE'), ('5a2950ef2a', 'ISSUE')]

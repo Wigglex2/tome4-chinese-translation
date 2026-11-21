@@ -1,8 +1,0 @@
-已完成 RUNTIME-SYNC。
-
-- 仅修改 [mod-tome.lua](/workspace/tome4-chinese-translation/mod-tome.lua:39771) 中 caldizar 的指定 target。
-- 新 target 与 `d64daff63a` 条目及 `RUNTIME-SYNC.json.new_target` 逐字节相同。
-- LuaJIT 相对 HEAD：`mod-tome.lua` 恰 17 条 target 变动，`tome-orcs.lua` 恰 2 条；非 target 字段无变化。
-- `python3 -B tools/i18n lint --strict`：30308 条，0 errors，0 warnings。
-- `git diff --check`：通过，无输出。
-- 未修改其他记录、术语库或 `.ai/task`；未 stage、commit、push，未创建 agent。

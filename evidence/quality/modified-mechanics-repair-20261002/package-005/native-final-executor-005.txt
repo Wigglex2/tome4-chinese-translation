@@ -1,5 +1,0 @@
-已修复 mod-tome.lua、tome-orcs.lua 中冻结的 10 条 target，覆盖 11 项 confirmed 问题。
-
-严格 lint：30,308 条，零错误、零警告；运行键冲突为 0；`git diff --check` 通过。非 target 字段及范围外字节与 baseline 一致，前四包和疗愈修正保留。
-
-完整报告：[executor-005-report.json](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-005-report.json)。已记录源码哈希、调用链、DLC 来源未固定限制及验证结果，无未解决项。未 stage、commit 或创建 child。

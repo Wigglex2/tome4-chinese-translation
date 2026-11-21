@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r4a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 24,
-  "observed": "read only its frozen envelope, the v2 contract, bounded reads of the Orcs source files named in the envelope (other.lua, chemistry.lua, steam.lua) and, following the MANABURN call chain, the fixed-commit main-game source in /workspace/t-engine4 (damage_types.lua, class/Actor.lua at 624a6732); the rm write-pattern hits are the substring in \"Confirm\"; no writes, no terminal, no other .ai/task reads"
-}

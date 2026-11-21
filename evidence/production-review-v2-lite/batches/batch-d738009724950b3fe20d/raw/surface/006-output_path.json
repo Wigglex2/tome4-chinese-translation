@@ -1,1 +1,0 @@
-{"candidate_identity":"2da0950176543a167c6919b37f201b15c2e218d4c4f09a7c592962832135a875","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"43b06837b6b9407b245c97ee88339b209ddf8fe119fafff9548b7305a0236024","observation":"charges 被误译为「叠加次数」（stack count），原文指充能/可用次数，语义不符","verdict":"ISSUE"}]}

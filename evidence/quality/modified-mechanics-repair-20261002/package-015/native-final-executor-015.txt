@@ -1,5 +1,0 @@
-已修正 [tome-orcs.lua](/workspace/tome4-chinese-translation/tome-orcs.lua) 的 10 条 target，对应本包 10 个 confirmed claim。
-
-strict lint、10/10 proposal、运行键扫描、LuaJIT 字段核验及 `git diff --check` 均通过。逆向还原与冻结 baseline 字节完全一致，范围外内容保留。
-
-[报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-015-report.json) 已记录完整旧新文本、源码 SHA、逐占位符消费链和一项范围外 pending。未 stage、commit 或创建 child。

@@ -1,9 +1,0 @@
-[
- {
-  "revision_key": "5a0aebf5c0941b04ea34ce43473d3281a18be6500c593e6196e8487bb0a6ee1d",
-  "source": "You fire a special magnetic shot with your steamgun(s) at a target for normal weapon damage.\n\t\tThe shot will magnetise the target for %d turns. This lowers their defense and increases fatigue by %d.\n\t\tThis talent does not use ammo as it is the ammo.\n\t\tEffect strength scales with Steampower.",
-  "target": "你用蒸汽枪向目标发射特殊磁化弹，造成正常武器伤害。\n子弹会使目标磁化 %d 回合，闪避降低、疲劳增加，变化量均为 %d 点。\n这个技能本身就是弹药，因此不消耗弹药。\n效果强度随蒸汽强度提高。",
-  "disposition": "advisory",
-  "note": "宿主补充观察：Orcs 公开源码（来源未固定）tome-orcs/data/talents/steam/other.lua:1637 起 磁化射击说明：原文第二至四行行首为 \\t\\t（共 6 个 TAB），现译三行行首的 \\t\\t 全部丢失（TAB 0），违反 LF／TAB 格式不变量（与第394批火箭靴同类）。surface lane-003-2 判 OK、未进 contextual。本批按惯例记 done（宿主补充不改 disposition），作为宿主补充项登记到窗口69：三行行首补回 \\t\\t，文字不变。"
- }
-]

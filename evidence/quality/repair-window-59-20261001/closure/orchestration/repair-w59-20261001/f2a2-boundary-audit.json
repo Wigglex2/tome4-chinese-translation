@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 次只读调用：冻结 envelope f2a2、v2 契约、/workspace/t-engine4 与 /workspace/tome4-dlcs/orcs 有限源码；/tmp/ctx.txt 为 envelope 摘录 scratch（2026-09-25 授权）；无仓库写入、无终端。"
-}

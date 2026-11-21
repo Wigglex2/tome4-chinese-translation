@@ -1,9 +1,0 @@
-{
-  "content": [
-    {
-      "type": "text",
-      "text": "MCP error -32602: Input validation error: Invalid arguments for tool create_agent: [\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"provider\"\n    ],\n    \"message\": \"provider must be provider/model, for example codex/gpt-5.4\"\n  },\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"provider\"\n    ],\n    \"message\": \"provider must be provider/model, for example codex/gpt-5.4\"\n  }\n]"
-    }
-  ],
-  "isError": true
-}

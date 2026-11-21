@@ -1,5 +1,0 @@
-{"contract":"translation_contextual_v2","candidate_identity":"b4451c3687b3c86baae88a0e7ebfdf02017f3d88d1679448926377a710d597ff","verdicts":[{"revision_key":"38df4d785da09e1029ca99fb6a198587c618c9729884660c9d4fc844247d86c8","verdict":"OK"},{"revision_key":"38e3195b","verdict":"OK"}]}
-
-Correction — full ordered output follows:
-
-{"contract":"translation_contextual_v2","candidate_identity":"b4451c3687b3c86baae88a0e7ebfdf02017f3d88d1679448926377a710d597ff","verdicts":[]}

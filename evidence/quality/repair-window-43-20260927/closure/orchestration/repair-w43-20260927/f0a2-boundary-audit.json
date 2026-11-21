@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 14,
-  "observed": "14 native tool calls; reads limited to the envelope, the contract, the reviewer's own harness tool-result spill file and cited Orcs source under /workspace/tome4-dlcs/orcs/tome-orcs; no writes, no terminals."
-}

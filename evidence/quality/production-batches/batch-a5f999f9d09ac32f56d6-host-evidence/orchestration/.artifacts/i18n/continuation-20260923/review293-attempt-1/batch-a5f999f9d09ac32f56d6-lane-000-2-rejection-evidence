@@ -1,8 +1,0 @@
-{
-  "dispatch_id": "lane-000-2",
-  "observed_status": "error",
-  "attentionReason": "error",
-  "lastError": "Your access token could not be refreshed because your refresh token was already used. Please log out and sign in again.",
-  "cause": "Codex OAuth refresh token reuse (host auth expired; re-login at 2026-09-25T22:59:02Z)",
-  "output_produced": false
-}

@@ -1,1 +1,0 @@
-{"actual_count":5,"decision":"invalid_result","dispatch_id":"full-a1","expected_count":60,"not_a_substantive_review_disagreement":true,"raw_sha256":"04c26a09dddc1d6d576139369897cdd6bbc262cb8c9268cb58e171f56ddd29a7","reason":"verdict count must equal the frozen revision count","task_id":"mechcmp-20261009-061"}

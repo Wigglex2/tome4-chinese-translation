@@ -1,8 +1,0 @@
-{
-  "dispatch_id": "lane-000-0",
-  "observed_status": "error",
-  "attentionReason": "error",
-  "lastError": "Selected model is at capacity. Please try a different model.",
-  "cause": "codex/gpt-6.1-sol provider capacity error before any output (78 output tokens, no result JSON)",
-  "output_produced": false
-}

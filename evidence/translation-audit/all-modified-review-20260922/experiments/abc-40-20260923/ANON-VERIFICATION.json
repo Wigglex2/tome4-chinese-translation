@@ -1,9 +1,0 @@
-{
-  "count": 52,
-  "source_text_offsets_verified": true,
-  "source_report_hashes_verified": true,
-  "exact_observation_ids_verified": true,
-  "model_and_dispatch_labels_absent": true,
-  "raw_status_retained": "original suggestions/pending remain distinct from asserted defects",
-  "adjudication_input_sha256": "439010563781b8ee95ecc56608e35cbc508cb2060cc3cd08d8a3d97203282ca7"
-}

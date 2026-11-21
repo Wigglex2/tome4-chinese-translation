@@ -1,8 +1,0 @@
-{
-  "dispatch_id": "lane-000-0",
-  "observed_status": "error",
-  "attentionReason": "error",
-  "lastError": "unexpected status 401 Unauthorized: Incorrect API key provided: sk-svcac***********************************************************************************************************************************************************fvMA. You can find your API key at https://platform.openai.com/account/api-keys., url: https://chatgpt.com/backend-api/codex/responses, cf-ray: a40dabd46da329a5-LAX, request id: d7ae423a-dced-4181-bd30-e2c813ffbc65",
-  "cause": "Codex 401 Unauthorized with a service-account API key after host re-login",
-  "output_produced": false
-}

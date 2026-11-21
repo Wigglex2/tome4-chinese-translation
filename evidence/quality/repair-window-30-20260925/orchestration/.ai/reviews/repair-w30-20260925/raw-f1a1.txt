@@ -1,3 +1,0 @@
-Checks are done. I'm now writing the compact JSON verdict.
-
-{"contract":"translation_contextual_v2","candidate_identity":"7f0d6df2f364a10e2f6f284154f6c611eae55a8f4045b66f0df4a76c6122b508","verdicts":[{"revision_key":"ba84fb707016f47d9bff23b4838b1fb1d12c4233c369db21f28cdef2509fe949","verdict":"OK"},{"revision_key":"bade8870357b885b3eb441349fa0f7a00831fc6e831a8d8d31a8b9a0268d6ef4","verdict":"OK"},{"revision_key":"bc6203b66b5f56bbc28c1834d803b1b7538831416d05cb536a574b2877428fc1","verdict":"OK"},{"revision_key":"bce9bc97c2ad","verdict":"OK"}]}

@@ -1,9 +1,0 @@
-{
-  "translation_commit": "defcc44d6d01a1329d83b37b0dcbb83c56e4b631",
-  "parent": "dba3309b82255a9ec5501204e32d01d75ccaee3b",
-  "files_sha256": {
-    "mod-tome.lua": "fb53d06a6ab791da2370bf413d50cb109a63b188a67c6da9d300746d6db733e5",
-    "tome-ashes-urhrok.lua": "30e19aa5f79a348b106ae558318ae1aef403e1970a72a421a0369aaf43003dcd"
-  },
-  "recorded_at": "2026-09-24T17:04:27.711148+00:00"
-}

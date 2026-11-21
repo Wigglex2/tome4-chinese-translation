@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "v2 contract and own frozen envelope (python3 json reads, two Reads of its own tool-results spill file); one call ran a single-level ls in /workspace/tome4-dlcs (the common parent of the two briefing-named checkouts), ls of ashes-urhrok and cults, and a find limited to ashes-urhrok for brutality.lua, then bounded sed of named files (brutality, heart-of-fire, controlled-horrors); host judges this within the contract (not a / or /workspace scan, not an unrelated directory, no recursive search outside the named checkouts) and records it transparently; final call is an in-envelope placeholder/LF/TAB self-check; no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no writes"
-}

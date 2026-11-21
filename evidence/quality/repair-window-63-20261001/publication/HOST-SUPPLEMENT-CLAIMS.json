@@ -1,7 +1,0 @@
-{
- "6bba1ea093fbdbd9337545d78f19492567fabcd943fd86729a5f3aece736266a": {
-  "source_batch_id": "batch-4584eb6ddb5e3110acab",
-  "claim": "固定 commit 624a673 game/modules/tome/data/talents/chronomancy/guardian.lua:22-38 意志之力（Strength of Purpose）info 原文 “when using swords, axes, maces, knives, or bows”，maces 指锤类武器；本库同句式的 data/talents/techniques/combat-training.lua:188 武器掌握（Weapons Mastery）“swords, axes or maces” 译“剑、斧、狼牙棒”，武器子类型 mace 作“锤子”，具体锤类物品作“狼牙棒”；权杖在本库专指 sceptre（大巫妖权杖、白骨雕刻的权杖）。现译“权杖”把锤类武器误作另一类物品，且与本条覆盖的武器掌握不一致。确认（contextual 判 OK，宿主以源码与本库译法为准）。修复：“剑、斧、权杖、匕首或者弓箭”→“剑、斧、狼牙棒、匕首或者弓箭”，其余不变。 同句整句对照：原文 “Increases weapon damage by %d%% and physical power by 30”，现译“增加武器伤害 %d%%， 物理强度30。”全角逗号后多一空格、后半缺谓语；一并改为“增加 %d%% 武器伤害和 30 点物理强度。”（physical power＝物理强度）。第二、三行不变。",
-  "new_target": "当使用剑、斧、狼牙棒、匕首或者弓箭时，增加 %d%% 武器伤害和 30 点物理强度。\n\t\t当装备武器、弹药或者计算武器伤害时，你使用魔力取代你的力量属性进行计算。\n\t\t以上加成会取代而非叠加武器掌握、匕首掌握和弓箭掌握的加成。"
- }
-}

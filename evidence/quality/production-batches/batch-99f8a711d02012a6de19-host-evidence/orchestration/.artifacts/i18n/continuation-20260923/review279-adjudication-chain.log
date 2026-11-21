@@ -1,7 +1,0 @@
---- contextual-import: exit=0 elapsed=1.6s projections=0 projection_elapsed=0.0s
-ERROR: generate-adjudication failed; remaining steps not run: [Errno 2] No such file or directory: '/workspace/t-engine4/tome-ashes-urhrok'
-{
-  "batch_id": "batch-99f8a711d02012a6de19",
-  "imported": 10,
-  "ok": true
-}

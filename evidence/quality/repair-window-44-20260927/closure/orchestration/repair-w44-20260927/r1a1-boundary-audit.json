@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 native calls; reads limited to the frozen envelope, the v2 contract and the anchored Orcs source (mechstar.lua, timed_effects/physical.lua); the one 'rm ' flag is the substring of 'form' in an escalation justification; no writes, no terminals"
-}

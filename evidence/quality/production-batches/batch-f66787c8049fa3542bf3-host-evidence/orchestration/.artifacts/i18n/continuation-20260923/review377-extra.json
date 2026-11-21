@@ -1,9 +1,0 @@
-[
- {
-  "revision_key": "9987aef53cacf1e92ba86e72e29e8d357ced9799ca6de690fee583246ef6e2ce",
-  "source": "While this ability is active, you will continually call up to %d level %d shadows to aid you in battle. Shadows are weak combatants that can: Use Arcane Reconstruction to heal themselves (level %d), Blindside their opponents (level %d), and Phase Door from place to place.\n\t\tShadows ignore %d%% of the damage dealt to them by their master.",
-  "target": "维持此技能时，你会不断召唤最多 %d 个等级为 %d 的阴影协助战斗。阴影是脆弱的战士，可以使用奥术重组治疗自己（等级 %d）、 使用背后偷袭攻击敌人（等级 %d）， 以及使用相位之门移动。\n\t\t主人对阴影造成的伤害降低 %d%%。",
-  "disposition": "advisory",
-  "note": "宿主补充观察：固定 commit 624a673 game/modules/tome/data/talents/undeads/lich.lua:486 永恒毁灭（Doomed For Eternity）说明中的 Blindside 是阴影技能名，terminology/talents.tsv:111 preferred 为“闪电突袭”，同批 92e59146b4（shadows.lua）与 mod-tome.lua 三处技能名均作“闪电突袭”；本条作“背后偷袭”，属技能名引用漂移。surface lane-000-2 判 OK、未进 contextual。本批按惯例记 done（宿主补充不改 disposition），把该条作为宿主补充项登记到窗口61：“使用背后偷袭攻击敌人”→“使用闪电突袭攻击敌人”。"
- }
-]

@@ -1,9 +1,0 @@
-[
- {
-  "task_id": "batch-a2538cac10c65873a661-contextual-000-refreeze-dlc-location-v1",
-  "dispatch_id": "full-000",
-  "candidate_identity": "a65522f8adf49064c9e818e43c618c0798a30f2b0730b06118ada81de6ba2432",
-  "input_path": ".ai/task/batch-a2538cac10c65873a661-contextual-000-refreeze-dlc-location-v1/CONTEXTUAL-ENVELOPE-final-full.json",
-  "entries": 11
- }
-]

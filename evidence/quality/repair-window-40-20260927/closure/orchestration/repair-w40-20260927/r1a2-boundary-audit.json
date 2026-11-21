@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "read its own envelope, the v2 contract and anchored Orcs files (lore/gem.lua, spells/terrene-technomancy.lua, steam/turrets.lua) in 10 calls; no writes, no terminals"
-}

@@ -1,1 +1,0 @@
-{"contract":"translation_contextual_v2","candidate_identity":"ad3dfb2391adfe522e001b4734755469145799a3e7b4c10faa48b20d1cd88238","verdicts":[{"revision_key":"97d0260f641bebece2b1f5c94a1ca91c8fbde49bd2d042801925b4b2bae96349","verdict":"ISSUE","observation":"战役特性句遗漏“发生在主游戏事件一年后”的明确时间，并将“兽人部落的最终命运由你决定”改成“这场战役……决定”，丢失玩家主体关系；种族特性句又把“拯救你的部落”扩大为“拯救兽人一族”，改变了对象范围。"}]}

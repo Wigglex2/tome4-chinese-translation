@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 5,
-  "observed": "native tool calls: reads of the frozen envelope, the v2 contract and pinned/checkout source paths; no repository writes, no terminal"
-}

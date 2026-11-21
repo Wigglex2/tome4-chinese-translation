@@ -1,7 +1,0 @@
-已完成 FIX cycle1：仅修改 1028 target 的槽位限定，保留 Lua 字符串拼接。其余 9 条及范围外字节验证未变，完整反向还原等于 preimage。
-
-实际 DLC 源码 SHA 与冻结值一致；8 组 LuaJIT 探针确认同种恶魔且同槽位条件。DLC 来源、commit、版本未固定，已注明。
-
-strict lint、`git diff --check` 均通过；无计划偏差或未解决项。未 stage、commit 或创建 child。
-
-[完整报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-012-fix1-report.json)

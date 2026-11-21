@@ -1,7 +1,0 @@
-{
-  "group_id": "r2a1",
-  "status": "REJECTED",
-  "reason": "r2a1l3/r2a1l4 native harvest rejected trailing deferred_tools_record attachments; no formal terminal for entire stage. l1/l2 strict raw preserved but not adopted.",
-  "candidate_unchanged": "35190ae973685a9bf7f7bd443556da1bbe38f761c7ade2d6472ec752a2ffc24d",
-  "retry": "whole four-member group cycle2 attempt2 through supported Grok provider; no findings from rejected group consumed; no tool maintenance in this task."
-}

@@ -1,1 +1,0 @@
-{"batch": "0563", "lane": "B", "verdicts": [{"id": "c6a355985302", "verdict": "ISSUE", "observation": "game/modules/tome/data/talents/gifts/earthen-vines.lua:90 写的是藤蔓受到能量灌注。“你的藤蔓还会灌注奥术能量”把藤蔓写成施事，也没有交代它向何处灌注能量。", "suggestion": "每当你的岩石藤蔓对生物造成伤害，你的失衡值便会降低 %0.1f 点，同时回复 %0.1f 点法力值。\n\t\t你的藤蔓还会被注入奥术能量，额外造成 %0.1f 点奥术伤害。"}, {"id": "283b1c743d28", "verdict": "OK"}]}

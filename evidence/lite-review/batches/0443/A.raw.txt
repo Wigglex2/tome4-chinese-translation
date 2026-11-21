@@ -1,3 +1,0 @@
-{"batch":"0443","lane":"A","verdicts":[
- {"id":"c0655746430c","verdict":"ISSUE","observation":"末句漏译 becoming whole again（恢复完好），却增译了原文没有的「并重新加入战斗」。SHADOW_REFORM 的说明（cursed/shadows.lua:178 \"there is a %d%% chance it will reform unhurt\"）表明重组的要点是无伤复原，现译文把这一信息替换成了别的内容。另外第二行 adjacent foes（range 1，shadows.lua:110）译成「附近的目标」偏宽泛，建议改为「相邻的敌人」。","suggestion":"灌输魔力给你的阴影使它们学会可怕的法术。你的阴影获得 %d 点法术强度加成。\n\t\t你的阴影可以用暗影闪电攻击相邻的敌人（等级 %d， 在 1 格范围内有 %d%% 几率触发）。\n\t\t等级 3 时你的阴影可以远距离使用暗影之火灼烧你的敌人（等级 %d， 在 2 到 6 格范围内有 %d%% 几率触发）。\n\t\t等级 5 时你的阴影在被击倒时会尝试重组，恢复完好如初（50%% 几率）。"}
-]}

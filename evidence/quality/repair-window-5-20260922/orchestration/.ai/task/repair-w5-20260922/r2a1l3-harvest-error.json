@@ -1,6 +1,0 @@
-{
-  "status": "REJECTED_TRANSPORT",
-  "dispatch_id": "r2a1l3",
-  "error": "Claude leaf is not terminal assistant",
-  "diagnosis": "Final end_turn assistant text exists, followed by a single attachment/deferred_tools_record; current parser does not support this terminal shape. Not an agent execution failure."
-}

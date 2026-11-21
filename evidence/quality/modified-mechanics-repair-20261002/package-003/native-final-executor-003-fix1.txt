@@ -1,5 +1,0 @@
-已按 FIX-1 的 `new_target` 逐字修改两条译文，保留其余 8 条修正和所有其他内容；未 stage/commit、未创建 child。
-
-preimage、五份固定源码 hash、消费者关系及格式/范围验证通过，`git diff --check` 通过。Strict lint 失败：亲和译文的 `）%d%%` 前需补一个 ASCII 空格；因逐字修改要求，未擅自调整。
-
-已写入[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-003-fix1-report.json)，需 ORCHESTRATOR 修订该冻结 target 后解决门禁失败。

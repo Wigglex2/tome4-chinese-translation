@@ -1,5 +1,0 @@
-已完成七条 target、八个 claim 的实际修正，仅修改 `engine.lua` 和 `mod-tome.lua`。baseline 核对通过；首包其余字节、tabs、调用字段及占位符等不变量均保留。
-
-严格 lint：30,308 条，0 错误、0 警告。`git diff --check` 通过。无范围内未解决项，未 stage/commit 或创建 child。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-002-retry-report.json)包含逐条旧新 target、固定 commit 源码证据及哈希。

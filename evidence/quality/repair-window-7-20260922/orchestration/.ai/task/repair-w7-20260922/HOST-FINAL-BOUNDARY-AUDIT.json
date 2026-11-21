@@ -1,6 +1,0 @@
-{
-  "verified": true,
-  "native_sha256": "5c311a703f5f93f1625eda20c671b9f3064e7fdbd49ccc995206bdc5dd6db8ba",
-  "tool_call_count": 3,
-  "basis": "All calls manually audited: contextual v2 contract, own whole-workset frozen envelope and related pinned agility/discharge source only; no mutation or host findings reads."
-}

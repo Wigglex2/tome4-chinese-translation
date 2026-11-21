@@ -1,9 +1,0 @@
-{
-  "verified": true,
-  "changed_records": 1,
-  "loaded_records": 2199,
-  "exact_one_target_byte_change": true,
-  "parent_translation_byte_unchanged": true,
-  "cults_sha256": "53f43cc461626ef15665d1ccc01662a398fb9234a2d8d3367a0c0eb0a3cc47d0",
-  "parent_tome_sha256": "08251b2534bcf69b9970009c6f458fa2f9592a294a11b81916418ae7bfaa6e1d"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r5a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 6,
-  "observed": "6 native calls: own envelope, the v2 contract, and anchored Orcs source files (lore/palace-fumes.lua, general/objects/world-artifacts.lua, quests/kill-dominion.lua) listed in SOURCE-ANCHORS; no writes, no terminal"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f5a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 14,
-  "observed": "scan_boundary.py: no writes; reads in repo envelope/contract, named Ashes checkout, /workspace/t-engine4 (pinned-commit git access); ls /workspace/tome4-dlcs only in an unexecuted fallback branch after a successful cd"
-}

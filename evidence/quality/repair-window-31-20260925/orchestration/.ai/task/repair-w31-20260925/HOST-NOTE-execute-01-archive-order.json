@@ -1,5 +1,0 @@
-{
-  "dispatch_id": "execute-01",
-  "note": "host called archive_agent (archivedAt 2026-09-25T16:55:18.745Z) before recording lifecycle archive-intent; the child had already finished (status idle, activeTurn null, attention finished at 16:54:58.774Z) and was harvested and tool-audited first, so no running turn was interrupted. archive-intent was recorded immediately afterwards from the same terminal capture, then archive-confirm.",
-  "recorded_at": "2026-09-25T16:55:36.077965+00:00"
-}

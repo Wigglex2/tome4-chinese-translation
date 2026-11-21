@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "read own envelope, the v2 contract, cited Orcs source under /workspace/tome4-dlcs/orcs/tome-orcs, and read-only greps for [b] markup support in /workspace/t-engine4 engine files (a location named by the envelope; working tree, not the pinned commit object, used only for a markup question, not a verdict-bearing mechanism); /tmp/env_f1a2.txt scratch write (authorized 2026-09-25); no repository writes"
-}

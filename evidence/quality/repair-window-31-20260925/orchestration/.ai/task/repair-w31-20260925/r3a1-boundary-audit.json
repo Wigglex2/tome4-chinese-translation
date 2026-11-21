@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "v2 contract and own frozen envelope (cat and python3 json reads); one pwd; two exec calls only listed tool descriptions (incl. the paseo terminal tools) without invoking any of them — list_terminals(all) returned empty after harvest; no DLC or other file reads, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no writes"
-}

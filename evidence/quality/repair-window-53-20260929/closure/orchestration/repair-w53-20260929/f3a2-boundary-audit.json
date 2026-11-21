@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "read its frozen envelope and the v2 contract, plus pinned-commit t-engine4 git show (11 tool calls); /tmp/env53.txt scratch write only (user-authorized 2026-09-25); no repository writes"
-}

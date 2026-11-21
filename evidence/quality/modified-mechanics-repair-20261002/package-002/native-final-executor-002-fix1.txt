@@ -1,5 +1,0 @@
-FIX cycle1 已完成：仅按 FIX-1 修改 Warp Mines 的一条 target，将“侦测强度／拆除强度”改为“侦查强度／解除强度”。preimage SHA、完整旧 target 及固定 commit 源码 hash 均匹配；其余字节、七条既有修正和 mod-boot.lua 副本保留。
-
-strict lint：30,308 条，0 错误、0 警告；`git diff --check` 通过。未 stage、commit 或创建 child，无计划偏差或未解决问题。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-002-fix1-report.json) 已写入，并记录了执行期间观察到的外部 evidence 更新；这些文件未由本 EXECUTOR 修改。

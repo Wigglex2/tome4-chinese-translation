@@ -1,8 +1,0 @@
-{
-  "native_sha256": "f56b68473fe05412423205d3502360717d0387f05fa77c3f21b95e3b3be25a49",
-  "native_path": "/home/paseo/.claude/projects/-workspace-tome4-chinese-translation/587da784-8129-4e7b-90c9-046b1bfaeb54.jsonl",
-  "raw_source": "last native assistant text preserved for diagnostics, not accepted terminal proof",
-  "reason": "Native binding validator rejected cwd change into frozen source subdirectory; no accepted review record",
-  "raw_sha256": "81e21e923b022eb60338627aff7a8340f5456dcdd616e59eb45a06a7e1963eba",
-  "host_boundary_audit": "All 8 tool calls read frozen inputs/contract/cited source; no workspace content writes. Failure is binding constraint, not evidence of semantic defect or hang."
-}

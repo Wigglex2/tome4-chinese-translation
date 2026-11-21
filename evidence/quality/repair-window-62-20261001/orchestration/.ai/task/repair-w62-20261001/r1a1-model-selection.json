@@ -1,7 +1,0 @@
-{
-  "selected_at": "2026-10-01T08:08:16.041173+00:00",
-  "provider": "codex/gpt-6.1-sol",
-  "modeId": "auto-review",
-  "thinkingOptionId": "medium",
-  "basis": "user 2026-09-30: GPT-6 Sol reviews now use GPT 6.1 Sol (codex/gpt-6.1-sol, explicit medium); FINAL_REVIEW uses Opus 5.5"
-}

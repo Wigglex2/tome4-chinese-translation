@@ -1,6 +1,0 @@
-{
-  "verified": true,
-  "tool_call_count": 3,
-  "native_sha256": "4f8932368cf449fcaf476cdb49eaeeee4fbd78b5865a540c5b6dff70f5ce2bce",
-  "basis": "All native calls manually inspected; only senior role, exact frozen scope audit references and role-linked orchestration contract were read; no writes."
-}

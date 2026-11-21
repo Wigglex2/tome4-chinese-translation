@@ -1,7 +1,0 @@
-{
-  "e9e627f60c": "spells/fire.lua:21 技能 Flame 的现行技能名译为“火焰”（mod-tome.lua talent name 行），高阶奇术师解锁文本写作“火球术”，与实际技能名不一致，确认为术语缺陷，改为“火焰”。同条 Ice Shards（water.lua:21）技能名现译即“寒冰箭”，与解锁文本一致，该部分驳回。",
-  "ea047c36a0": "潜行打破不限于技能：class/Actor.lua:6535 使用技能时 breakStealth，同时 interface/Combat.lua:121、258 攻击时、class/Object.lua:340 使用物品时也会打破潜行。原文 action 泛指行动，译文“技能”缩小了机制范围，确认修复为“行动”。\n独立语境复核补充并经宿主核验：cunning/stealth.lua:24–36 stealthDetection 仅累计半径内敌对、未致盲且 act.fov.actors[self]（能看见你）的角色，原文 foes in sight within range 的 in sight 被译文“敌人在半径内”漏掉；action→技能的缩窄与 surface 键同一缺陷（Combat.lua:121/258、Object.lua:340 亦打破潜行）。确认整句有界修复两处。",
-  "ea2d3aa570": "spells/necrosis.lua:138 仅在 nb>0（无自然纹身、效果生效）时显示 (\"%d runes active\")，与另两分支“效果因……失效”对照。译文“有 %d 个符文”丢失“生效”这一对照要点，确认有界修复为“%d 个符文生效中”。",
-  "ea36045fba": "general/objects/world-artifacts.lua:8068 灵晶描述 glows with a bright warm light；译文“温暖的微光”把 bright（明亮）反转为微弱，确认修复。\n与 surface 键同一缺陷的独立语境复核：world-artifacts.lua:8068 bright warm light 被译作“微光”，语义相反，确认修复。",
-  "ea4c9e1c88": "general/objects/quest-artifacts.lua:319 回归之杖描述 This rod…bend space itself。本库 rod 子类型译“魔杖”、物品名“回归之杖”，而“法杖”是 staff 武器类型的译名，译文“这个法杖”与物品类型冲突；bend（扭曲）被译成“撕裂”亦偏离。确认整句有界修复。\n与 surface 键同一缺陷的独立语境复核：quest-artifacts.lua:319 bend space 被译作“撕裂空间”，raw magical energies 的“原始”亦未体现；与 surface 所指 rod→法杖 合并为整句有界修复。"
-}

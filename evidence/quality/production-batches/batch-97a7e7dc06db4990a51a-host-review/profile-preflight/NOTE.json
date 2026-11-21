@@ -1,9 +1,0 @@
-{
-  "reason": "Host omitted explicit --thinking medium; helper default xhigh conflicted with unchanged real Opus profile medium.",
-  "no_agent_created": true,
-  "profile_event_record": ".artifacts/i18n/batch138-orchestration/contextual-wire/batch-97a7e7dc06db4990a51a-contextual-000/full-000/wire/30930ae526503932e64c9f36abc1ef7f444741828a696bd015433c41a0eabf55.json",
-  "created_at": "2026-09-15T00:04:45.760952+00:00",
-  "input_identity": "6124e1e1d8d7c0d899f0067818d7ec726576aa828eb0e40c60f98cb11342fd0f",
-  "input_sha256": "7aa7f6ca248e725ce88eeec89a8355e0210d1119a01791b062e5da6a0746fe78",
-  "recovery": "Preserve un-dispatched prepared journal; reprepare same frozen inputs and task transport using actual live profile thinking medium."
-}

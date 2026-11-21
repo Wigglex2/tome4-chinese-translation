@@ -1,6 +1,0 @@
-{
-  "operation": "initial host source literal-only assertion",
-  "outcome": "two nonliteral generated gem names rejected by literal-only probe; not a production gate failure",
-  "resolution": "verified fixed gem.lua factory line83 and Ruby/Turquoise call arguments; final host-binding-check confirms78 literals and2 generated sources",
-  "workset_mutated": false
-}

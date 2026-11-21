@@ -1,9 +1,0 @@
-{
- "dispatch_id": "r6a1",
- "reason": "non-compact result bytes: a space before a comma (\"} ,{\") between verdicts; contextual_result_check.validate_result_bytes rejected before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w39-20260926/raw-r6a1.txt",
- "raw_output_sha256": "67b2ba4014ef978197a31dcecf2f8cd5c78a29b10dfb4c9a8bd8cb0fd658cb78",
- "boundary": "10 native calls read-only (own envelope, v2 contract, anchored Orcs files steam/other.lua and steam/physics.lua); no repository writes",
- "status": "rejected; no review record published; fresh retry r6a2 (same role/purpose/workspace/lineage, RE_REVIEW cycle 6 attempt 2)",
- "host_note": "No verdict from this invalid output is adopted. Invalid attempts do not consume max_cycles."
-}

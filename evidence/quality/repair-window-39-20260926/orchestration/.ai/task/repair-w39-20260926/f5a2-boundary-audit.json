@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f5a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "8 native calls: own envelope, the v2 contract, and reads under the anchored /workspace/tome4-dlcs/orcs checkout (ls/find maxdepth 3 inside it, steamsaw.lua, demolition.lua, physics.lua, other.lua, world-artifacts.lua); no writes, no terminal"
-}

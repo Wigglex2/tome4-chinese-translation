@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 56,
-  "observed": "56 native tool calls: reads of the frozen envelope and the v2 contract, scratch writes under /tmp (authorized 2026-09-25) and reads of its own tool-result files; no repository writes or terminals"
-}

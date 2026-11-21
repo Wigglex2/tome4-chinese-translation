@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 7,
-  "observed": "read its own envelope, the v2 contract, its own spilled tool-result file, and anchored Orcs talent files inside /workspace/tome4-dlcs/orcs (turrets.lua located by ls/find within that checkout, sed ranges) in 7 calls; no writes, no terminals"
-}

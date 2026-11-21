@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "11 native calls; reads limited to the frozen envelope, the v2 contract, the anchored Orcs checkout and pinned t-engine4; the terminology/society.tsv path appears only inside the observation text it assembled (quoting the envelope's frozen terminology snapshot), not as a file read; no writes, no terminals"
-}

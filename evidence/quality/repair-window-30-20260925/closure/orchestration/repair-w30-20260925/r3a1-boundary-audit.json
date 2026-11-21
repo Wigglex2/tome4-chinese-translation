@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "frozen envelope and v2 contract, envelope-derived python reads/prints (final call only prints the verdict JSON), ls -la and find -maxdepth 3 -type d inside the envelope-named Ashes checkout /workspace/tome4-dlcs/ashes-urhrok, sha256sum/sed of spellblaze.lua and related talent files inside it; commands carried sandbox_permissions=require_escalated but all were read-only; no root or /workspace scan, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no writes"
-}

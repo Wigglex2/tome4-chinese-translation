@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "Read the frozen envelope, the v2 contract, pinned main-game source via git show, and DLC files under /workspace/tome4-dlcs/ for each source_evidence component; no writes, no terminals."
-}

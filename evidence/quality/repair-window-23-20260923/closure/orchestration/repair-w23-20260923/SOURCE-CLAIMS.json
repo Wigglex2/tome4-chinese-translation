@@ -1,5 +1,0 @@
-{
-  "f8a393e313": "quests/start-yeek.lua:23：You have been tasked to remove at least one of the threats to the yeeks.——任务列出两处威胁（Murgol 水下巢穴、ritch 隧道），完成任一即可；现译“清除……两大威胁之一”删去 at least，读作只需且只清除其中一个（删限定词类）。整条修复为“至少清除一个”一类；yeek 保持“夺心魔”（用户 2026-09-16 裁定）。",
-  "f8f18f9470": "talents/gifts/gifts.lua:44 技能类别 eyal's fury 说明：Unleash nature's fury against foes around you.——现译“向敌人释放自然的愤怒”漏 around you（周围的敌人）。整条修复。",
-  "f8f6be5a29": "timed_effects/magical.lua:2672–2692 ARCANE_VORTEX：每回合从漩涡向视野内随机敌人发射 beam（eff.src:project type=\"beam\"），路径上所有目标都受 %0.2f 奥术伤害（to all）；现译“随机对附近视野内的目标造成伤害”漏掉射线贯穿、对路径上全部目标生效。整条修复。\n与 surface 同向并补充：ARCANE_VORTEX on_timeout 有敌人时被附身目标自身先受 eff.dam，再向随机敌人发射 beam，路径上所有单位受伤；现译只写“随机对……目标造成”，漏射线贯穿与本体同时受伤。整条修复。"
-}

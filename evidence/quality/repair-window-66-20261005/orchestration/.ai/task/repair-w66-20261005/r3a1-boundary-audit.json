@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "host read all 9 native tool calls: the frozen envelope and the v2 contract, scripts that parsed only the envelope in index ranges covering all 25 entries (including its embedded terminology_snapshot, not the terminology/ files), and git show of envelope-bound main-game files at pinned 624a673 in /workspace/t-engine4; no writes, no terminals, no translation or terminology file reads."
-}

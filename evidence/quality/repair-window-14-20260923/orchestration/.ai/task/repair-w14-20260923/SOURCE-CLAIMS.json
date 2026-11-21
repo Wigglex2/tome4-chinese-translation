@@ -1,5 +1,0 @@
-{
-  "ef7d5a43a1": "chats/jewelry-store.lua:168–169 珠宝师对话：原文为冬潮之月的一部分因离太阳过近而 melted（融化）并从天空坠落，译文漏“融化”并凭空加“融入了大地，使那个地方充满能量”的因果；potent amulets 为“强力的项链”，译文“更强大的”多出比较义。忠实性缺陷，整段对照原文修复（amulet 仍用项链）。",
-  "ef9f97a2e3": "talents/psionic/psi-archery.lua:50 Guided Shot（psionic/psi-archery）：with precise telekinetic nudges 是念力微调导引箭矢的心灵异能方式，译文“射出一支导引箭精确的飞向敌人”删去念力、改写成箭自带导引，且“精确的”应作“精确地”。与 contextual 独立复核同向，宿主由 advisory 改判 confirmed（完整性）；数值部分（atk 与 crit_chance 同加 shot_boost）无误。整句修复。\n与 surface 同向：psi-archery.lua:50 漏译 telekinetic nudges（念力微调导引），“精确的”应作“精确地”。",
-  "efe21d07a2": "general/npcs/canine.lua:62 巨狼描述：snaps at you 是朝你猛咬、扑咬，译文“咆哮”把动作误译为吼叫；prowls 为潜行逡巡。与 contextual 独立复核同向，宿主由 advisory 改判 confirmed（动作误译）。整句修复。\n与 surface 同向：canine.lua:62 snaps at you 为猛咬/扑咬，“咆哮”误译动作。"
-}

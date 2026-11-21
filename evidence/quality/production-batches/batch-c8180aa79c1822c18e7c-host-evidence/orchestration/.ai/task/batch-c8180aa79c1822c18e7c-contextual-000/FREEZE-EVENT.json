@@ -1,8 +1,0 @@
-{
-  "frozen_at": "2026-09-22T08:52:46.895828+00:00",
-  "preflight_finished_at": "2026-09-22T08:48:12.389054+00:00",
-  "preflight_before_production_export_verified": true,
-  "draft_equals_exported_payload": true,
-  "candidate_identity": "f69a6c668ca2cee014d00494f6cf314a4402d5555d02c0f96872d8763f5c9489",
-  "input_sha256": "a8ad38f5f016ae3d697e0d1f0cea58f2c0032b83efebdf39056241fd9f2bec03"
-}

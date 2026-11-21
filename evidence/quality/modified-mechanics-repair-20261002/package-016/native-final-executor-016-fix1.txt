@@ -1,8 +1,0 @@
-已完成 FIX-1 唯一 target 的逐字替换。
-
-- preimage SHA 与公开 DLC 源码 SHA、摘录均匹配；来源未固定已注明。
-- 逆向整文件字节证明通过，其他 8 条及 entry1520 baseline 保持不变。
-- strict lint：30,308 条，0 错误、0 警告；`git diff --check` 通过。
-- 未 stage、commit 或创建 child，无未解决问题。
-
-完整报告：[executor-016-fix1-report.json](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-016-fix1-report.json)。

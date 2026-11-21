@@ -1,9 +1,0 @@
-[
- {
-  "revision_key": "20f6aff19f9b1d9f1a2ad7802d68a2252b42d15a3d64de94994eaae3d2c67bb6",
-  "source": "You replace your steamgun and attack with a multi-barreled bolt launcher, firing deadly chemical-infused flechettes.\n\t\t\n\t\tEach attack fires twice for %d%% weapon damage as acid and generates %d steam per hit.",
-  "target": "你把你的蒸汽枪替换成一具多管弩箭发射器，发射注入致命化学物质的毒弹。\n\n\t\t每次攻击造成两次 %d%% 酸性武器伤害，击中恢复 %d 蒸汽。",
-  "disposition": "advisory",
-  "note": "宿主补充观察：Orcs 公开源码（来源未固定）tome-orcs/data/talents/steam/heavy-weapons.lua 爆矢枪（Boltgun）说明：原文第二行是只含 \\t\\t 的空行（TAB 4），现译该空行为空（TAB 2）。仅缺空行上的行尾 TAB，补回会触发门禁 11 git diff --check，按先例（batch-2812a8e5…，见窗口31）只记 advisory，不登记修复；窗口65 改写的首句与第三行均与原文一致。"
- }
-]

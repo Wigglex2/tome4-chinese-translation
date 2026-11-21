@@ -1,9 +1,0 @@
-{
- "dispatch_id": "r4a1",
- "reason": "identity echo error: verdicts[9].revision_key echoed e487193fbfa5a2ec578a935ffafb390d6425c173a9d3457ac51f749151cddbd (dropped the 7 of ...c1737a9d...); contextual_result_check rejected (verdicts[9] does not match frozen revision order) before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w36-20260926/raw-r4a1.txt",
- "raw_output_sha256": "465bb7894aa94b33d43420614ffe323d490980a324b3150eb7aa01149dc95fa8",
- "boundary": "15 native calls read-only (own envelope, v2 contract, Cults timed_effects.lua/rift.lua); the single scan flag is the substring \"rm \" inside \"confirm its\" in a sed -n read",
- "status": "rejected; no review record published; fresh retry r4a2 (same role/purpose/workspace/lineage)",
- "host_note": "Its three claims are handled only via the retry and host checks; none is adopted from this invalid output."
-}

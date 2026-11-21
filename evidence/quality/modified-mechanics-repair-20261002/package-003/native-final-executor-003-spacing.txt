@@ -1,5 +1,0 @@
-已完成：核对冻结 preimage 和完整 old_target 后，在 `mod-tome.lua:25937` 按 new_target 插入一个 ASCII 空格；逐字节验证其余内容完全保留。
-
-doctor、strict lint（30,308 条，0 错误、0 警告）、`git diff --check` 均通过。无计划偏差或未解决问题；未修改原 FIX-1 记录及失败 lint 证据，未 stage/commit 或创建 child。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-003-spacing-report.json) 已包含前后 SHA、旧新 target、单字节范围证明和检查结果。

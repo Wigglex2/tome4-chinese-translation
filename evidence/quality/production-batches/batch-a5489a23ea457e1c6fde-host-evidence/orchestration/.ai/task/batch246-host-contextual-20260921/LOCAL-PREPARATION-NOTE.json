@@ -1,5 +1,0 @@
-{
-  "error": "Attempted unavailable contextual_result_check.canonical_bytes helper after successful preflight; no envelope/STATE/child was created.",
-  "resolution": "Used documented sorted compact JSON envelope encoding with same verified draft; validate_envelope passed before freeze.",
-  "preflight_preserved": true
-}

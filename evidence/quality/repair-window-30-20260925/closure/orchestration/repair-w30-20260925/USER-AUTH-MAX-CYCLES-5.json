@@ -1,6 +1,0 @@
-{
-  "recorded_at": "2026-09-25T15:05:14.059600+00:00",
-  "user_instruction": "后续将审批轮次放宽到5次",
-  "effect": "standing: max_cycles default 5 for this and later repair windows; supersedes the one-off cycle-4 extension",
-  "scope": "repair windows / implement review cycles"
-}

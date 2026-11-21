@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r7a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "scan_boundary.py: no writes; reads in repo and named Ashes checkout"
-}

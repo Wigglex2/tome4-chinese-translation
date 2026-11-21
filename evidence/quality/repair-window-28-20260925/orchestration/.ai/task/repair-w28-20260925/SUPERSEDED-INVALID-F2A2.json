@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "status": "rejected",
-  "reason": "reviewer wrote a scratch dump of the frozen envelope to /tmp/ctx_f2a2.txt (python3 redirect) and read it back; the dispatch is read-only, and batch 280 rejected the same class (scratch write to /tmp). Output passes contract validation but is not accepted; no review record published and its verdicts are not used.",
-  "harvested_raw": ".ai/reviews/repair-w28-20260925/raw-f2a2.txt"
-}

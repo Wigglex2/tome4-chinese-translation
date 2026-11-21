@@ -1,8 +1,0 @@
-== lane-000-0 1 37e29abbde2801185f3819a351829adeb13fc9a9b48f6e764f1ee5208215a7b3
-    "const r = await tools.exec_command({cmd:\"cat docs/paseo-translation-surface-screen-v1-contract.md\\ncat .ai/task/batch-b16d21ce8d7beaefe449/SURFACE-SCREEN-ENVELOPE-lane-000-0.json\",max_output_tokens:22000});text(r.output);\n"
-== lane-000-1 1 90a6633598b92fcb26911de7a7b074a593fe2d4de1f7233135a5c478f5777ba3
-    "const r = await tools.exec_command({cmd:\"cat docs/paseo-translation-surface-screen-v1-contract.md .ai/task/batch-b16d21ce8d7beaefe449/SURFACE-SCREEN-ENVELOPE-lane-000-1.json\",max_output_tokens:22000});text(r.output);\n"
-== lane-000-2 1 f9deb05226ebd7b37894189ec8e2f6e112b4a8224ab22e1d82ce00899284db8d
-    "const r = await tools.exec_command({cmd:\"cat docs/paseo-translation-surface-screen-v1-contract.md .ai/task/batch-b16d21ce8d7beaefe449/SURFACE-SCREEN-ENVELOPE-lane-000-2.json\",max_output_tokens:20000});text(r.output)\n"
-== lane-000-3 1 35c668df3607a57fd28e11057c8b6afbbd09536d1ca81da694be0e692b96fde0
-    "text(await tools.exec_command({cmd:\"cat docs/paseo-translation-surface-screen-v1-contract.md\",\"max_output_tokens\":18000}));text(await tools.exec_command({cmd:\"cat .ai/task/batch-b16d21ce8d7beaefe449/SURFACE-SCREEN-ENVELOPE-lane-000-3.json\",\"max_output_tokens\":24000}));\n"

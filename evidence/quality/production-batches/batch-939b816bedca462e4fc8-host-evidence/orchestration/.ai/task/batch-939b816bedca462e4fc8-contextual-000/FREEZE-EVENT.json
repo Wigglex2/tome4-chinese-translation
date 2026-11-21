@@ -1,9 +1,0 @@
-{
-  "export_completed_observed_at": "2026-09-21T14:27:54.443154+00:00",
-  "preflight_finished_at": "2026-09-21T14:23:43.952539+00:00",
-  "preflight_before_export": true,
-  "payload_matches_preflight_draft": true,
-  "candidate_identity": "040b43d05b8d4ce40036acf63fc70636e2f257bc7329b257f8b4f7163b5d96b5",
-  "input_sha256": "66655f13e34c2ecf7d41ea4f7118ce877bed4d80329f06c5b8355635bda72783",
-  "draft_sha256": "040b43d05b8d4ce40036acf63fc70636e2f257bc7329b257f8b4f7163b5d96b5"
-}

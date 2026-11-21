@@ -1,5 +1,0 @@
-已在 `mod-tome.lua` 逐字应用两条冻结 new_target；preimage、old_target、固定源码 hash 与消费者均已核验，其余内容字节不变。未 stage、commit 或创建 child。
-
-`git diff --check` 通过。strict lint 失败：Heighten Fear 冻结译文在 offsets `[52,79,88]` 缺少 ASCII 空格。按逐字修改要求未擅自调整，需 ORCHESTRATOR 裁决。
-
-[完整报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-007-fix1-report.json)

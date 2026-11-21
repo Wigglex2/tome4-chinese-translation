@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r2a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "11 次只读调用：冻结 envelope r2a1、v2 契约、/workspace/t-engine4 固定 commit 与 SOURCE-ANCHORS 指定的 /workspace/tome4-dlcs/orcs 有限源码；第 3 次调用的 terminology/*.tsv 字样是信封内 terminology_snapshot 记录的 path 字段过滤，未读当前术语库；无写入、无终端。"
-}

@@ -1,9 +1,0 @@
-{
-  "status": "passed",
-  "inverse_sha256": "97e88a25c9b7a5d5bdc94090bebffe5fd07fb963f864f173cc81fa9f1ee6a1e8",
-  "postimage_sha256": "01497ec250029207e7ccfd100de35a3c96eacd09ae1d27e08f55c73f3903a953",
-  "native_tool_calls_audited": 6,
-  "scope": "Only approved target and report plus temporary files and derived lint/doctor outputs",
-  "source_evidence": "Unchanged verified source anchors; DLC unpinned",
-  "invariants": "Full 10 target lexical boundary/placeholder/markup/newline/tab proof and LuaJIT strict proposals passed"
-}

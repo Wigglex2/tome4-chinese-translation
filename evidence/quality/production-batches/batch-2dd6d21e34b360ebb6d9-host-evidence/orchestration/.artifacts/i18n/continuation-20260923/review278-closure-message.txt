@@ -1,5 +1,0 @@
-review: finalize batch 278 and carry six repairs forward
-
-Record finalize and runtime boundary receipts for
-batch-2dd6d21e34b360ebb6d9. The six confirmed executable revisions
-start window 28 backlog; the Osmosis name remains pending.

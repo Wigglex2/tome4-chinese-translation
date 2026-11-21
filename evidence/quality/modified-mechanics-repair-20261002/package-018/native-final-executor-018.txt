@@ -1,5 +1,0 @@
-已完成本包 3 条 target 修正，完整核验计算→参数→消费者；固定 core 对象及全部所列 DLC SHA 均匹配。
-
-strictlint、proposal 严格校验、源码探针、运行键分类及 `git diff --check` 全部通过。逆向与掩码字节比较证明范围外字节未变。未 stage/commit，未创建 child。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-018-report.json) 已包含完整旧新译文、逐占位符链路、源码摘录和验证结果。DLC commit／发行版本仍未固定；独立复审及最终门禁留给宿主。

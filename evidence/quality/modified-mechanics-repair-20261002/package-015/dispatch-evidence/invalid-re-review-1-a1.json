@@ -1,9 +1,0 @@
-{
-  "reason": "Strict native reader rejected Claude cwd mismatch; not a semantic or hang diagnosis",
-  "native_sha256": "5937f5737f2581db3db62deafe25014e9cbd169c871f85b3ef0034191f3cf0f4",
-  "mismatched_cwd": [
-    "/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/package-015/sources/orcs/tome-orcs"
-  ],
-  "raw_accepted": false,
-  "action": "archive then fresh same-candidate retry"
-}

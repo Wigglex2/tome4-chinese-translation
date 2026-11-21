@@ -1,7 +1,0 @@
-{
-  "verified": true,
-  "exactly_two_requested_replacements": true,
-  "before_sha256": "6f42acf451ae67209687c359253368c25f931a3c78dd213a6e9ead4c9e788851",
-  "after_sha256": "8c65efc70256145b10393af22686a6fa1f58ab113ab3ce3b27d1ae130fb4eaa3",
-  "all_other_candidate_bytes_unchanged": true
-}

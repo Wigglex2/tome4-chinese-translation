@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "9 native calls, all reads of the frozen envelope, contract and orcs DLC source paths; no writes, no terminals"
-}

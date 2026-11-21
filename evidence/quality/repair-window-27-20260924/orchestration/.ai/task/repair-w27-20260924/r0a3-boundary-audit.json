@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "only frozen envelope, contract, bounded source paths; no root scan or current translation reads"
-}

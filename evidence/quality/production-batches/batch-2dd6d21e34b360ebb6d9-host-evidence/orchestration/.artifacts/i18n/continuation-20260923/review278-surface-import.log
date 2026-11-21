@@ -1,7 +1,0 @@
-projection-cache: hit exact key and objects verified
---- surface-import: exit=0 elapsed=1.9s projections=0 projection_elapsed=0.0s
-{
-  "batch_id": "batch-2dd6d21e34b360ebb6d9",
-  "imported": 80,
-  "ok": true
-}

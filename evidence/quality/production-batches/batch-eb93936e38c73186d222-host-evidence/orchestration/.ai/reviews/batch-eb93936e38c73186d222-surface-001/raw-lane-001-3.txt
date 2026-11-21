@@ -1,1 +1,0 @@
-{"candidate_identity":"04c37611edb8cc8dbf3d3da37f6ae5ab493bcd64707b2c8ee1089e65a4798778","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"913d7afe257f0845eb5028d81a9d4ec7853f2009c25f5b302837ec4ed73efbe4","observation":"原文承诺痛苦最多持续“a couple of weeks”（两周），译文“最多只要几周的时间”将明确的两周上限泛化为几周。","verdict":"ISSUE"}]}

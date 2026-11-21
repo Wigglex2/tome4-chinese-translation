@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 17,
-  "observed": "read only its frozen envelope, the v2 contract and bounded reads of the Orcs source files named in the envelope (pocket-time.lua, amakthel.lua, other.lua, floor.lua, chemistry.lua, steam.lua); the rm write-pattern hit is the substring in \"term records\"; no writes, no terminal, no other .ai/task reads"
-}

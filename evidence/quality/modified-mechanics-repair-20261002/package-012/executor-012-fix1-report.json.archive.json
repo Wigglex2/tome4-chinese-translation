@@ -1,9 +1,0 @@
-{
-  "original_filename": "executor-012-fix1-report.json",
-  "original_size": 11997223,
-  "original_sha256": "ac68fc6951edd2403d9c871e5194d1fae5fb80713f5d352b753b3475e23469cc",
-  "gzip_file": "executor-012-fix1-report.json.gz",
-  "gzip_sha256": "0a2d42ce928c63b42a678ddb48a54ef1811fac7f5249f46ac7c91dbba8da2e07",
-  "roundtrip_exact": true,
-  "reason": "Preserve exact oversized executor report without expanding repetitive protected-file hash inventory in review diff."
-}

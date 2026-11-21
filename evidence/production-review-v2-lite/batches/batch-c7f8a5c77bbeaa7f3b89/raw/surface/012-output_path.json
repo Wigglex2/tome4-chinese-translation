@@ -1,1 +1,0 @@
-{"candidate_identity":"0e5fa64ef9354c50623d5daf2c5ed352afeba1adf5de6cd1cdb1ed1ce3997b56","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"de318d198dc60e364e7ab56941eeec5ab7822e60d5d00058e8536ffc90a10f6b","observation":"第4、5个 %d 参数顺序颠倒：原文依次为额外伤害、持续回合，译文依次用于回合、额外伤害","verdict":"ISSUE"}]}

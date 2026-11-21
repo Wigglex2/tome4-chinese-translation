@@ -1,9 +1,0 @@
-只返回完整修订中文，不解释、不用工具、不写文件。仅修正下述问题，其余文字、占位符、标记保留。
-要求：恢复源分段。
-现译：使用蒸汽进行子弹的过热处理。
-		接下来的 %d 回合内，你的子弹会点燃目标，在 5 回合内造成 %0.2f 火焰伤害（大多数射击技能一次发射两枚弹药）。
-		伤害随蒸汽强度提高。
-		一次只能使用一种弹药强化能力。
-换行对照英文：By sending a stream of hot steam over your bullets you overheat them. For the next %d turns, each bullet will set the target ablaze, making it burn for %0.2f fire damage over 5 turns (most of your shooting talents fire two bullets at once).
-		Damage will increase with Steampower.
-		Only one bullet enhancement can be used at once.

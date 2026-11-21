@@ -1,9 +1,0 @@
-{
-  "translation_commit": "a2c6c9797cfaec6ddd116935bae921a85448599d",
-  "parent": "ab5ab856a02ac3f8b9e3bbd1ed71c90769c78ee6",
-  "files_sha256": {
-    "tome-cults.lua": "cd42a5416fd70a18e24954eb2c2cbe5419876e1add46b1190da35899a6aba402"
-  },
-  "stdout": "[develop a2c6c979] fix(i18n): repair window 36 translation issues\n 1 file changed, 70 insertions(+), 71 deletions(-)",
-  "recorded_at": "2026-09-26T10:56:59.131591+00:00"
-}

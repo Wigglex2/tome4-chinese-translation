@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "host read all 8 native tool calls: the frozen envelope, the v2 contract, and one script that read only the envelope-bound source files (pinned main-game files via git show at 624a673, DLC files under the three /workspace/tome4-dlcs checkouts at the envelope paths) with SHA-256 checks against the frozen anchors; no writes, no terminals, no translation or terminology reads."
-}

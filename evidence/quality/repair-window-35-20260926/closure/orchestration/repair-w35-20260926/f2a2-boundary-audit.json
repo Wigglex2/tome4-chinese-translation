@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "12 tool calls; reads of envelope/contract and the Cults DLC checkout at /workspace/tome4-dlcs/cults named by the input; one /tmp/w35f2a2.txt scratch write (authorized 2026-09-25); no repository/workspace writes"
-}

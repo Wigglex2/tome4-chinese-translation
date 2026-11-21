@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "v2 contract, own frozen envelope (python3 json reads, one Read of its own tool-results spill file), then bounded sed/grep of named files under /workspace/tome4-dlcs/cults and /workspace/tome4-dlcs/ashes-urhrok (one ls/find limited to those two checkouts to locate files); no /workspace scan, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; final call only prints the JSON; no writes"
-}

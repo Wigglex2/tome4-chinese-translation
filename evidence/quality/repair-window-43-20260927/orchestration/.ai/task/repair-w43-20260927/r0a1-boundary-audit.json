@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 17,
-  "observed": "17 native tool calls; reads limited to the envelope, contract and cited Orcs source files; 2 pattern hits for 'rm ' were substrings of 'confirm ' inside read-only sed justifications (steam.lua:235-275, turrets.lua:435-475), not commands; no writes, no terminals."
-}

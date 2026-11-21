@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 5,
-  "observed": "5 次只读调用：冻结 envelope f0a2、v2 契约、/workspace/t-engine4 固定 commit（git show deeprock.lua 等）；扫描标记的 rm 为 “Deeprock Form” 字样误报；无写入、无终端。"
-}

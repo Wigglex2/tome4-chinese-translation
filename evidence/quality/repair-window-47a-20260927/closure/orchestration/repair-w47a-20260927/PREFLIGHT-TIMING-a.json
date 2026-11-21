@@ -1,1 +1,0 @@
-{"command":"preflight","elapsed_seconds":124.57208573800744,"failure_step":null,"kind":"production_repair_step_timing_v1","projection_calls":1,"projection_elapsed_seconds":120.8089620770188,"projection_samples_seconds":[120.8089620770188],"schema_version":1,"steps":[{"elapsed_seconds":124.5346929130028,"exit_code":0,"step":"preflight:batch-4a7dd7135bbe1a68607d"}],"success":true}

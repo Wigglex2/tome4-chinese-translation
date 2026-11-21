@@ -1,5 +1,0 @@
-已按 SPACING-0 对 `tome-cults.lua` 的 1191 target 精确增加一个 ASCII 空格。原 SHA/preimage 匹配；完整文件反向替换后逐字节一致。
-
-严格 lint：30308 条，0 错误、0 警告；`git diff --check` 通过。无偏差或未解决项，未 stage/commit 或创建 child。
-
-旧新 target、SHA 和字节证明已写入[报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-013-spacing-report.json)。

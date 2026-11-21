@@ -1,7 +1,0 @@
-{
-  "status": "passed",
-  "calls_inspected": 16,
-  "boundary": "Frozen input, active contract, own /tmp rendering and pinned core Git objects; no workspace mutations",
-  "verdicts": "10 OK",
-  "native_final": "canonical harvested and strict parsed"
-}

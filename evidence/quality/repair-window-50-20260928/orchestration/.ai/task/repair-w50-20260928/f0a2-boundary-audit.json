@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "read only its frozen envelope, the v2 contract, its own saved tool-result file and files inside the cults/orcs checkouts (one ls of those checkout roots); no writes; OUTPUT INVALID (truncated, see INVALID-F0A2.json)"
-}

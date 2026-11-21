@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "nine read-only tool calls: the frozen envelope and the v2 contract under the repository root; no DLC checkout, no /workspace enumeration, no writes"
-}

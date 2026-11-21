@@ -1,7 +1,0 @@
-已完成 FIX-4 唯一 target 的逐字替换。其余8条及 entry1520 holdout 保持不变。
-
-固定 core commit、公开 DLC SHA 锚点均通过核验；DLC 来源未固定已在报告中注明。逆向替换可完整还原 preimage。
-
-strict lint：30308条，0错误、0警告；`git diff --check` 通过。未 stage/commit，未创建 child，无计划偏差或未解决项。
-
-[完整报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-016-fix4-report.json)

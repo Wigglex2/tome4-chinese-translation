@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 5,
-  "observed": "host read all 5 native tool calls: the envelope and the v2 contract (cat, sed, python json reads of the envelope), then reads inside the Orcs DLC root listed in the envelope (engineering.lua, other.lua, heavy-weapons.lua line ranges, a High Priest grep and a find under that root); read-only, no writes, no terminals"
-}

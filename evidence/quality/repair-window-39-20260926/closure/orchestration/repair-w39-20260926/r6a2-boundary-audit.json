@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r6a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "8 native calls: own envelope, the v2 contract, and one anchored Orcs file (steam/physics.lua) listed in SOURCE-ANCHORS; no writes, no terminal"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "read only its frozen envelope, the v2 contract and bounded grep/sed reads inside the Orcs checkout named in the envelope (/workspace/tome4-dlcs/orcs: steam.lua, chemistry.lua, physics.lua, avoidance.lua, other.lua, amakthel.lua, floor.lua, energies.lua); no writes, no terminal, no other .ai/task reads"
-}

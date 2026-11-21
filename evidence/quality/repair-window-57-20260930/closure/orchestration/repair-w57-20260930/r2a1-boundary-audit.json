@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r2a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 34,
-  "observed": "34 native tool calls: reads of the frozen envelope, the v2 contract and pinned/anchored source only; no writes or terminals. Output INVALID: the native session contains a Codex 'compacted' record (context compaction), which the native parser rejects by design; not harvested."
-}

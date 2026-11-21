@@ -1,8 +1,0 @@
-{
-  "commit": "023dcd03addcd342125f1c8908302250ec4af012",
-  "started_at": "2026-09-21T14:38:24.319640+00:00",
-  "finished_at": "2026-09-21T14:42:04.203066+00:00",
-  "exit_code": 0,
-  "stdout": "{\n  \"batch_id\": \"batch-939b816bedca462e4fc8\",\n  \"commit\": \"023dcd03addcd342125f1c8908302250ec4af012\",\n  \"ok\": true\n}\n",
-  "stderr": ""
-}

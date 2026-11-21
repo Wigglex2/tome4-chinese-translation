@@ -1,1 +1,0 @@
-NEW_CONTRACT_FAILED: translation_v2_convergence: v2 terminal three-dimensional coordinates must be unique

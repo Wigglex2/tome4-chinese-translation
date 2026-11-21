@@ -1,8 +1,0 @@
-{
-  "reason": "unbound previous finalized batch runtime input occupying reused slot; no current contextual candidate exists",
-  "old_committed_path": "evidence/production-review-v2-lite/batches/batch-a5489a23ea457e1c6fde/raw/contextual/004-input_path.json",
-  "preserved_at": ".artifacts/i18n/continuation-20260922/review247-stale-contextual-input-from-246.json",
-  "sha256": "850714ce7125f999ec9f8ae55387727c49daac07c1ba5c68b0883edd2579fa43",
-  "checkpoint_sha256_unchanged": "d5d8cae6cfcf0e0d39c8328b2144af984be7406130a8d64547d78868acc521e9",
-  "checked_at": "2026-09-22T03:53:20.814503+00:00"
-}

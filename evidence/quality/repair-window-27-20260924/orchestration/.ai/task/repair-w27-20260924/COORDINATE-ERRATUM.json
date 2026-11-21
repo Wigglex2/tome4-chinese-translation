@@ -1,8 +1,0 @@
-{
-  "reason": "Host assigned both RE_REVIEW and FINAL_REVIEW in cycle 2 attempt=1; checker requires unique (cycle,attempt,member) coordinates.",
-  "correction": "FINAL_REVIEW f2a1 logical record attempt changed from 1 to 2 before DONE and publication; dispatch ID, envelope, raw bytes, SHA, reviewer, translation, all gate logs unchanged. The f2a1 filename remains the immutable dispatch label.",
-  "prior_record": ".ai/task/repair-w27-20260924/F2A1-record-before-coordinate-correction.json",
-  "failed_check": ".ai/task/repair-w27-20260924/DONE-check-coordinate-failure.json",
-  "corrected_record": ".ai/reviews/repair-w27-20260924/f2a1.json",
-  "recorded_at": "2026-09-24T17:03:19.395935+00:00"
-}

@@ -1,8 +1,0 @@
-已修改 `mod-tome.lua` 中授权的 10 条 target，覆盖 10 个 confirmed claim。
-
-- 固定 core 源码 SHA、计算→参数→消费者核验完成；本包无 DLC 输入。
-- 35 个占位符及全部非 target 字段保持不变；逆向替换逐字节还原 baseline。
-- strict lint、strict proposal、运行键检查、`git diff --check` 均通过。
-- 未 stage/commit、未创建 child。源码缺失和范围外疑点已记录，不宣称游戏实现已修复。
-
-完整成果见 [executor-011-report.json](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-011-report.json)。

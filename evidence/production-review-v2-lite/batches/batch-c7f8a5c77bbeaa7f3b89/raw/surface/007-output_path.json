@@ -1,1 +1,0 @@
-{"candidate_identity":"56df91c73ce47e9011eea5f340f08dbad81a6c72060c800e53defb37ff5b8300","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"bf53a64af9a458e6d4f2ee76bee9bebafde3195aeee2237004c575f089dc912a","observation":"占位符参数顺序被破坏：原文前三项为 %d%%、%s、%d%%，译文为 %d%%、%d%%、%s","verdict":"ISSUE"}]}

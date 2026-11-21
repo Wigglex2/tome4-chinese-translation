@@ -1,1 +1,0 @@
-{"batch_id":"batch-fe19bbe5e5898a0c3547","catalog_id":"75472e42602fb1f9a44d165829a95a5c1deaaad8fde9f56fa8db5c6d187c8c6f","evidence_commit":"70a0f96223d1596806ebafc37cca645fb06caea0","items":2,"ok":true,"workset":"/workspace/tome4-chinese-translation/.artifacts/i18n/repair-window/window4-20260922-batch247-preflight.json"}

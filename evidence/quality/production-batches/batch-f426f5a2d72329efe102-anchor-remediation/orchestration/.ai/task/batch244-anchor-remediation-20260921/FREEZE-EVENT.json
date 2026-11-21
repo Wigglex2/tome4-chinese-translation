@@ -1,8 +1,0 @@
-{
-  "frozen_at": "2026-09-21T13:55:05.108664+00:00",
-  "preflight_finished_at": "2026-09-21T13:54:44.972720+00:00",
-  "candidate_identity": "4c638a41e4f667fc2e9642de2b997455139f17f96d24cd150071fb9f25916be0",
-  "input_sha256": "db85e642cf1d6710bff236cad07c87062ed72a04cb5c78d7778b159212783e38",
-  "preflight_before_freeze": true,
-  "same_payload_as_original": true
-}

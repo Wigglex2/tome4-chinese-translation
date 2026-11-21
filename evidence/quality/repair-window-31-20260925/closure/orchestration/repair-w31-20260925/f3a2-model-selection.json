@@ -1,7 +1,0 @@
-{
-  "selected_at": "2026-09-25T17:35:12.155941+00:00",
-  "provider": "claude/claude-opus-5-5",
-  "modeId": "auto",
-  "thinkingOptionId": "medium",
-  "basis": "window 31 SPEC: REVIEW uses GPT-6 Sol; FINAL_REVIEW uses Opus 5.5"
-}

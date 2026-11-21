@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "Read the f1a2 envelope and v2 contract, its own /tmp scratch extract (authorized), files under /workspace/tome4-dlcs/orcs, and the fixed-commit timed_effects in /workspace/t-engine4 for SHOCKED; no repository writes, no terminals."
-}

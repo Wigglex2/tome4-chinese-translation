@@ -1,7 +1,0 @@
-只返回完整修订中文，不解释、不用工具、不写文件。仅修正下述问题，其余文字、占位符、标记保留。
-要求：恢复源分段。
-现译：施展一次毁灭性的踢技，造成 %d%% 伤害。
-		如果攻击命中，对方的大脑受到伤害，不能使用技能，持续 %d 回合，同时你获得 2 连击点。
-		该效果无法通过豁免抵抗，但可以被闪避，并会检查混乱免疫。
-换行对照英文：Deliver a devastating axe kick dealing %d%% damage. If the blow connects your target is brain damaged, causing all talents to fail for %d turns and earning 2 combo points.
-		This effect cannot be saved against, though it can be dodged and checks confusion immunity.

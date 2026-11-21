@@ -1,8 +1,0 @@
-evidence/quality/repair-window-9-20260923/closure/orchestration/repair-w9-20260923/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 
-evidence/quality/repair-window-9-20260923/closure/orchestration/repair-w9b-20260923/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 
-evidence/quality/repair-window-9-20260923/orchestration/.ai/task/repair-w9-20260923/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 
-evidence/quality/repair-window-9-20260923/orchestration/.ai/task/repair-w9b-20260923/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 

@@ -1,9 +1,0 @@
-{
-  "translation_commit": "941824e9642823b8a3575eee10bea5217be2afc5",
-  "parent": "06ac4b57ef45885c087b06f02f602a28ada443db",
-  "files_sha256": {
-    "tome-ashes-urhrok.lua": "e740a64103cdb6a166d1abf9a1e59bc5749aa16f482f5fbe6719d13da014eb54"
-  },
-  "stdout": "[develop 941824e9] fix(i18n): repair window 30 translation issues\n 1 file changed, 50 insertions(+), 52 deletions(-)",
-  "recorded_at": "2026-09-25T15:23:47.393011+00:00"
-}

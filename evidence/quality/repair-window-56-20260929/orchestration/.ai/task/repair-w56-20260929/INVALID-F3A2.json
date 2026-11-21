@@ -1,9 +1,0 @@
-{
- "dispatch_id": "f3a2",
- "reason": "truncated result: only 2 of 29 verdicts, and verdicts[1].revision_key echoed as the 8-character prefix 3af81c1b; contextual_result_check rejected before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w56-20260929/raw-f3a2.txt",
- "raw_output_sha256": "efe5c22c1b47c7684d218c44e8471bbf99dfe8c1ebfdce8a3e73df431012baac",
- "boundary": "8 native calls read-only (own envelope, v2 contract, repo root); no writes",
- "status": "rejected; no review record published; fresh retry f3a3 (same role/purpose/workspace/lineage, FINAL_REVIEW cycle 3 attempt 3)",
- "host_note": "No verdict from this invalid output is adopted. Same failure pattern as windows 37 f1a2 and 38 f2a2/f2a3: the review completes read-only and collapses only in the final JSON emission."
-}

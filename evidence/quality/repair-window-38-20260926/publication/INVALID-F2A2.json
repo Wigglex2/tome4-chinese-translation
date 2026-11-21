@@ -1,9 +1,0 @@
-{
- "dispatch_id": "f2a2",
- "reason": "truncated result: only 3 of 24 verdicts, and verdicts[2].revision_key echoed as the placeholder __K2__; contextual_result_check rejected before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w38-20260926/raw-f2a2.txt",
- "raw_output_sha256": "9289896ef8cc4678350525a2e4777bad842797ba01853732084332690e2b589f",
- "boundary": "12 native calls read-only (own envelope, v2 contract, an authorized /tmp scratch extract, files under /workspace/tome4-dlcs/cults and /workspace/tome4-dlcs/orcs, fixed-commit timed_effects in /workspace/t-engine4); no repository writes",
- "status": "rejected; no review record published; fresh retry f2a3 (same role/purpose/workspace/lineage, FINAL_REVIEW cycle 2 attempt 3)",
- "host_note": "No verdict from this invalid output is adopted."
-}

@@ -1,8 +1,0 @@
-paseo workspace ls --json 失败（rc=1）：(node:7) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
-(Use `node --trace-warnings ...` to show where the warning was created)
-{
-  "error": {
-    "code": "DAEMON_NOT_RUNNING",
-    "message": "Cannot connect to daemon at 0.0.0.0:6767: Transport closed (code 1006)"
-  }
-}

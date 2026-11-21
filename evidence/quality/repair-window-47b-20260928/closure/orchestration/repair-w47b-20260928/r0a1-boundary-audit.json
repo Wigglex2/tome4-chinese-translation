@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "reads confined to the frozen envelope and the v2 contract; 10 native tool calls, no write-like commands"
-}

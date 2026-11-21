@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 native calls; reads limited to the frozen envelope, the v2 contract, the anchored Orcs checkout and pinned t-engine4; one scratch write to /tmp/w44f0a2.txt (authorized /tmp scratch, 2026-09-25); no repository writes, no terminals"
-}

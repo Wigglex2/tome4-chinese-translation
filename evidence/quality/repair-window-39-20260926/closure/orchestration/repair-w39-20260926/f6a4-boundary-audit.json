@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f6a4",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "12 native calls read-only (own envelope, v2 contract, anchored Orcs files); no repository writes"
-}

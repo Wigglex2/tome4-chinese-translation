@@ -1,7 +1,0 @@
-{
-  "fixed_source_anchors_verified": 31,
-  "all_excerpts_hash_verified": true,
-  "exact_inverse_target_range_verified": true,
-  "formula_probe_reproduced": "7 BodyShot / 35 Blightzone cases",
-  "non_target_fields": "host-validation-009-c0.json"
-}

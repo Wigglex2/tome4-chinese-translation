@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 次只读调用：冻结 envelope、v2 契约、/workspace/t-engine4 固定 commit（shadows.lua、magical.lua 等）；一次把 envelope 摘录写入 /tmp/w59f1a2.txt（2026-09-25 授权的 /tmp scratch）；未读当前译文、术语库或其他 task/review；无仓库写入、无终端。"
-}

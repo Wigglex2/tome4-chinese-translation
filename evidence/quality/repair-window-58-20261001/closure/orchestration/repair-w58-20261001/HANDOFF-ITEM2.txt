@@ -1,4 +1,0 @@
-2. 窗口 58 已完成（第373、374批确认的 3 条）：age-allure 副歌“嘿，我，现为守卫”→你（4 处）；fay-willows 骷髅转而去夺取城门、步步逼近的亡灵大军、排成射击队列，以及 FINAL 补出的两处 lockstep“步调一致”；pocket-time 精通其中几项、与吸血鬼领主正面交锋、含糊不清地咒骂了一通不公平。复审路径：execute-01 → REVIEW r0a1 3 ISSUE 全不采纳（1 驳回、2 advisory）→ FINAL f0a2 1 确认（lockstep）→ execute-02 → RE r1a1 1 advisory → FINAL f1a2 越界 grep ashes-urhrok 拒收 → f1a3（Opus 5.5）3/3，cycle 1 收敛；门禁 17/17。
-   模板为窗口58：`.artifacts/i18n/repair-w58-20261001/setup_window58.py`＋`SPEC-TEMPLATE.md`＋`HOST-SUPPLEMENT-CLAIMS.json`、`wd.sh`、`check_siblings.py`（须传 WORKSET 路径）；宿主辅助脚本 `w58-tr.sh` 等在 `.artifacts/i18n/continuation-20260923/tmp-helpers-20260929/`（已 gitignore）。setup 后要手设 STATE.candidate_author_agent_id，freeze_review.py 简报条数“审N条”要按窗口改。
-   advisory carry_forward：`2822ed0142` 食人魔化歌（All Star 戏仿）多句押韵意译偏离原文（stasis、“until we say it's ogre”、the years'll start coming），整首重译属歌词策略，successor 审核时再评估；`e2c9218ea9` 已在本窗口修复 lockstep。
-   窗口 59 积压 **0** 条。

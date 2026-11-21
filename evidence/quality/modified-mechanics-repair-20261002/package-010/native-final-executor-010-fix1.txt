@@ -1,5 +1,0 @@
-已按 FIX-1 逐字替换两条 target，其余 8 条及范围外字节保持不变，逆向字节验证通过。
-
-固定源码机制核验完成；strict lint 检查 30,308 条译文，0 错误、0 警告；`git diff --check` 通过。无计划偏差或未决实现问题，未 stage、commit 或创建 child。
-
-完整成果见[本轮报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-010-fix1-report.json)。

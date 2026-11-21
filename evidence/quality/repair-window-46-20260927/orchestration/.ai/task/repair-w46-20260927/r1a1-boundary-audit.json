@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "read only its frozen envelope, the v2 contract and the frozen Orcs source files named in the envelope (chemistry.lua, physics.lua, avoidance.lua), with sha256sum checks; escalated reads were read-only; the rm write-pattern hit is the substring in \"term facts\"; no writes, no terminal, no other .ai/task reads"
-}

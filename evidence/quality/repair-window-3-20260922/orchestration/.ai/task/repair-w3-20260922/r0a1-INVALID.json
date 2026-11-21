@@ -1,5 +1,0 @@
-{
-  "reason": "verdicts[3] revision_key has an extra trailing c; strict frozen revision order mismatch. Whole r0a1 attempt invalid; no terminal review records.",
-  "uncreated_dispatch": "r0a1l4",
-  "action": "Wait for existing siblings natural completion, retain diagnostics, archive all, fresh four-member attempt 2."
-}

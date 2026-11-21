@@ -1,5 +1,0 @@
-{
-  "reason": "raw response includes prose before JSON; strict whole-document parsing rejects; raw preserved unchanged",
-  "raw_sha256": "42a5bc6c38507335db0addfc816e9c0409ff50b33008c50b396aa250f1163540",
-  "raw_edited": false
-}

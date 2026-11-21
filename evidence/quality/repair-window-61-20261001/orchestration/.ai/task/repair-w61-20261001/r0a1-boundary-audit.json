@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 7,
-  "observed": "Read only the frozen envelope, the v2 contract, and pinned/DLC source under /workspace/t-engine4 and /workspace/tome4-dlcs/{ashes-urhrok,cults}; no writes, no terminals."
-}

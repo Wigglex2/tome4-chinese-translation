@@ -1,5 +1,0 @@
-EXECUTOR；本次仅返回一条修订译文，不用工具、不写文件、不创建子代理。只输出完整中文译文文本，不解释、不加编号或代码块。最小修改，保持占位符类型和参数语义、颜色标记，换行对齐英文；数值占位符前后留 ASCII 空格。
-英文：The target's fire resistance is reduced by %d%%, and the target is highly vulnerable to the flames of the fearscape. When the effect ends, the target will take %d fire damage. This damage will increase by %d%% of all damage taken while under torment
-现译：目标的火焰抗性下降 %d%%，并且极易受到恐惧空间火焰的伤害。效果结束时将受到 %d 火焰伤害，该伤害还会增加效果期间所受总伤害的 %d%%。
-修正要求：统一本条为恶魔空间。
-源码事实：FIERY_TORMENT的fearscape与同DLC技能torture/fearfire/races的Fearscape是同一地点；配套技能现译均恶魔空间，官方本条亦恶魔空间。术语记录属newLore category，不机械套标签，按配套引用关系确认不一致。

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "12 tool calls: read frozen envelope, v2 contract, pinned t-engine4 sources via git; /tmp scratch only (authorized); no repo writes, no terminals; 53/53 OK"
-}

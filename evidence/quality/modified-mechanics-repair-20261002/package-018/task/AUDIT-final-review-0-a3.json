@@ -1,7 +1,0 @@
-{
-  "status": "passed",
-  "calls_inspected": 6,
-  "read_boundary": "Own frozen input, contract, frozen sources and pinned core Git objects only; SHA checked",
-  "verdicts": "3 OK",
-  "native_final": "canonical harvested and strict parsed"
-}

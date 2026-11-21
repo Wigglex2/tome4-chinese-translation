@@ -1,7 +1,0 @@
-EXECUTOR；本次仅返回一条修订译文，不用工具、不写文件、不创建子代理。只输出完整中文译文文本，不解释、不加编号或代码块。最小修改，保持占位符类型和参数语义、颜色标记，换行对齐英文；数值占位符前后留 ASCII 空格。
-英文：Activate the rune to teleport randomly in a range of %d.
-		Afterwards you stay out of phase for %d turns. In this state all new negative status effects duration is reduced by %d%%, your defense is increased by %d and all your resistances by %d%%.
-现译：激活这个符文会使你在 %d 码范围内随机传送。
-		之后，你会脱离相位 %d 回合，所有新的负面状态持续时间减少 %d%%， 闪避增加 %d， 全体伤害抗性增加 %d%%。
-修正要求：改为脱离现实。
-源码事实：同样施加EFF_OUT_OF_PHASE，冻结术语要求统一沿用效果定义脱离现实。

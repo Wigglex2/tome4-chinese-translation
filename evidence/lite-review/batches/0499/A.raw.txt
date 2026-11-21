@@ -1,5 +1,0 @@
-{"batch":"0499","lane":"A","verdicts":[
- {"id":"b3c1abe67f81","verdict":"ISSUE","observation":"第2行“提升了 （+%d”在全角括号前多出半角空格，把句子断开；且 detect 'power' 译“侦察强度”与库内同一陷阱侦测强度概念的主流译法“侦测强度”（mod-tome.lua 21452/22269/23643/26318 等 15 处）不一致。机制本身正确：survival.lua:110 trapDetect→see_traps，:119-124 callbackOnEffectSave 仅在未成功豁免时以 save-savePenalty 重掷，:137 参数 -savePenalty。","suggestion":"你拥有了更高级的自我保护感知力，敏锐的直觉让你察觉到他人会忽略的危险。\n\t\t你感知陷阱的能力提升了（+%d 点侦测强度）。\n\t\t对你发动的暴击，其暴击加成伤害降低 %0.1f%%； 攻击者因未被你看见而获得的伤害加成倍率减小 %d%%。\n\t\t你获得一次机会重新抵抗未成功抵抗的负面效果，豁免为正常豁免 %+d。\n\t\t侦测强度和额外豁免几率随灵巧提升。"},
- {"id":"47637b49b4fc","verdict":"OK"},
- {"id":"ee4d558473eb","verdict":"OK"}
-]}

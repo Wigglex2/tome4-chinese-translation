@@ -1,5 +1,0 @@
-{
-  "from": ".ai/task/mechanics-rollback-20261003/fix-1-validation",
-  "to": ".artifacts/i18n/mechanics-rollback-20261003/fix-1-validation",
-  "reason": "Target edits valid. Executor created only derived fix-1-validation files under .ai/task despite no-.ai restriction (ambiguous task-directory wording did not supersede restriction); host relocated them into allowed artifact directory after archive. No preexisting .ai file changed."
-}

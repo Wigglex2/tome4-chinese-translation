@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "read its frozen envelope, the v2 contract and anchored Orcs source under /workspace/tome4-dlcs/orcs (timed_effects/mental.lua, talents/steam/physics.lua and steam.lua, one mistyped path under the same checkout); two reads requested sandbox escalation (require_escalated) for read-only commands; no write, terminal or git calls; the rm-pattern hits are the words 'confirm'/'verification' in justifications"
-}

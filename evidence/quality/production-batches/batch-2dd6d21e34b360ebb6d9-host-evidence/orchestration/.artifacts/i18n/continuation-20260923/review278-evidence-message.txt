@@ -1,7 +1,0 @@
-review: record batch 278 source-backed translation audit
-
-Batch batch-2dd6d21e34b360ebb6d9: 80 frozen revisions, 73 done,
-6 repair_required, 1 blocked pending a family naming decision.
-Eight accepted surface lanes and two contextual runs were independently
-adjudicated against verified source snapshots. Preserve rejected retries
-and lifecycle evidence; no translation or terminology changes in this batch.

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 native calls: read contract and frozen envelope; git show of pinned 624a673 magical-combat.lua and Combat.lua; read Cults nether.lua/races.lua under /workspace/tome4-dlcs/cults with SHA check; one ls of the Cults checkout root. terminology/*.tsv strings in call 5 are path-field filters over the frozen snapshot, not file reads. No writes."
-}

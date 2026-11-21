@@ -1,1 +1,0 @@
-ERROR: frozen source-facts candidate differs; use batch recovery/refreeze boundary

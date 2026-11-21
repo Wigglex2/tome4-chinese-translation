@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "11 native calls read-only: frozen envelope, v2 contract doc, repo root; no writes"
-}

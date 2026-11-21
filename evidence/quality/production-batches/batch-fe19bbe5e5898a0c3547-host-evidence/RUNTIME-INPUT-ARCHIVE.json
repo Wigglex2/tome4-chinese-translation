@@ -1,9 +1,0 @@
-{
-  "batch_id": "batch-fe19bbe5e5898a0c3547",
-  "finalize_commit": "70a0f96223d1596806ebafc37cca645fb06caea0",
-  "committed_path": "evidence/production-review-v2-lite/batches/batch-fe19bbe5e5898a0c3547/raw/contextual/004-input_path.json",
-  "preserved_runtime_path": ".artifacts/i18n/continuation-20260922/review247-finalized-runtime-contextual-input.json",
-  "sha256": "fe6acd80c69ae5e42410151c4580f236b24db6a48408045af4c74443683a5969",
-  "archived_at": "2026-09-22T04:14:49.207324+00:00",
-  "reason": "finalized unbound runtime slot archived to avoid old-batch collision; committed evidence unchanged"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "reads confined to the frozen envelope, the v2 contract and the pinned public sources for flagged entries; 10 native tool calls; one read request routed with sandbox_permissions=require_escalated to read the frozen long-form entries (read-only); scan hit on 'rm ' is the text 'long-form entries', no write-like commands"
-}

@@ -1,1 +1,0 @@
-{"candidate_identity":"cafd87b4c22e9f18bc7f345d19140a37f54bb648c78b5e52b8354257c426d0df","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"2605bebe43e74395f10a2bba011e77f59aa23ab03aa5b0e437f89773fb244af9","verdict":"OK"},{"entry_revision_identity":"2837418f95ae7a37339d99e9ac112298cdf0ac3f6e4395c3c07fe7f83f13cea2","verdict":"OK"}]}

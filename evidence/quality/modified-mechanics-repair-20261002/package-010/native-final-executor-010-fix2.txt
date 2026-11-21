@@ -1,5 +1,0 @@
-已按 FIX-2 逐字替换 mod-tome.lua 唯一 target，明确技能在召唤时获得，等级取决于召唤时召唤者等级。
-
-固定源码哈希和 preimage 核对通过；逆向替换与原文件逐字节一致，其余九条及范围外字节保持。strict lint、git diff --check 均通过。未 stage、commit 或创建 child，无未决项。
-
-[完整执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-010-fix2-report.json)

@@ -1,6 +1,0 @@
-{
-  "at": "2026-09-23T09:17:21.085817+00:00",
-  "sha256": "ee6a083ba56e81f2788062539caeaf551f1c8be0d03796ed0fa99057d5895090",
-  "tests": "duplicate mapping/FP, pending exclusion, macro vs micro passed",
-  "reference_policy": "Primary frozen-reference score plus separately reported novel-supported findings; any expanded-reference sensitivity applies uniformly to all arms."
-}

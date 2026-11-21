@@ -1,9 +1,0 @@
-已完成 cycle 6 FIX。
-
-- 仅修改 [tome-ashes-urhrok.lua](/workspace/tome4-chinese-translation/tome-ashes-urhrok.lua:620) 中 `5e4738cdc1…` target，落实 `host_whole_entry_precheck` 7 项。
-- 保持专名、markup、段落数和 LF 结构不变。
-- LuaJIT exact：通过，900 条记录，相对 baseline 恰 24 个 target 变化。
-- Strict lint：30,308 条，0 errors、0 warnings。
-- `git diff --check`：通过。
-- 遵循 Paseo EXECUTOR 单写入边界，未修改 `.ai/task`、其他译文、术语或旧证据；未 stage、commit、push，也未创建 agent。
-- 无计划偏差或未解决问题。

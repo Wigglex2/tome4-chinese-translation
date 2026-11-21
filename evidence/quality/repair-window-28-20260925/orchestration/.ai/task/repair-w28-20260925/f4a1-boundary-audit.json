@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "scan_boundary.py: only write is /tmp/items.txt (allowed per USER-AUTH-TMP-WRITES.json); reads limited to repo envelope/contract, named Ashes checkout; one grep of /workspace/t-engine4 working tree damage_types.lua (FIREBURN) instead of git show at pinned 624a673 \u2014 read-only provenance deviation, noted, not relied on for any ISSUE"
-}

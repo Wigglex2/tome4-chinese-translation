@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "host read all 11 native tool calls: the frozen envelope, the v2 contract, pinned main-game angolwen.lua via git show at 624a673, and the envelope-bound Cults lore file kroshkkur.lua (one mistyped path, then rg --files limited to the Cults checkout to locate it, SHA-256 checked against the frozen anchor); no writes, no terminals, no translation or terminology reads."
-}

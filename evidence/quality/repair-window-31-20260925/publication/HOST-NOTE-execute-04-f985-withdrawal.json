@@ -1,5 +1,0 @@
-{
-  "dispatch_id": "execute-04",
-  "recorded_at": "2026-09-25T17:26:19.532677+00:00",
-  "note": "execute-04 按下发时的 prompt（f985 原为 confirmed）补回了 tome-ashes-urhrok.lua:713 行尾两个 TAB；宿主在其运行期间依第 2812a8e5 批先例把 f985 更正为 advisory 并写入 ADJUDICATION-F2，child 读到更正但仍按 prompt 执行。该行尾空白使 git diff --check（门禁 11）失败，由 execute-05 有界 FIX 撤回，其余三条修复（12c7/12c97/1594）已按精确 diff 核验。"
-}

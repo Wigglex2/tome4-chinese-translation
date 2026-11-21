@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "Read the frozen envelope (dumping its context to /tmp/ctx.txt scratch, allowed since 2026-09-25), the v2 contract, pinned main-game source via git show, and DLC files under /workspace/tome4-dlcs/{ashes-urhrok,cults}; no repository writes, no terminals."
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 4,
-  "observed": "frozen envelope and v2 contract only, read via cat and python3 print of the own envelope; no source scan, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no writes"
-}

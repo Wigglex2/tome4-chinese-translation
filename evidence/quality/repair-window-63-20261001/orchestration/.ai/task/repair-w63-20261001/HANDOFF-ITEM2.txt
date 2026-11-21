@@ -1,4 +1,0 @@
-2. 窗口 63 已完成（1 条，主游戏）：第381批确认的意志之力（Strength of Purpose）maces“权杖”→“狼牙棒”（与其覆盖的武器掌握同句式一致），并按整句对照把第一行改为“当使用剑、斧、狼牙棒、匕首或者弓箭时，增加 %d%% 武器伤害和 30 点物理强度。”（去掉逗号后多余空格、补谓语）。用户 2026-10-01 批准在未达 20 条时开窗。复审路径：execute-01 → REVIEW r0a1（GPT-6.1 Sol）1 OK → FINAL f0a2（Opus 5.5）1/1，cycle 0 收敛；门禁 17/17。
-   窗口62（killer_message 凶手主语 50 条、黑暗领主 2 条、苦痛链接 1 条）详见 `evidence/quality/repair-window-62-20261001/PUBLICATION.md`；教训：killer_message 被 `" "..src.killer_message` 拼在凶手名后，译文不得以标点起头。
-   窗口58遗留的 `2822ed0142` 食人魔化歌意译仍待 successor 审核时再评估。
-   窗口 64 积压 **0** 条。窗口63 的 1 个 successor 待重新审核。

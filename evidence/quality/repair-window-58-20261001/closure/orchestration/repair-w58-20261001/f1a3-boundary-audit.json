@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "8 次只读调用：冻结 envelope、v2 契约与自身工具结果缓存；未访问源码 checkout 以外目录，无写入、无终端。"
-}

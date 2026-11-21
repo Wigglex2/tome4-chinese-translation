@@ -1,9 +1,0 @@
-{
-  "verified": true,
-  "checks": 17,
-  "all_log_hashes_verified": true,
-  "translation_sha256": "35190ae973685a9bf7f7bd443556da1bbe38f761c7ade2d6472ec752a2ffc24d",
-  "results_path": ".artifacts/i18n/ci-gates/run.fqnev4og/results.json",
-  "results_sha256": "4adc4075344c29dc4313593859df3c092d52780eae0657259a3a7db13506180e",
-  "strict_build": true
-}

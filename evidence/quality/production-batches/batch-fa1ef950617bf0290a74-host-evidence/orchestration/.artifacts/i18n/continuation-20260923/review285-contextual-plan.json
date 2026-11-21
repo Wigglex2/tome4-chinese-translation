@@ -1,9 +1,0 @@
-[
- {
-  "task_id": "batch-fa1ef950617bf0290a74-contextual-000",
-  "dispatch_id": "full-000",
-  "candidate_identity": "a84a583b9a58a92e3e54133a62e747f13bd49c32a48b5ed4e81838aff384d8fd",
-  "input_path": ".ai/task/batch-fa1ef950617bf0290a74-contextual-000/CONTEXTUAL-ENVELOPE-final-full.json",
-  "entries": 9
- }
-]

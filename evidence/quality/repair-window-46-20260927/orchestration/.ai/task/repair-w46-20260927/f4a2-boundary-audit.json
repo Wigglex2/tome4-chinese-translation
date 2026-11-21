@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 9,
-  "observed": "read only its frozen envelope, the v2 contract and bounded reads inside the Orcs checkout named in the envelope (/workspace/tome4-dlcs/orcs/tome-orcs/data); no writes, no terminal, no other .ai/task reads"
-}

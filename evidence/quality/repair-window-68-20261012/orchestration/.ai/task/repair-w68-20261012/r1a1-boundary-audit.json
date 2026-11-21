@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 native calls: read contract and frozen envelope; terminology/*.tsv strings are path-field filters over the frozen snapshot; git show of pinned 624a673; read Cults races.lua and Orcs world-artifacts.lua under /workspace/tome4-dlcs with SHA check (one probe of a non-existent cults path). No writes."
-}

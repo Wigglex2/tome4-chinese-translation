@@ -1,7 +1,0 @@
-{
-  "status": "passed",
-  "calls_inspected": 9,
-  "boundary": "Frozen input, active contract, and own native tool-result only; no workspace mutations",
-  "verdicts": "10 OK",
-  "native_final": "canonical harvested and strict parsed"
-}

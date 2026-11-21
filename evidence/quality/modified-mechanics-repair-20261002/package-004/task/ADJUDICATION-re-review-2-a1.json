@@ -1,9 +1,0 @@
-{
-  "result": "10 OK",
-  "boundary_audit": "valid frozen input, contract, own outputs and related pinned source only",
-  "confirmed_findings": [],
-  "resolved_findings": [
-    "REVIEW-ROD-DURATION-004"
-  ],
-  "converged": true
-}

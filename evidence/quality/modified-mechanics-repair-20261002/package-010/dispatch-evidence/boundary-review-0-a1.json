@@ -1,9 +1,0 @@
-{
-  "result": "passed",
-  "tool_calls": 10,
-  "read_scope": "Own frozen input and contract; own /tmp/ctx010.txt only",
-  "workspace_content_unchanged": true,
-  "writes": [
-    "/tmp/ctx010.txt"
-  ]
-}

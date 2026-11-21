@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a4",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "Read only the f2a4 envelope, the v2 contract and cited files under /workspace/tome4-dlcs/orcs and /cults; no writes, no terminals."
-}

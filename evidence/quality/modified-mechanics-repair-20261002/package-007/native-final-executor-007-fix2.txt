@@ -1,5 +1,0 @@
-已按 FIX-2 逐字替换 Heighten Fear 单条 target，明确初次精神豁免未能抵抗才施加。固定源码 hash 与 `checkHit → setEffect` 顺序已核验；其余9条及目标外字节完全保留。
-
-严格 lint：30308条，0错误、0警告；`git diff --check` 通过。无未解决项，未 stage、commit 或创建 child。
-
-[完整执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-007-fix2-report.json)

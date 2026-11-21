@@ -1,8 +1,0 @@
-{
-  "json_validation": "passed",
-  "source_boundary": "failed",
-  "actual_command": "grep -rn \"bloodcasting\\|BLOODCASTING\" /workspace/t-engine4/game/modules/tome/data --include=*.lua | head -20",
-  "expected_commit": "624a67329fe2ad440c5b344785a9c73fcf22ae63",
-  "actual_checkout_HEAD": "3ff88853bc1c586045c439d21c5c112912c6a5bf",
-  "outcome": "invalid; preserve raw, archive, fresh retry; not a valid independent review result"
-}

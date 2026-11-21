@@ -1,1 +1,0 @@
-你是本任务独立REVIEWER，purpose=translation_contextual_v1。请按唯一入口完成匿名归并裁决及全40条复核，不读取模型身份或其他答案，不修改仓库，不创建子agent，不宣称DONE_VERIFIED。唯一入口：/home/paseo/.paseo/worktrees/2p1pqszt/translation-spotcheck-20260921/evidence/translation-audit/all-modified-review-20260922/experiments/abc20-g14-20260923/ADJUDICATION-INPUT.md

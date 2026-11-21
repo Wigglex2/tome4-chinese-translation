@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 5,
-  "observed": "5 次只读调用：冻结 envelope、v2 契约、/workspace/t-engine4 固定 commit 的 git show，以及在 SOURCE-ANCHORS 给出的 cults/orcs checkout 内用 rg --files 按文件名定位本条路径并读取；未出 checkout 范围，无写入、无终端。"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 native calls: read own envelope, the v2 contract and Cults talents/demented/rift.lua under /workspace/tome4-dlcs/cults; no writes, no other task/review reads"
-}

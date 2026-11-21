@@ -1,6 +1,0 @@
-test_new_file_parser_rejects_truncation_crlf_bad_index_and_modification (tests.i18n.test_ai_state_check.StateCheckerFixtureTests.test_new_file_parser_rejects_truncation_crlf_bad_index_and_modification) ... ok
-
-----------------------------------------------------------------------
-Ran 1 test in 0.001s
-
-OK

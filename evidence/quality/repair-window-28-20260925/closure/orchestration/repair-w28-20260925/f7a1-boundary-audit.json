@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f7a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "scan_boundary.py flagged ')>80' \u2014 host-verified false positive: Python comparison len(str(v))>80 inside a read-only python3 -c that prints the envelope structure; no writes; reads in repo envelope, named Ashes checkout, /workspace/t-engine4"
-}

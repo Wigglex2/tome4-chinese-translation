@@ -1,9 +1,0 @@
-{
- "dispatch_id": "f2a3",
- "reason": "truncated result: only 2 of 24 verdicts, and verdicts[1].revision_key echoed as the 8-character prefix 1b23cc90 padded with zeros; contextual_result_check rejected before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w38-20260926/raw-f2a3.txt",
- "raw_output_sha256": "2610eec6b460ee2d6f83b14d5ac8f79cd8764c4527ed2e626e2a32addbb26fb2",
- "boundary": "11 native calls read-only (own envelope, v2 contract, files under /workspace/tome4-dlcs/orcs); no writes",
- "status": "rejected; no review record published; fresh retry f2a4 (same role/purpose/workspace/lineage, FINAL_REVIEW cycle 2 attempt 4)",
- "host_note": "No verdict from this invalid output is adopted. Native transcript shows a complete read-only review that collapses only in the final JSON emission (same failure as f2a2 and window 37 f1a2)."
-}

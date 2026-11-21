@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a3",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "Read the f1a3 envelope and v2 contract, a /tmp scratch extract of its own envelope (authorized), files under /workspace/tome4-dlcs/cults and /orcs via relative paths, and git grep of the fixed commit 624a6732 in /workspace/t-engine4 for [b] handling; no repository writes, no terminals."
-}

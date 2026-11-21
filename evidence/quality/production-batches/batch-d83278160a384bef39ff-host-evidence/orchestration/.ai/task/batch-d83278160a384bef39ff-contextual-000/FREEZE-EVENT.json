@@ -1,9 +1,0 @@
-{
-  "frozen_at": "2026-09-22T04:47:33.030222+00:00",
-  "preflight_completed_at": "2026-09-22T04:43:45.466932+00:00",
-  "preflight_exit_code": 0,
-  "candidate_identity": "c0fec095f9a8420580d1f8cd99b71c10ab199722d5f41732e5bdebdde202eb61",
-  "input_path": "/workspace/tome4-chinese-translation/.artifacts/i18n/production-review-v2-lite/contextual/run-000-input.json",
-  "draft_matches_payload": true,
-  "verified_at": "2026-09-22T04:47:53.156956+00:00"
-}

@@ -1,3 +1,0 @@
-Source checks done (Rod of Entropy healing backlash, Mind Drones reduction sign); all 27 entries check out.
-
-{"contract":"translation_contextual_v2","candidate_identity":"2bcf9cf2995ea628e4b2457ff22bb5a1136198882cfd1b4d72b84fa97f0f4390","verdicts":[{"revision_key":"071dea85dbeed66052328349353f61b48cc91a3219f32a398ca2a73061c60030","verdict":"OK"},{"revision_key":"0ecb437238bb31f7e7e89b2604c16ce7bcec4b57e145087b5bfcac43b88d59eb","verdict":"OK"},{"revision_key":"170d34c156c4449569500568ddaa8aa4828e7b30df6b7967e78220adc9cefe22","verdict":"OK"},{"revision_key":"3adf7808","verdict":"OK"}]}

@@ -1,9 +1,0 @@
-{
-  "translation_commit": "38e666aaae9e5738819e3b6525398b9bfc9872eb",
-  "parent": "805b67263c3359441a4e6e12f3ebd0d2bdc5a0da",
-  "paths": [
-    "mod-tome.lua"
-  ],
-  "translation_sha256": "bc3a104cb6c8ed82d1354878598b2f61664c8d7cf865e9978ba332a5c2989293",
-  "changed_targets": 2
-}

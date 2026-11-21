@@ -1,5 +1,0 @@
-已修复两个允许文件中的冻结 10 条 target，其余字节、非 target 字段、前两包及疗愈词缀修正均保留。
-
-固定 core commit 和 DLC 冻结 SHA 全部匹配；DLC 来源未固定已记录。严格 lint：30,308 条，零错误、零警告；`git diff --check` 通过。
-
-[完整报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-003-report.json) 已写入，含逐项旧新译文、调用证据及范围核验。额外发现的 Dominate 数值消费者差异仅记录待宿主裁决。未 stage、commit 或创建 child。

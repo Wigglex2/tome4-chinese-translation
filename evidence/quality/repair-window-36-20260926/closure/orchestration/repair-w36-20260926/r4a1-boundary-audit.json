@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r4a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "15 native calls read-only (own envelope, v2 contract, Cults timed_effects.lua/rift.lua); the single scan flag is the substring \"rm \" inside \"confirm its\" in a sed -n read"
-}

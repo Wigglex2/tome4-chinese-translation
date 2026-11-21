@@ -1,5 +1,0 @@
-已修改本包 10 条 target，保留全部非 target 字段及范围外字节；LuaJIT 字段核验、字节逆向证明和 `git diff --check` 均通过。
-
-strict lint 未通过：暮光回响与范围外重复条目产生运行键冲突，未越权修改。未 stage／commit、未创建 child。
-
-完整成果与未决项见[报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-014-report.json)。

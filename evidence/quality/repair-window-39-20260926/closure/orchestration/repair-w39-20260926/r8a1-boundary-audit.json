@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r8a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 14,
-  "observed": "14 native calls read-only (own envelope, v2 contract, Orcs checkout files along the call chain: steam/physics.lua, steam/steam.lua, talents/steam listing, lore/palace-fumes.lua, quests/kill-dominion.lua); no repository writes"
-}

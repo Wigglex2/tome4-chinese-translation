@@ -1,2 +1,0 @@
-ERROR: adjudications must exactly cover observations; repair batch manifest schema exact keys mismatch (missing=[], extra=['host_blocks_sha256'])
-ERROR: preflight:batch-d83278160a384bef39ff failed; remaining steps not run

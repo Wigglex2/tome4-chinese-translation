@@ -1,9 +1,0 @@
-[
- {
-  "revision_key": "7b2e36ce09b75b992b7a61d9652aaee6a63d2c6b6b04d0d927f096704ccc776a",
-  "source": "Your antimagic disrupts %s.",
-  "target": "你的反魔法干扰了 %s。",
-  "disposition": "advisory",
-  "note": "freeze 报 MISS：目录把该 logPlayer 条目（mod-tome.lua:1116）归到 section mod-tome/class/Player.lua，但固定 commit 624a6732 的 Player.lua 已不含该字面量。上游 5f7e8cb9a3 把它移到 class/Object.lua:199，写作 (\"Your antimagic disrupts %s.\"):tformat(...)，现以 tformat 行（第365批 633abbce6a，:1117）为准；两行译文相同，本行只是陈旧的重复目录行，不影响显示。surface lane-000-0 判 OK。本批记 done、不做 host-block；section 归属与重复行清理留作目录维护事项。"
- }
-]

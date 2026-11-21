@@ -1,7 +1,0 @@
-{
-  "passed": true,
-  "reverse_preimage_sha256": "d2a9bf50abaeab336b185a8f336be2bdea8f47d334f6db83cfa35886f6756756",
-  "source_hash_and_exact_excerpts_verified": true,
-  "native_boundary_audit": "9 calls: only target/report and own /tmp writes; progress.json change was host orchestration update",
-  "review_raw": ".ai/reviews/mmrfix-20261002-014/raw-review-0-a2.txt"
-}

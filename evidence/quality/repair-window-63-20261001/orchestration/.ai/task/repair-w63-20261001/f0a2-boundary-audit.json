@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 3,
-  "observed": "read frozen envelope, v2 contract and pinned t-engine4 source only; no writes, no terminals; 1/1 OK"
-}

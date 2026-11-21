@@ -1,5 +1,0 @@
-已完成 [mod-tome.lua:26060](/workspace/tome4-chinese-translation/mod-tome.lua:26060) 的 Telepathy 单条 target 替换，明确实际感应固定 5 回合，并保留 `%d` 显示值。
-
-固定源码 hash、action/info 参数消费者及范围不变量核验通过；其余九条与目标外字节保持一致。strict lint：30,308 条，0 错误、0 警告；`git diff --check` 通过。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-009-resume-report.json) 已写入。无未解决项，未 stage/commit，未创建 child。

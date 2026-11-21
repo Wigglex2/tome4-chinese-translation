@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r4a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "v2 contract and own frozen envelope only (cat and python3 json reads of translation_snapshot and terminology_snapshot); no source checkout reads, no /workspace scan, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no writes"
-}

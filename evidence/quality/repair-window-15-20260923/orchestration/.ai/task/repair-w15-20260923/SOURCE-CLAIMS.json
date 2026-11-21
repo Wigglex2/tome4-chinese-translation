@@ -1,4 +1,0 @@
-{
-  "f0d4b3e8f3": "lore/misc.lua:230 半身人创世论：No, clearly other gods were responsible, lesser gods than our own which copied his grand design 意为“显然是其他神明造了他们，那些次于我们之神、模仿其宏伟设计的次等神明”；现译“其他创造者也很负责，但比起我们的创造者来差了一些”把 responsible（为之负责/造成）误作“尽职负责”，并漏掉模仿其宏伟设计。整句（含 fudging fingers and inelegant touches 下一句）对照修复。\nlore/misc.lua:224–230 半身人创世论：宿主复核确认三处——other gods were responsible, lesser gods ... which copied his grand design 被误作“其他创造者也很负责”并漏译；ridiculous ideals 误作“可笑形象”；our natural feelings of entitlement ... must stem from this 被改写成“赋予了我们……天然的所有权”（把心态说成既成权利，失去讽刺）。与 surface 同向，整条对照原文修复。",
-  "f0fdd62c2d": "zones/halfling-ruins/npcs.lua:91 紧急召回：对方 Wayist 刚传讯“我已经完了，你还能自救”，玩家启动回归之杖 vowing to come back later；现译增“救他”，与“我已经完了”的语境相悖且无原文依据，“答应”也弱于 vowing。改为“发誓日后再回来”一类。"
-}

@@ -1,1 +1,0 @@
-{"contract":"translation_contextual_v2","candidate_identity":"9f660e1442dab51319d1afb63e2740668ba7542438017fe15de50e7d450bfc3f","verdicts":[{"revision_key":"22ef5c38a934b2c815c2ca7c164463a7043007583cdbaa36f30e504b69214ea8","verdict":"ISSUE","observation":"“Characters vault”条目将上传角色到在线展示库译成“角色备份”“保存你的角色信息”，把公开展示角色的功能误述为备份/存档功能；原文明确目的为上传至 online vault 以展示角色。"}]}

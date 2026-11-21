@@ -1,2 +1,0 @@
-WAIT_USER is non-terminal; ai_state_check only accepts DONE/STOP targets and was not used to claim completion. All 5 archive flags independently verified; JSON state readable.
-INPUT_ERROR: non-terminal STATE requires --target DONE or STOP

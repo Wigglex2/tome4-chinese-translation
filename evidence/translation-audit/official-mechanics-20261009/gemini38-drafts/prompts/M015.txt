@@ -1,7 +1,0 @@
-EXECUTOR；本次仅返回一条修订译文，不用工具、不写文件、不创建子代理。只输出完整中文译文文本，不解释、不加编号或代码块。最小修改，保持占位符类型和参数语义、颜色标记，换行对齐英文；数值占位符前后留 ASCII 空格。
-英文：You peer into the future, sensing creatures and traps in a radius of %d for %d turns.
-		If you know Foresight you'll gain additional defense and chance to shrug off critical hits (equal to your Foresight bonuses) while Precognition is active.
-现译：你预知未来，感知半径 %d 以内的生物和陷阱，持续 %d 回合。
-		如果你学会了深谋远虑，那么在你激活这个技能的时候，你可以获得额外的闪避和无视暴击伤害几率（数值等于深谋远虑的奖励）。
-修正要求：说明减免暴击造成的额外伤害；不可写成有概率无视整次暴击伤害。
-源码事实：ignore_direct_crits 没有随机判定：先除以 crit_power 得到基础伤害，再按 ignore_direct_crits/100 削减 crit_power-1，最后乘回，保留基础伤害。Foresight chronomancy.lua:63 增加这一属性；相关预知效果承接 eff.crits。

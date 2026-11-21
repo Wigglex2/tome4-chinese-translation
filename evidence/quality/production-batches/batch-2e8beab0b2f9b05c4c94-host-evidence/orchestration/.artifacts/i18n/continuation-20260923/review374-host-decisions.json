@@ -1,7 +1,0 @@
-{
- "workset": "evidence/quality/production-batches/batch-2e8beab0b2f9b05c4c94-source-workset.json",
- "decisions": {
-  "cc6d1a5034|surface": {"disposition": "confirmed", "repair_required": true, "conclusion": "公开 Orcs DLC tome-orcs/data/lore/pocket-time.lua:63（来源未固定）“once he had enough practice to master a few of these, he started effortlessly destroying any foe he faced”：练到足以精通其中几项。译文“一旦他在这些方面都有了一些实战经验”丢了 master（精通），又把 a few（其中几项）改成“都”（全部），改变了人物能力的描述。确认。修复：→“一旦他练到足以精通其中几项”。“秒杀所有遇到的敌人”是 effortlessly destroying 的口语化表达，保留。"},
-  "cc6d1a5034|contextual": {"disposition": "confirmed", "repair_required": true, "conclusion": "同条 pocket-time.lua:55（来源未固定）另一段：①“she finally faced The Master head-on, when a skeletal warrior struck her from behind”主语是她、动作是正面迎战领主，译文“她终于见到了吸血鬼领主迎面而来。”把动作转给了对方，确认，修复为“她终于与吸血鬼领主正面交锋。”；②“swearing incomprehensibly about unfairness”弱化为“发表了一番关于不公平的费解的话”，属二级措辞，可随整句对照一并改为“含糊不清地咒骂了一通不公平”。与 surface 行合并为一次修复。"}
- }
-}

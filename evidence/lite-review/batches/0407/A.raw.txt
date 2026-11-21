@@ -1,5 +1,0 @@
-{"batch":"0407","lane":"A","verdicts":[
- {"id":"9d9186bc04fd","verdict":"OK"},
- {"id":"9a83bb129561","verdict":"OK"},
- {"id":"d265e2c4d50e","verdict":"ISSUE","observation":"搭配不当（tome-cults/data/lore/fay-willows.lua:30，原文 \"I couldn't fathom an answer to any of the questions racing through my mind as I wondered what I should do.\"）：译文「我一边迷茫着自己接下来该怎么办，一边任由这些疑问在脑海中飞速闪过，却连一个答案也想不通」中，「迷茫」是不及物形容词，不能带「自己接下来该怎么办」作宾语；「想不通」的对象应是问题而非「答案」，「想不通一个答案」动宾搭配不当。其余段落与原文一致，专名（埃尔瓦拉、魔法大爆炸、自然精灵、永恒精灵）与库内一致。","suggestion":"将该句改为：「我一边思索着自己接下来该怎么办，一边任由这些疑问在脑海中飞速闪过，却一个答案也想不出来。」其余译文不变。"}
-]}

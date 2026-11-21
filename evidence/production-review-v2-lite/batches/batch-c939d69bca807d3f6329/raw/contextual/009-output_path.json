@@ -1,1 +1,0 @@
-{"contract":"translation_contextual_v2","candidate_identity":"d2f6b8915b4dd9d6d04b843211729c61154639d85c1162f5cd584caa7a7c1c7c","verdicts":[{"revision_key":"a2b53d13dd1191e3bdbf497005076e61a397b6db08d01afa050f33c01fb48147","verdict":"ISSUE","observation":"“Twilit”指暮光笼罩而非泛指微弱光亮；源码中该技能同时回响光系与暗系伤害，名称亦呼应明暗交界，“微光回响”偏成单纯微弱光亮，丢失了这一明暗关系。"}]}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 6,
-  "observed": "Read only the r1a1 envelope and the v2 contract (one cat with a sandbox escalation justification; the \"rm \" scan hit is the word \"perform\"); no writes, no terminals."
-}

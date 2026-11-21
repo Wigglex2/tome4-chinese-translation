@@ -1,1 +1,0 @@
-{"candidate_identity":"cb954c6362b3c25f3dbda9be3828986ee31dbf3b6b99a53eb5a0b6b4828ab98d","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"f79b1d0f4d4a068b577d03f2cd2db1c295c3f75b381ce424579085298be04abb","observation":"数值错译：源文 \"dazing for 2 turns\"，译文作「眩晕 3 回合」，回合数由 2 变为 3","verdict":"ISSUE"}]}

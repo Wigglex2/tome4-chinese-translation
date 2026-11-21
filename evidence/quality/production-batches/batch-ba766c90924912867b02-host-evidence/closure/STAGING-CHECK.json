@@ -1,6 +1,0 @@
-{
-  "verified": true,
-  "raw_whitespace_exit_code": 2,
-  "diagnostics": "evidence/quality/production-batches/batch-ba766c90924912867b02-host-evidence/closure/attempt01-incomplete-review253-staged-whitespace.txt:2: trailing whitespace.\n+++ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index'): \nevidence/quality/production-batches/batch-ba766c90924912867b02-host-evidence/closure/attempt01-incomplete-review253-staged-whitespace.txt:8: trailing whitespace.\n++ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index'): \nevidence/quality/production-batches/batch-ba766c90924912867b02-host-evidence/closure/review253-staged-whitespace.txt:2: trailing whitespace.\n+++ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index'): \nevidence/quality/production-batches/batch-ba766c90924912867b02-host-evidence/closure/review253-staged-whitespace.txt:8: trailing whitespace.\n++ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index'): \n",
-  "note": "Only four literal trailing-space diagnostics copied from immutable original logs; inventory SHA values match indexed bytes. All other new closure content passes whitespace checks."
-}

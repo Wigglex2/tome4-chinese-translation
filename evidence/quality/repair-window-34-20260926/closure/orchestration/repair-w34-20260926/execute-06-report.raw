@@ -1,7 +1,0 @@
-已完成本次 FIX。
-
-- 修改 [tome-cults.lua](/workspace/tome4-chinese-translation/tome-cults.lua:1141) 中指定句子，其他内容未动。
-- LuaJIT 有界验证通过：`2199 → 2199` 条记录，恰 `29` 个 target 变化，工作集外变化 `0`，结构检查 `29/29`。
-- `python3 -B tools/i18n lint --strict`：通过，`30308` 条，`0 errors, 0 warnings`。
-- `git diff --check`：通过。
-- 未修改 `.ai/task`，未 stage、commit、push，也未创建 agent。现有无关未跟踪文件保持不动。

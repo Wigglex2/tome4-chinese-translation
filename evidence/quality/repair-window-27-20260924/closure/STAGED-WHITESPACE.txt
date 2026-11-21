@@ -1,5 +1,0 @@
-Frozen-byte exceptions only: the two identical lifecycle.py line 12 copies must remain byte-identical to the accepted task evidence.
-evidence/quality/repair-window-27-20260924/closure/orchestration/repair-w27-20260924/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 
-evidence/quality/repair-window-27-20260924/orchestration/.ai/task/repair-w27-20260924/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 

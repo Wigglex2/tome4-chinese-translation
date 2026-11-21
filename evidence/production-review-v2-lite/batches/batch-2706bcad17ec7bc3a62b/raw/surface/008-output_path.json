@@ -1,1 +1,0 @@
-{"candidate_identity":"156883a672efd641e430ce4a72f7f66aeb8c87d21d12929c17f2149cc6baebc3","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"dff7b0d06c997c33e4ff54053866b466a7347654d8f98265a427156bd23b63ab","observation":"第一句使用半角逗号并前后加空格「通道 , 传送到」，与同条其余分句的全角「，」不一致，属标点格式破坏","verdict":"ISSUE"}]}

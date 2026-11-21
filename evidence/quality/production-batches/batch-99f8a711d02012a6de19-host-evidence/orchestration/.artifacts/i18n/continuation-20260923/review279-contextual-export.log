@@ -1,7 +1,0 @@
---- contextual-export: exit=0 elapsed=1.6s projections=0 projection_elapsed=0.0s
-{
-  "batch_id": "batch-99f8a711d02012a6de19",
-  "entries": 10,
-  "ok": true,
-  "runs": 1
-}

@@ -1,3 +1,0 @@
-All four entries check out against the pinned source; I'm returning the verdict JSON now.
-
-{"contract":"translation_contextual_v2","candidate_identity":"f05c64ff4fc396098ce8842f7e6ccf9de204e45491ccf8c81cd5eddffb4ff516","verdicts":[{"revision_key":"f4754d3cfb3fe41979a96ea2fa4fad855be7ec6539af94a434ed0dd221cc4ebe","verdict":"OK"},{"revision_key":"f4d315f2149baa7490569bbc71b3f14c4931c490889ae1e8fb85eeed4c5c9b5d","verdict":"OK"},{"revision_key":"f5651a163a271ec1f85b8fa30f051438e433501110c1e640ad4d13df34e0e4b7","verdict":"OK"},{"revision_key":"f56e57b65f02b9e8ca224b62b093ab11cefa9d7101b3e9459ecc25a7437cf8b8","verdict":"OK"}]}

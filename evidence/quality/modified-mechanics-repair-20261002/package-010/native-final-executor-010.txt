@@ -1,5 +1,0 @@
-已完成本包 10 条 target／10 个 confirmed claim 修正，仅修改 `mod-tome.lua` 指定译文。
-
-固定 core commit 与全部 29 个冻结源码 SHA 匹配；33 个占位符已逐项核验。字节逆向检查证明范围外内容及此前修正完整保留。strict lint：30,308 条、0 错误、0 警告；`git diff --check` 通过。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-010-report.json) 已写入完整旧新 target、消费链、字节证明及范围外 advisory。本包无未决修复项；未 stage／commit，未创建 child。

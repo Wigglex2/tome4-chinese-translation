@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 5,
-  "observed": "5 次只读调用：冻结 envelope r0a1、v2 契约、/workspace/t-engine4 固定 commit 有限源码；无写入、无终端。"
-}

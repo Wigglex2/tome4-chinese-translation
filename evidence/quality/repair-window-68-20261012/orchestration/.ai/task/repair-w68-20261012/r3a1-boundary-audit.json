@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "10 native calls: read contract and frozen envelope; terminology path strings are filters over the frozen snapshot; git show of pinned 624a673; read Cults/Orcs sources under /workspace/tome4-dlcs with SHA check (listed /workspace/tome4-dlcs to locate checkouts, inside the named DLC location). No writes."
-}

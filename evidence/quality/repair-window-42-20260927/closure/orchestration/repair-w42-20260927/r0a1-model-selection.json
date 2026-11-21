@@ -1,7 +1,0 @@
-{
-  "selected_at": "2026-09-27T06:43:49.620565+00:00",
-  "provider": "codex/gpt-6-sol",
-  "modeId": "auto-review",
-  "thinkingOptionId": "medium",
-  "basis": "window 40 SPEC: REVIEW uses GPT-6 Sol; FINAL_REVIEW uses Opus 5.5"
-}

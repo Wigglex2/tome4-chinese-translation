@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "8 次只读调用：冻结 envelope、v2 契约、/workspace/t-engine4 固定 commit（含 archery.lua 调用链）与 SOURCE-ANCHORS 给出的 orcs checkout（ls checkout 根与本条路径）；无写入、无终端、无越界目录扫描。"
-}

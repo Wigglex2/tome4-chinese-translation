@@ -1,7 +1,0 @@
-{
-  "selected_at": "2026-10-12T12:19:32.281300+00:00",
-  "provider": "codex/gpt-6.1-sol",
-  "modeId": "auto-review",
-  "thinkingOptionId": "medium",
-  "basis": "execute-03 (codex/gpt-5.6-sol) failed with provider capacity error; retry on codex/gpt-6.1-sol to avoid a second no-output dispatch"
-}

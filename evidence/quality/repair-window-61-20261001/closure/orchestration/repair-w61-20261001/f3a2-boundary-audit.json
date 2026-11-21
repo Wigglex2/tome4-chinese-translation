@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "Read the frozen envelope (context dump to /tmp/env61.txt scratch, allowed since 2026-09-25; the offhand fragment translation came from the envelope adjacent_translations), the v2 contract, pinned main-game source via git show, and DLC files under /workspace/tome4-dlcs/{cults,ashes-urhrok}; no repository writes, no terminals."
-}

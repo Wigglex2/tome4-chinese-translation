@@ -1,9 +1,0 @@
-[
- {
-  "revision_key": "7eb1dc011b7de7b5529cbc72f95df40f2d9ccf1df5e403c573fe413d392b26f2",
-  "source": "#LIGHT_GREEN#*Before you stands a tentaculous horror which you recognize for what it truly is. A living #{bold}#Sher'Tul#{normal}#!.*#WHITE#\nWho are you, young creature, to stand up to a High Priest of Amakthel? Do you not know that you are before a servant of the Almighty Creator, the Sunfather, the God of Gods, Lord of all Eyal? In the millenia I have lived I have killed whole races like yourself. I have even wrenched the spirits of immortal gods from this world. So who are you, little one, who dare defy me?",
-  "target": "#LIGHT_GREEN#*站在你面前的是一个长着触手的恐魔，你认出了他的真实身份：\n一个活着的 #{bold}#夏·图尔人#{normal}#!.*#WHITE#\n站在阿马克泰尔的大祭司面前的年轻生物啊，你是谁呢？你难道不清楚，站在你面前的，是伟大的创造者、太阳之父、神上之神、埃亚尔的主人的仆从？千年以来，我曾终结过许多像你这样的种族，我甚至曾将不朽神明的灵魂从这世界扯出。小家伙，你认为自己是谁，竟敢违抗我？",
-  "disposition": "advisory",
-  "note": "Orcs 公开源码（来源未固定，/workspace/tome4-dlcs/orcs） 宿主补充观察：tome-orcs/data/chats/shertul-priest.lua:33 起（welcome）：开头绿色旁白“*Before you stands a tentaculous horror which you recognize for what it truly is. A living Sher'Tul!.*”为一行，与“Who are you...”之间一个 LF（共 1 个）；现译在“你认出了他的真实身份：”后另插一个 \\n，把旁白拆成两行（LF 2），违反换行不变量。该换行在 C 档前（16bf1ef6）已存在。surface lane-001-2 判 OK、未进 contextual。按惯例记入窗口66 宿主补充（不计）：删去该 \\n，“：”后直接接“一个活着的”。"
- }
-]

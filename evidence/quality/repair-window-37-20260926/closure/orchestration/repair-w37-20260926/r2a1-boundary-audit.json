@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r2a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 20,
-  "observed": "Read the r2a1 envelope, the v2 contract and cited files under /workspace/tome4-dlcs/cults and /orcs (sandbox escalations for reads); the three \"rm \" scan hits are the words \"permissions\"/\"perform\" in justification strings; no writes, no terminals. Terminal capture regenerated with the correct lastUserMessageAt (13:06:14.965Z) before archive intent; the harvest does not read that field."
-}

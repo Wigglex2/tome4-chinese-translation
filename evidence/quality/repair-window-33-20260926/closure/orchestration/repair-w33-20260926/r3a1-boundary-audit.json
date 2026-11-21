@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "own frozen envelope and v2 contract (cat/python3 json reads), one bounded read of beyond-sanity.lua under the named Cults checkout /workspace/tome4-dlcs/cults; some calls requested require_escalated for read-only commands; scanner rm hit is the substring in \"form\" inside a justification; no /workspace scan, no current translation, terminology, .ai/reviews reads; no writes"
-}

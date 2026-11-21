@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 7,
-  "observed": "7 native calls: own envelope, the v2 contract, and anchored Orcs source files (steam/physics.lua, steam/other.lua, chats/destructicus.lua, lore/palace-fumes.lua) listed in SOURCE-ANCHORS; no writes, no terminal"
-}

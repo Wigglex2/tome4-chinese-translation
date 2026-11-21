@@ -1,8 +1,0 @@
-{
-  "e8fc5b0a4a": "cursed.lua:22 endless-hunt 技能树描述：Each day, you lift your weary body and begin the unending hunt。译文“你不知疲倦无时无刻狩猎你的下一个目标”把疲惫的身体反转为不知疲倦，并丢失每天起身开始无尽狩猎的意象，意义相反，需修复。\n与 surface 键同一缺陷的独立语境复核：cursed.lua:22 weary 被反转为不知疲倦，丢失 each day 与起身意象并新增下一个目标；确认修复整句。",
-  "e90949f925": "quests.lua:337–340 ALL_DREAMS 成就名 Dreaming my dreams，desc 为体验并完成 Dogroth Caldera 全部梦境。译文我的梦就是你的梦新增第二人称并改成两人梦境等同的断言，偏离原名含义；surface 与独立 contextual 均指出，宿主据源码确认，应恢复为做着我的梦类表述。\n独立语境复核与 surface 一致：成就名新增你的梦、改变含义；确认有界修复标题。",
-  "e92433bcba": "unlock-yeek.lua:22–34 原文 12 个换行，译文 13 个：原第 23 行一句被拆成“……有点滑稽。\\n不过他们是……”两行，违反 newline 不变量，确认修复（合并为一行）。cunning 译灵巧与术语库 Cunning=灵巧（stat name）一致，不作修复。",
-  "e925366829": "所附 observation（cunning 译灵巧）属上一条 yeek 的错位；但本条 misc.lua:530–545 Thalore 诗句自身有独立缺陷：Once flowers rose to reach the sky 被译为曾经炽热的复仇火焰染红天空，把花朵高耸误写成复仇火焰，改变诗意与意象（与下句 blossoms、thrush and owl 同为昔日繁盛），经宿主独立核验确认需修复。\nmisc.lua:530–545 诗句 Once flowers rose to reach the sky 被虚构为复仇火焰，Now all lost, now all fled 被复写成首节的尘土/虚无；确认修复该两行。blossoms/beech 细节属建议，可在修复同句时顺带贴合但不扩大范围。",
-  "e951739433": "magical.lua:4259–4261 NUMBING_BLIGHT long_desc: All damage it does is reduced by %d%%；blight.lua:212 reduces all damage dealt。译文降低 %d%% 伤害未说明是目标造成的全部伤害，可被读为受到伤害降低，方向歧义属机制描述缺陷，确认修复该行。",
-  "e988482539": "misc.lua:509–519 races-10：may be borne purely from the fanatical delusions 被改为只有信徒才会相信（删 may 并改变主张）；The Daikara Pass and surrounding mountain chains 被缩为岱卡拉山脉；over 40' 丢失 over；newly matured drakes 丢失 newly。确认有界修复这四处；surface 所提第一人称增译仍只记建议。"
-}

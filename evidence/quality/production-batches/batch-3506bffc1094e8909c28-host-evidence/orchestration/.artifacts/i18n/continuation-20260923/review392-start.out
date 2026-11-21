@@ -1,8 +1,0 @@
-{"argv": ["python3", "-B", "tools/i18n", "production", "batch", "start", "--limit", "80"], "started_at": "2026-10-03T18:19:20.823246+00:00", "finished_at": "2026-10-03T18:19:22.623215+00:00", "wall_seconds": 1.7999673259910196, "exit_code": 0, "log_path": ".artifacts/i18n/continuation-20260923/review392-start.log"}
-{
-  "batch_id": "batch-3506bffc1094e8909c28",
-  "ok": true,
-  "selected": 80,
-  "selection_mode": "queued"
-}
-

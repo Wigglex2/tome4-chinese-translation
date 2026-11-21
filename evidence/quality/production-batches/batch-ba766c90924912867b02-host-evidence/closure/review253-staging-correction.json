@@ -1,6 +1,0 @@
-{
-  "initial_scope_check_only": "Initial normal git add staged 177 files but ignored 109 nested .artifacts snapshot files. No commit was made from that incomplete index.",
-  "correction": "Explicitly force-added only the three authorized evidence paths, then verified every inventory byte against the index. Final index contains 286 files and all 265 snapshot entries.",
-  "supersedes": "attempt01-incomplete-review253-staging-verification.json verified flag is not a complete-snapshot assertion",
-  "whitespace": "10 immutable archival whitespace findings individually SHA-verified; no source bytes normalized."
-}

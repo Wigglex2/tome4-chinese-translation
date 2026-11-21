@@ -1,6 +1,0 @@
-{
-  "agent_id": "26bf49db-7265-41f4-99f0-b9211833a8e4",
-  "observed": "Already closed/archived in first terminal lookup; activeTurn omitted, attentionReason null. No cause asserted.",
-  "evidence": "Finished notification, native Claude final end_turn with exact prompt/session/cwd strict parser proof; archive idempotently called after attempt recorded and closed archivedAt read back.",
-  "helper_change": "Only scratch helper recognizes exact observed closed capture for this dispatch; canonical strict native parser unchanged."
-}

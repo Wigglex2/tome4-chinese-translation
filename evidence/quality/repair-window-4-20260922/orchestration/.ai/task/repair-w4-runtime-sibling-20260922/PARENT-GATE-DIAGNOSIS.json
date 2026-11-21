@@ -1,9 +1,0 @@
-{
-  "parent_task": "repair-w4-20260922",
-  "failed_check": "06-runtime-collision-scan",
-  "failed_gate_results_path": ".artifacts/i18n/ci-gates/run.zali0fkv/results.json",
-  "collision_count": 1,
-  "confirmed_cause": "Only tome copy was changed; Cults same runtime key still used old target.",
-  "bounded_remedy": "Align exactly one Cults sibling with verified racial subtype, independent frozen one-entry review task; no scan suppression or translation rollback.",
-  "source_unpinned": true
-}

@@ -1,9 +1,0 @@
-{
-  "batch_id": "batch-a2538cac10c65873a661",
-  "contract": "translation_surface_screen_v1",
-  "lanes": 4,
-  "result": "PASS",
-  "basis": "All native tool calls in review277-surface-audit.txt were inspected. Each reviewer read only its own frozen SURFACE-SCREEN-ENVELOPE and the complete surface contract; lane-000-1 also listed tool metadata. Initial sandbox failures caused retries of those same authorized reads. No source, other task, prior finding, current translation or terminology files were read or written.",
-  "identity_precheck": "Each native final result matched all 20 frozen entry revision identities in order before harvest (80/80).",
-  "lifecycle": "All four reviewer children were harvested from native logs and archive_confirmed=true."
-}

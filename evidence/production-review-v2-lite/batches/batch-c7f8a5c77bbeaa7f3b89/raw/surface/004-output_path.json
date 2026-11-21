@@ -1,1 +1,0 @@
-{"candidate_identity":"4f9175535b7688f43189e8b0653659f6be3519a5e72fab6c1de2c85546c4a059","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"d702568f2cc884aa7ab656ac9c5720ca671b30ee997fe87982df455cf10f09c6","observation":"第三、第四个占位符顺序被调换：原文依次为伤害 %0.2f、距离 %d，译文依次为距离 %d、伤害 %0.2f","verdict":"ISSUE"}]}

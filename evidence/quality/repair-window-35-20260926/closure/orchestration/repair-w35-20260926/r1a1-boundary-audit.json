@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "13 tool calls, all read envelope/contract (cat, sed -n, python json.load); 2 flagged are sandbox_permissions=require_escalated read-only retries after the sandbox runner failed — no writes, no paths outside input/contract"
-}

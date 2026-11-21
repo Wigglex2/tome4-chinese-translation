@@ -1,5 +1,0 @@
-{
-  "reason": "Receipt helper adapted from batch250 retained its old hardcoded commit; assertion stopped before any receipt or runtime move. Actual finalize succeeded and SQLite evidence_head equals actual batch252 commit. Original committed helper retained unchanged; corrected helper loads actual recorded commit.",
-  "original": "orchestration/.artifacts/i18n/continuation-20260922/close_review252.py",
-  "actual_commit": "89fa93ba3a5671eb271572b17b4518502321b21f"
-}

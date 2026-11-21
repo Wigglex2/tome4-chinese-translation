@@ -1,1 +1,0 @@
-{"candidate_identity":"7123d78252fd3229c223db847282fc3b625440d0c5eac74689ba0dd9737b3a47","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"8edd3cfec3e73c54051817ca0491c3dfa7381435cd41494a478069c8f451e905","observation":"charges 误译为「叠加次数」（应为充能次数），且句式 You have 被改写为「叠加次数：%d。」，语义与原文不符","verdict":"ISSUE"}]}

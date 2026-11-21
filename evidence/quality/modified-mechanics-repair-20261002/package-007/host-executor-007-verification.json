@@ -1,6 +1,0 @@
-{
-  "scope_inverse_bytes": true,
-  "source_hashes": true,
-  "global_cooldown_search": "624a67329fe2ad440c5b344785a9c73fcf22ae63:game/modules/tome/data/talents/cursed/endless-hunt.lua:104:\tgetCooldownDuration = function(self, t) return math.ceil(self:combatTalentLimit(t, 5, 1.2, 3.1)) end,\n624a67329fe2ad440c5b344785a9c73fcf22ae63:game/modules/tome/data/talents/cursed/endless-hunt.lua:121:\t\tlocal cooldownDuration = t.getCooldownDuration(self, t)\n624a67329fe2ad440c5b344785a9c73fcf22ae63:game/modules/tome/data/talents/cursed/endless-hunt.lua:151:\t\t\t\t\ttarget.talents_cd[t.id] = getCooldownDuration\n624a67329fe2ad440c5b344785a9c73fcf22ae63:game/modules/tome/data/talents/cursed/endless-hunt.lua:161:\t\tlocal cooldownDuration = t.getCooldownDuration(self, t)\n",
-  "global_cooldown_search_sha256": "26f89fc9d23c96e01f5f1a0fcc4de96e9798df764f68c249680948636fbf32d2"
-}

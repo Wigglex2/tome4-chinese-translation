@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 4,
-  "observed": "read frozen envelope and v2 contract only; no writes, no terminals; 1/1 OK"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "frozen envelope and v2 contract; sed/grep/ls inside the named checkouts /workspace/tome4-dlcs/ashes-urhrok and /workspace/tome4-dlcs/cults; one grep for \"Eldoral\" in /workspace/t-engine4/game/modules/tome/data/zones (a location the frozen briefing names for main-game source; worktree rather than the pinned commit, used only to look up a proper noun that the host re-verified against the library); one /tmp/long.txt scratch write (user-authorized 2026-09-25); no /workspace enumeration, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no repository writes"
-}

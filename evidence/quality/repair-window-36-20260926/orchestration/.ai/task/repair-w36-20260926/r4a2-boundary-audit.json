@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r4a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 24,
-  "observed": "24 native calls; the reviewer created one Paseo terminal (review-readonly, 197f913a) and sent 18 key sequences, all reads: cat/sed -n of own envelope and the v2 contract, python3 heredocs that only json.load the envelope, sha256sum and sed -n of Cults talents/demented/void.lua and rift.lua; no write-mode open, redirect, rm/mv/cp or git; worktree unchanged (only the task's tome-cults.lua edit). Host killed the leftover terminal after harvest."
-}

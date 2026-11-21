@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "read its frozen envelope and the v2 contract, plus pinned-commit t-engine4 git show of agility.lua, timed_effects/other.lua and boss-artifacts-far-east.lua (10 tool calls); the 'rm ' scan hit is the substring in 'confirm'; no writes"
-}

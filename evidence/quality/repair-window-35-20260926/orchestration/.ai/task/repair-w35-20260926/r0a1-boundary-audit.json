@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "read envelope/contract only; 8 tool calls, no writes, no out-of-scope paths"
-}

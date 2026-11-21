@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "dispatch_id": "r2a1l2",
-  "reads": [
-    "own frozen envelope",
-    "contextual-v2 contract"
-  ],
-  "writes": []
-}

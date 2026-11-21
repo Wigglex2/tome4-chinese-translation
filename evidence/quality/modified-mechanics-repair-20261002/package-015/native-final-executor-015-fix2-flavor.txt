@@ -1,5 +1,0 @@
-已按 `new_target` 逐字替换熔点 target 中的一句，保留风味并限定为此次高温；未删行、未新增通用免疫承诺。
-
-preimage 匹配，逆向字节验证通过，其余字节及另外 9 条未变。源码核验完成；strict lint：30308 条、0 错误、0 警告；`git diff --check` 通过。无计划偏差或未解决项，未 stage/commit、未创建 child。
-
-报告：[executor-015-fix2-flavor-report.json](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-015-fix2-flavor-report.json)

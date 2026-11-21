@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a1",
-  "status": "rejected",
-  "reason": "reviewer redirected a dump of the frozen envelope into /tmp/rv_f3a1.txt and read it back; read-only boundary violated (same class as f2a2 and batch 280). Output passes contract validation but is not accepted; no review record published and its verdicts are not used.",
-  "harvested_raw": ".ai/reviews/repair-w28-20260925/raw-f3a1.txt"
-}

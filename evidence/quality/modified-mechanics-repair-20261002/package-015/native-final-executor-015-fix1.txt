@@ -1,5 +1,0 @@
-FIX cycle1 已完成：仅修改 [tome-orcs.lua:5149](/workspace/tome4-chinese-translation/tome-orcs.lua:5149) 指定 target，精确采用 new_target，补充一半即时、一半随后 3 回合伤害。
-
-preimage、固定核心源码及 DLC 哈希已核验；逆向字节验证确认其他 9 条和全部非 target 字节保持不变。strict lint、strict proposal、运行键检查及 `git diff --check` 均通过。
-
-[完整报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-015-fix1-report.json)。无范围偏离或未解决项；未 stage、commit 或创建 child。

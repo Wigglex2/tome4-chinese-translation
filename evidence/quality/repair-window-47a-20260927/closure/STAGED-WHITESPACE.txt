@@ -1,4 +1,0 @@
-evidence/quality/repair-window-47a-20260927/closure/orchestration/repair-w47a-20260927/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 
-evidence/quality/repair-window-47a-20260927/orchestration/.ai/task/repair-w47a-20260927/lifecycle.py:12: trailing whitespace.
-+ for k in ('candidate_identity','input_path','candidate_author_agent_id','lane_group_identity','lane_index','author_provider_resolution'): 

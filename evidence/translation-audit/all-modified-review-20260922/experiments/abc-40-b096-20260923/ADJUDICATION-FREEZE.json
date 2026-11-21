@@ -1,8 +1,0 @@
-{
-  "observation_count": 36,
-  "input_sha256": "a5ad050503d3236c433a481d473639b8e22c436597d3bbb31745a84ff7554f28",
-  "mapping_sha256": "4fc558c43daddc169b66699adbbed4f2c77673f332789788da5794761f96c9b7",
-  "blind_reference_sha256": "08755f7db6cbc731e5c5ac2d4f6263595059b4261ad414bcd00e8ea7f975a4a0",
-  "original_assertions_preserved": true,
-  "source_model_identity_withheld": true
-}

@@ -1,3 +1,0 @@
-{"argv": ["python3", "-B", "tools/i18n", "production", "batch", "start", "--limit", "80"], "started_at": "2026-10-05T11:19:51.444584+00:00", "finished_at": "2026-10-05T11:22:36.997961+00:00", "wall_seconds": 165.55339251901023, "exit_code": 1, "log_path": ".artifacts/i18n/continuation-20260923/review397-start.log"}
-ERROR: queue database meta/catalog/evidence-head drift
-

@@ -1,1 +1,0 @@
-{"contract":"translation_contextual_v2","candidate_identity":"a97a7a17a3c17b270d56054eb9ca5e5c2e7c14f24517c55070407395a25409eb","verdicts":[{"revision_key":"de87dbd2517ed4a4264e7b26a3e43784a1c4a845521a6f2584062d624ec33e8d","verdict":"OK"}]}

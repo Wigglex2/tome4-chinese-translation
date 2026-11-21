@@ -1,6 +1,0 @@
-{"batch":"0488","lane":"A","verdicts":[
- {"id":"28eb16c9a2e7","verdict":"OK"},
- {"id":"b48796a4a14e","verdict":"OK"},
- {"id":"84231aa5e18f","verdict":"ISSUE","observation":"原文对导师用中性代词 it（tome-cults/data/lore/misc.lua:100–102 'Perhaps it didn't survive... or perhaps it returned to its home'），本 DLC 其他 lore 译文也一律用「它」指代导师（tome-cults.lua 同族 lore：「他们向它乞求知识」「它在埃亚尔深处发现了…」），以强调其非人身份；本条第二段改用「他」，与原文及同系列 lore 不一致。另外同一段内「导师」第一次不加引号、第二次加引号，前后不统一。","suggestion":"不可名状之物降临之时，只有一个人幸存逃离。她相信，尽管同学们遭遇了失败，她也目睹了恐怖景象，但在魔法大爆炸造成的末日世界中，导师的智慧仍有价值。毕竟，了解外界的恐怖，不是比对它们的存在一无所知更好吗？她开始将熵的力量传授给其他人，他们又继续传授给更多人。那些掌握了这些禁忌知识的人，现在被称为熵教徒。\n\n没有人知道导师去了哪里。也许，它没能在与不可名状之物的遭遇中幸存；也许，它回到了远在埃亚尔之外某处的家园。"},
- {"id":"9b5b486ee5d1","verdict":"OK"}
-]}

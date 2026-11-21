@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "host read all 11 native tool calls: the frozen envelope and the v2 contract, python scripts that parsed only the envelope (entries, bounded_context, embedded terminology_snapshot) and wrote the extracted entries to the /tmp/ent.txt scratch file (allowed /tmp scratch write per the 2026-09-25 user authorization), and five Read calls of /tmp/ent.txt covering all 25 entries; no repository or workspace writes, no terminals, no translation or terminology file reads."
-}

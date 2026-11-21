@@ -1,7 +1,0 @@
-{
-  "recorded_at": "2026-09-21T14:08:54.418336+00:00",
-  "supersedes": "REVIEWER-BOUNDARY-AUDIT.json acceptance conclusion",
-  "agent_id": "d20eae7b-d7d5-4f9a-a118-6541560e97d0",
-  "status": "rejected",
-  "reason": "Current mod-tome.lua searches and repository-wide content search go beyond frozen input and explicitly cited public source. Excluding .ai/evidence does not authorize other translation contents. Prior host acceptance was mistaken. Raw/terminal snapshots preserved as historical records; not usable as valid independent review. Actual anchor preflight receipt remains valid. Fresh replacement required."
-}

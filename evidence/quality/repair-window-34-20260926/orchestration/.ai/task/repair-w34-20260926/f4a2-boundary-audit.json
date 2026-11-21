@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 17,
-  "observed": "reads of its own frozen envelope, the v2 contract and Cults source under /workspace/tome4-dlcs/cults only (17 native calls); /tmp scratch exports of its own envelope (authorized 2026-09-25); no repository write"
-}

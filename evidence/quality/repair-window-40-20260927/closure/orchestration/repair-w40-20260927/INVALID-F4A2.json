@@ -1,9 +1,0 @@
-{
- "dispatch_id": "f4a2",
- "reason": "truncated output: only 3 of 23 verdicts, and the 2nd/3rd revision_key values are wrong or cut short ('4d968f88560310e2…', '4e24ac36b0ae'); contextual_result_check rejected it (verdict count must equal the frozen revision count). Same pattern as w37 f1a2 and w38 f2a2/f2a3.",
- "raw_output_path": ".ai/reviews/repair-w40-20260927/raw-f4a2.txt",
- "raw_output_sha256": "3ae9ee98b5f95d214e339d225d54fca733cbd662c3ef90a4abf4512acc396cf7",
- "boundary": "12 native calls read-only (own envelope, v2 contract, anchored Orcs files); no repository writes",
- "status": "rejected; no review record published; fresh retry f4a3 (same role/purpose/workspace/lineage, FINAL_REVIEW cycle 4 attempt 3)",
- "host_note": "No verdict from this invalid output is adopted. Invalid attempts do not consume max_cycles."
-}

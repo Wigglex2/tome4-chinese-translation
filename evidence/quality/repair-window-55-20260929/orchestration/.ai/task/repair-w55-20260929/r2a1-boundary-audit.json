@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r2a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 3,
-  "observed": "read envelope, v2 contract and pinned source only; no writes, no terminals"
-}

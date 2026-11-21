@@ -1,9 +1,0 @@
-{
- "dispatch_id": "f0a2",
- "reason": "truncated result: a one-line prose prefix, then only 4 of 27 verdicts, with verdicts[3].revision_key echoed as the 8-char prefix 3adf7808; contextual_result_check rejected before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w50-20260928/raw-f0a2.txt",
- "raw_output_sha256": "9bd82939c7f66583a819a2dbd4e53265e5cf008cc794dfe3b18983fccacf464c",
- "boundary": "12 native calls read-only (own envelope, v2 contract, its own saved tool-result file, files under /workspace/tome4-dlcs/cults and /workspace/tome4-dlcs/orcs including one ls of those checkout roots); no repository writes",
- "status": "rejected; no review record published; fresh retry f0a3 (same role/purpose/workspace/lineage, FINAL_REVIEW cycle 0 attempt 3)",
- "host_note": "No verdict from this invalid output is adopted."
-}

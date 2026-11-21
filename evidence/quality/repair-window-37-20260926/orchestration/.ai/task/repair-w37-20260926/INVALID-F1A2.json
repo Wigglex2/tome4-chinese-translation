@@ -1,9 +1,0 @@
-{
- "dispatch_id": "f1a2",
- "reason": "truncated result: only 3 of 25 verdicts, and verdicts[2].revision_key echoed as the 8-character prefix 046aa43c; contextual_result_check rejected (\"verdict count must equal the frozen revision count\") before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w37-20260926/raw-f1a2.txt",
- "raw_output_sha256": "d12cec2fa39e97c7798dd4ca364ec90ff6f1e3a7e4b564d667e2c90526efeb31",
- "boundary": "10 native calls read-only (own envelope, v2 contract, files under /workspace/tome4-dlcs/cults and /workspace/tome4-dlcs/orcs via cd /workspace/tome4-dlcs relative paths; one ls of the two checkout roots); no writes",
- "status": "rejected; no review record published; fresh retry f1a3 (same role/purpose/workspace/lineage, FINAL_REVIEW cycle 1 attempt 3)",
- "host_note": "No verdict from this invalid output is adopted."
-}

@@ -1,1 +1,0 @@
-{"candidate_identity":"dfa888adb5121998b495c9221ecab6d72cd25ada07616b7e3a4b6546588019a7","contract":"translation_surface_screen_v1","results":[{"entry_revision_identity":"de404fc8f800fe4189382f06bfa44fedbdb814b1cf7ecd4a6a8b802a0dd32b95","observation":"原文明确为 melee attack，译文仅写“一次攻击”，遗漏了近战限定。","verdict":"ISSUE"}]}

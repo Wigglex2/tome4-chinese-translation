@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "Read only the frozen envelope, the v2 contract and pinned main-game PartyDeath.lua via git show; no writes, no terminals."
-}

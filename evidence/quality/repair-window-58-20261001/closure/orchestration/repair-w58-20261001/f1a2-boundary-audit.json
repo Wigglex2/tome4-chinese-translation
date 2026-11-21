@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a2",
-  "read_boundary_valid": false,
-  "native_tool_calls": 6,
-  "observed": "6 次调用均只读、无写入、无终端；但第 6 次在 /workspace/tome4-dlcs 下对 ashes-urhrok 与 orcs 做 grep -rn（查 Champion of Urh / infernal blade），ashes-urhrok 不在本 envelope 的 SOURCE-ANCHORS 指定位置内，属越界检索。按先例（批289 等）拒收，不采用其 verdict。"
-}

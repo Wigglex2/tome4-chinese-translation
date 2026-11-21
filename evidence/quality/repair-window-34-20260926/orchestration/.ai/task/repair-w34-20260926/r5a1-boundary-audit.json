@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r5a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "reads of its own frozen envelope and the v2 contract only (15 native calls); 3 \"rm \" scan hits are inside the words \"form\", \"worm\" and \"Confirm\", no write or delete command"
-}

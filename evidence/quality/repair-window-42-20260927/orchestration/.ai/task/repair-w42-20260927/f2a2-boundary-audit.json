@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "read own envelope, the v2 contract, cited Orcs source under /workspace/tome4-dlcs/orcs/tome-orcs, and t-engine4 only through git grep/git show at the pinned commit 624a67329fe2 (markup conversion question); no writes"
-}

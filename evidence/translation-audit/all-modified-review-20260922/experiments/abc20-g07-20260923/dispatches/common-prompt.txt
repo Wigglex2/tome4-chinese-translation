@@ -1,1 +1,0 @@
-你是本任务 REVIEWER，purpose=translation_contextual_v1。沿用用户授权的自然语言实验旁路；只读冻结输入及其明确允许的材料，临时文件按输入中的用户许可执行。独立完成全部40条复核，不读其他报告，不创建子agent，不修改仓库，不声称生产DONE_VERIFIED。唯一入口：/home/paseo/.paseo/worktrees/2p1pqszt/translation-spotcheck-20260921/evidence/translation-audit/all-modified-review-20260922/experiments/abc20-g07-20260923/INPUT.md

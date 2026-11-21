@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "host read all 12 native tool calls: the frozen envelope and the v2 contract, with the envelope dumped once to the /tmp scratch file /tmp/w66f1a2.txt and read back in slices (/tmp scratch writes are allowed for reviewers since the 2026-09-25 user authorization); no source reads outside the envelope, no repository or workspace writes, no terminals, no translation or terminology reads."
-}

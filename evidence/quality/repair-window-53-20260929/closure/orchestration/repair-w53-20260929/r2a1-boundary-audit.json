@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r2a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "read its frozen envelope and the v2 contract, plus pinned-commit t-engine4 git show of agility.lua and timed_effects/other.lua (15 tool calls); no writes"
-}

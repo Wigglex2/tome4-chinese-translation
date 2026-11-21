@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f1a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "13 tool calls: read frozen envelope, v2 contract, pinned t-engine4 PartyDeath.lua and zone npcs via git show, public Ashes timed_effects.lua; /tmp scratch output only (authorized); no repo writes; 52 OK 1 ISSUE"
-}

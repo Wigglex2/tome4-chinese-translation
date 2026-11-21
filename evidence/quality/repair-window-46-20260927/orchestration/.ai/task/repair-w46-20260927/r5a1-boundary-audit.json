@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r5a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "read only its frozen envelope, the v2 contract and bounded reads of the Orcs source files named in the envelope (avoidance.lua, other.lua); the create_terminal hit is a filter over its own tool list by name with no Paseo tool call (0 calls; list_terminals empty); the rm hit is the substring in \"term snapshot\"; no writes, no other .ai/task reads"
-}

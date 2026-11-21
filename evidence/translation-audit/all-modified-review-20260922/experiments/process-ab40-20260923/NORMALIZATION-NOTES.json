@@ -1,9 +1,0 @@
-{
-  "at": "2026-09-23T08:44:00.577444+00:00",
-  "reference_status_changes_since_pre_B3_freeze": [],
-  "normalization_changes": [
-    "N46 couple/as originally grouped; now N46 is couple, N87 is as. Both remain advisory, B2:C13 maps N87. Independent false-positive clusters should not be conflated.",
-    "Byte-exact quote anchors replace abbreviated draft excerpts; no status changes."
-  ],
-  "source_supplement": "MISS-CALLBACK-CHECK.json supports existing advisory decision N71 without changing it."
-}

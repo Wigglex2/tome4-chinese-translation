@@ -1,8 +1,0 @@
-已完成 FIX。
-
-- 修改：`tome-cults.lua:4687` 两处“熵反馈”改为“熵能反冲”。
-- 该条其余文字、LF/TAB 及其他记录未动；窗口外 `tome-cults.lua:2340` 的“熵反馈”保持不变。
-- LuaJIT 对比 HEAD：2199 条记录，恰 21 个 target 变化，非 target 变化 0。
-- `python3 -B tools/i18n lint --strict`：30308 条，0 errors，0 warnings。
-- `git diff --check`：通过，无输出。
-- 未 stage、commit、push，未创建 agent，未修改 `.ai/task`。

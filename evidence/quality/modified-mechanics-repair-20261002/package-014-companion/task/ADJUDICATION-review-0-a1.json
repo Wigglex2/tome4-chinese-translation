@@ -1,7 +1,0 @@
-{
-  "status": "accepted",
-  "verdicts": "2 OK",
-  "candidate_identity": "5c1d57eb3fa85c1c15cab10ac68bbdc4b65688244d209721d1b08e990b743a6f",
-  "boundary_audit": "6 calls only frozen input/cited source/contract and own tool result; no writes",
-  "new_findings": []
-}

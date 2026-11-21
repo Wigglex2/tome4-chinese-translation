@@ -1,9 +1,0 @@
-{
-  "at": "2026-09-23T08:26:09.143719+00:00",
-  "files_sha256": {
-    "INPUT-B3.md": "f66b9c39f82331f1ba966086dbe0ec6403e47b376a80874a458e4d33e1362387",
-    "reports/P.md": "47ae3f5e3adae6fe289a25707e4bd3f3c5940c769665278b953e2f1c7c84e98b",
-    "reports/B2.md": "2a1bded187b59ad0abbb1dd3e37d4d08d542023fb135528ee75c74ff7037d8ab"
-  },
-  "excluded": "A2 and host reference/decisions not provided"
-}

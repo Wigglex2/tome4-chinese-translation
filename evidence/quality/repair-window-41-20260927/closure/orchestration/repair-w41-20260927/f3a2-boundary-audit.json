@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f3a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "native calls all reads of the frozen envelope, contract and source paths; no writes, no terminals"
-}

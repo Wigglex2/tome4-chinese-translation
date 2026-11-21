@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 6,
-  "observed": "host read all 6 native tool calls (8 exec_command invocations): the envelope, the v2 contract, envelope-bound DLC files with frozen SHA-256 checks and bounded line ranges, ls of the three DLC roots listed in the envelope, magnetism.lua lines 120-156, unlock-race_krog.lua, and objects.lua via git show at the pinned commit 624a673; read-only, no writes, no terminals"
-}

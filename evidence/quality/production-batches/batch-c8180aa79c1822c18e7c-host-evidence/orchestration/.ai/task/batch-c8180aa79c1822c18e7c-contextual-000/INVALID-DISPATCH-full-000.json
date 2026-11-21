@@ -1,8 +1,0 @@
-{
-  "recorded_at": "2026-09-22T08:59:14.066118+00:00",
-  "agent_id": "75f09d6e-53d8-46ca-a75d-c361f659c3d4",
-  "reason": "verdicts[3] revision_key drops b after ...f0db0: strict ordered identity check failed; raw preserved and cannot be accepted",
-  "archive_confirmed": true,
-  "retry_dispatch": "full-001",
-  "same_frozen_input": true
-}

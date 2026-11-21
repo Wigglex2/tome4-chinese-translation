@@ -1,9 +1,0 @@
-[
- {
-  "revision_key": "633abbce6ac879017b0da775aff14b4de73f52f32c8b315e95bdc41d70da6e7a",
-  "source": "Your antimagic disrupts %s.",
-  "target": "你的反魔法干扰了 %s。",
-  "disposition": "advisory",
-  "note": "freeze 报 MISS：目录把该 tformat 条目归到 section mod-tome/class/Player.lua，但固定 commit 624a6732 的 Player.lua 已不含该字面量。上游 5f7e8cb9a3（canUseObject 调整）把它移到了 game/modules/tome/class/Object.lua:199，写作 (\"Your antimagic disrupts %s.\"):tformat(...)，源串与 tag 不变，运行时仍按字面量命中本译文，所以不是死键，只是 section 过期。surface lane-000-2 判 OK，宿主核对译文与占位符无误。本批记 done、不做 host-block；section 归属迁移（以及同 section 下 logPlayer 旧行 mod-tome.lua:1116）留作目录维护事项。"
- }
-]

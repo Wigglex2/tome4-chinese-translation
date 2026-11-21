@@ -1,9 +1,0 @@
-{
-  "event": "clarify-pinned-core-access-after-invalid-final",
-  "previous_candidate_identity": "cadd5d588c25a8dab27cce0294d9454f67257fad278612f65d3f7c07e67be30f",
-  "reason": "Repeated current-tree source reads in invalid attempts; add neutral source access warning to future envelope only. Core target commit remains same; no target/source/terminology changes. All children archived before refreeze.",
-  "old_bytes_preserved": true,
-  "next_dispatch": "final-review-1-a3",
-  "new_candidate_identity": "5b575b83f4edfe279f1abbbe57a006d0d1ac2c6f4aa0096e3b077a060123e556",
-  "host_verified_only_change": "neutral source_access_warning in bounded context; exact translation/source/terms/order preserved"
-}

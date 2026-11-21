@@ -1,1 +1,0 @@
-{"note":"SCOPE.allowed_files originally listed evidence/quality/repair-window-35-20260926 (a directory); REVIEW freeze rejected it (allowed_files must name ordinary files). Reset to ['tome-cults.lua'] per w33/w34 precedent before any review freeze; executor evidence files remain host-published evidence, not task content.","at":"2026-09-26"}

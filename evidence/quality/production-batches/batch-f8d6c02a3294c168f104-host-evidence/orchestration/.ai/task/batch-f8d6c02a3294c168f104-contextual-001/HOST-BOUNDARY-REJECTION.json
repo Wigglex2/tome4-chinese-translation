@@ -1,9 +1,0 @@
-{
-  "dispatch_id": "full-001",
-  "native_log_sha256": "59e8f09bcd374e48884722d0dd2a8dc2b43784d55378fcda6a338d3cad158660",
-  "native_line": 43,
-  "tool_use_id": "toolu_016GfATJ25i97aHGugrfiGc9",
-  "command": "cd /workspace; ls; f=$(find / -path '*ashes-urhrok/data/general/objects/world-artifacts.lua' -not -path '*/proc/*' 2>/dev/null | head -3); echo \"$f\"; for x in $f; do sha256sum $x; done",
-  "finding": "find / scanned directory metadata outside the task and relevant public DLC checkout; contextual v2 section VII permits necessary bounded repository location queries but forbids scanning unrelated materials.",
-  "disposition": "reject_before_publication_and_fresh_retry"
-}

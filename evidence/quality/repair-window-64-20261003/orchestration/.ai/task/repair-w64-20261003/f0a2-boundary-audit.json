@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f0a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 5,
-  "observed": "5 native tool calls: the frozen envelope and the v2 contract (head/sed/grep and read-only python3 -c over the envelope) plus git show of three files at fixed commit 624a673 in /workspace/t-engine4; no writes, no other task files, no current translations or glossary, no Paseo terminals."
-}

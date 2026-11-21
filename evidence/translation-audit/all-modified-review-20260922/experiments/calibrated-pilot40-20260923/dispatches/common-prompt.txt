@@ -1,1 +1,0 @@
-你是只读 REVIEWER，purpose=translation_contextual_v1。本轮用户授权研究旁路，非正式生产批次。独立复核全部40条，不写文件、不创建子agent、不读取其他报告。唯一入口：/home/paseo/.paseo/worktrees/2p1pqszt/translation-spotcheck-20260921/evidence/translation-audit/all-modified-review-20260922/experiments/calibrated-pilot40-20260923/INPUT.md。严格遵守其中冻结的校准规则与访问边界；最终返回完整自然语言报告。

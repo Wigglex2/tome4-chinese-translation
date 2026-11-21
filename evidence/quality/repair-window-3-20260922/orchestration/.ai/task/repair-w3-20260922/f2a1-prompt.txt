@@ -1,3 +1,0 @@
-任务：审核冻结 revision；仅报有据的语义/机制/术语/关系/跨条一致性问题，否则 OK。
-输入：candidate_identity=429a11bb3b563c592dca2a38b499feb9ed97637607b9efda9e9c754e8200d6dd；input_path=.ai/task/repair-w3-20260922/CONTEXTUAL-ENVELOPE-f2a1.json。只读禁写；可读该输入、精确引用及完整 docs/paseo-translation-context-review-v2-contract.md；可沿调用链查冻结版相关源码；禁读其他 .ai/task/、.ai/reviews/、先前 finding、当前译文/术语库。
-输出：仅回第六节紧凑 JSON，按序全覆盖、回显 identity；证据不足仅写 observation；首{末}，无文字/Markdown/围栏。

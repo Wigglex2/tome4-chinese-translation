@@ -1,6 +1,0 @@
-{
-  "status": "REJECTED",
-  "dispatch_id": "r2a2l1",
-  "boundary_violation": "Read external persisted project terminology and source-mechanism memory outside frozen evidence.",
-  "no_finding_consumed": true
-}

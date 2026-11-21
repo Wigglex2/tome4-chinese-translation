@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "reads of its own frozen envelope and the v2 contract only (13 native calls); no write-pattern hits; output invalid (4 of 29 verdicts)"
-}

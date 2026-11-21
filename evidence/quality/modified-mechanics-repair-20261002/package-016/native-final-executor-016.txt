@@ -1,5 +1,0 @@
-已完成 9 条 target 修正。UPSTREAM054 的反证成立，entry1520 已恢复 baseline，报告记为 pending，撤回“命中数可超过 tier”断言。
-
-strict lint：0 错误、0 警告；`git diff --check`、运行键检查及逆向字节证明通过。未 stage/commit，未创建 child。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-016-report.json)包含完整旧新 target、39 个源码锚点、37 个占位符消费链及未决项。

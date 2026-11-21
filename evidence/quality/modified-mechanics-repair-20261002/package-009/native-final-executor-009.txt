@@ -1,5 +1,0 @@
-已修复 `mod-tome.lua` 冻结的 10 条 target，未改其他 target 或字段；范围外字节与 baseline 一致。
-
-验证通过：strict lint（0 错误、0 警告）、`git diff --check`、运行时冲突扫描及公式探针。29 个 core 源码锚点哈希匹配；本包未使用 DLC 源码，来源限制已记录。未 stage、commit 或创建 child。
-
-完整成果见 [executor-009-report.json](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-009-report.json)。10 项修复无未解决项。

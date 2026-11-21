@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 18,
-  "observed": "18 native calls: read contract and frozen envelope; git show of pinned 624a673; read Cults sources under /workspace/tome4-dlcs/cults; wrote scratch /tmp/dump68.py and /tmp/dump68.txt (allowed by user 2026-09-25). No repository writes."
-}

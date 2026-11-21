@@ -1,6 +1,0 @@
-{
-  "allowed_files": [
-    "tools/orchestration/stage_contextual.py",
-    "tests/i18n/test_review_prompts.py"
-  ]
-}

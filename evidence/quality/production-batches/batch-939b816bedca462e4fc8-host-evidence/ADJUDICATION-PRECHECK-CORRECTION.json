@@ -1,9 +1,0 @@
-{
-  "initial_exit_code": 1,
-  "initial_error": "output must be a fresh file below root/.artifacts/i18n/adjudication-chain/",
-  "effect": "chain input precheck failed before contextual-import; no batch step ran",
-  "doctor_exit_code": 0,
-  "corrected_output": ".artifacts/i18n/adjudication-chain/review245-20260921.json",
-  "note": "Retry with required fresh path completed: import/generate/adjudicate/prepare-evidence all exit0; 17 gates and strict build passed.",
-  "corrected_chain_exit_code": 0
-}

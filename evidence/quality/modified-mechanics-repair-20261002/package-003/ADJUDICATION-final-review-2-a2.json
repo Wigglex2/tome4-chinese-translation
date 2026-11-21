@@ -1,6 +1,0 @@
-{
-  "result": "10 OK",
-  "boundary_audit": "valid frozen input, contract, derived tmp and related fixed source only",
-  "confirmed_findings": [],
-  "final_review_accepted": true
-}

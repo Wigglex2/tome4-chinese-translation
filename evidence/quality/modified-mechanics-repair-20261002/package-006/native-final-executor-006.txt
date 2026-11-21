@@ -1,5 +1,0 @@
-已修复 `mod-tome.lua` 中冻结的 10 条 target。
-
-固定 core 源码哈希、范围字节及字段不变量核验通过；其余译文、前五包和疗愈词缀修正均保留。严格 lint 为 0 错误、0 警告，运行键冲突为 0，`git diff --check` 通过。
-
-[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-006-report.json) 已写入，含完整旧新译文、调用链证据、哈希和来源限制。无未解决译文项；未 stage、commit 或创建 child。

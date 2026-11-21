@@ -1,9 +1,0 @@
-{
-  "dispatch_id": "f6a1",
-  "output_valid": false,
-  "read_boundary_valid": true,
-  "reason": "final message had an English prose preface (\"Checks are done. I'm returning all 24 verdicts in order.\") before the JSON; contract requires one strict JSON value, harvest rejected it. Verdicts (24 OK) are not used.",
-  "rejected_output_sha256": "7802f7394ccc368519200bb5205253d6c7ff9bf33ce2e4db6251db207801fcac",
-  "native_sha256": "5728a39eac6cacf9e374045334649501ad84242e8733934f3cc1ce7548b883fe",
-  "handling": "archive, fresh retry f6a2 (retry_of=f6a1, attempt 2) on byte-identical FINAL_REVIEW(6) envelope"
-}

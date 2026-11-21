@@ -1,7 +1,0 @@
-{
-  "reason": "Initial host verifier incorrectly required each short clause to be globally unique in the raw file; RW5-R0-04 also occurs in other unchanged entries.",
-  "correction": "Resolve frozen source/section/source_tag first, apply five replacements only inside three uniquely identified baseline targets, then compare exact entire file bytes.",
-  "scope_unchanged": true,
-  "candidate_failure": false,
-  "updated_at": "2026-09-22T10:21:02.318733+00:00"
-}

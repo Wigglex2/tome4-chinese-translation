@@ -1,8 +1,0 @@
-{
-  "timestamp": "2026-09-22T09:22:43.175670+00:00",
-  "reason": "Three inadmissible Sol outputs: two exact revision-key failures and one forbidden mutable-input read. Fresh independent retry uses permitted REVIEWER Opus profile, same frozen identity/scope. No raw repair.",
-  "profile_id": "agent_profile_mtjlooyy_myzr9tapied",
-  "provider": "claude/claude-opus-5",
-  "mode": "auto",
-  "thinking": "medium"
-}

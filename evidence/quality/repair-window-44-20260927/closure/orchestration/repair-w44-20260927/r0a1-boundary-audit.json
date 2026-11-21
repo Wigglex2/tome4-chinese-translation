@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 15,
-  "observed": "15 native calls; reads limited to the frozen envelope, the v2 contract, the anchored Orcs source (mechstar.lua, other.lua, timed_effects/physical.lua) and pinned t-engine4 core (Actor.lua); no writes, no terminals; final JSON was emitted by a local script that lists every ordered key as OK after the reads"
-}

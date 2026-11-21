@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f4a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "frozen envelope, v2 contract, one scratch dump of its own envelope to /tmp/ctx_f4a2.txt (allowed by the 2026-09-25 /tmp scratch authorization) and reads of it, ls/sha256sum/sed/grep of spellblaze.lua, doom-shield.lua, demonic-pact.lua and world-artifacts.lua inside the envelope-named Ashes checkout /workspace/tome4-dlcs/ashes-urhrok; no root or /workspace scan, no current translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no repository writes"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 8,
-  "observed": "read only its frozen envelope, the v2 contract and three DLC source files named in the envelope (cults/orcs world-artifacts.lua, thoughts-of-iron.lua); no writes, no terminal, no other paths"
-}

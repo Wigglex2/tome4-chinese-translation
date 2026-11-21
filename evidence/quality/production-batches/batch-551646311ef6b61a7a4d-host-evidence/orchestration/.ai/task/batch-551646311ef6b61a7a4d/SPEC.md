@@ -1,1 +1,0 @@
-审核267，修复窗口21第一批。用户2026-09-23授权工具维护后持续审核、修复与push，无需逐批确认；争议条目列pending。surface codex/gpt-6-sol，contextual claude/claude-opus-5-5。基线11b3e963ec08edb5af5f436930fba01a152944d3，范围为SCOPE.json和checkpoint冻结的80个revision。只读审核；主代理按固定公开源码裁决，不改译文、术语、规则或旧冻结输入。确认项汇总至窗口12。既有Archmage策略和旧blocked保持排除，不扩大历史pending/advisory。独立reviewer仅按envelope及完整对应契约读取。

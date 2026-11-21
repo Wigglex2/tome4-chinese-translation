@@ -1,8 +1,0 @@
-已按 FIX-2 逐字修改 [tome-orcs.lua](/workspace/tome4-chinese-translation/tome-orcs.lua:5250) 的唯一 target。
-
-- preimage SHA、DLC 源码 SHA 与摘录匹配；DLC 来源未固定已注明。
-- 逆向整文件字节比较通过；其他 8 条、entry1520 holdout 和范围外字节未变。
-- strict lint：30,308 条，0 错误、0 警告；`git diff --check` 通过。
-- 未 stage、commit 或创建 child；无计划偏差及未解决项。
-
-完整核验与测试记录见 [执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-016-fix2-report.json)。

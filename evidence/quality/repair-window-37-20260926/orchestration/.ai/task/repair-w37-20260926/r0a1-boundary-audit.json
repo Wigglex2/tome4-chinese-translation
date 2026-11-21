@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r0a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 10,
-  "observed": "Read only the r0a1 envelope, the v2 contract and the three cited Cults/Orcs source files under /workspace/tome4-dlcs; no writes, no terminals."
-}

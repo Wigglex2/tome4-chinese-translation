@@ -1,7 +1,0 @@
-{
-  "status": "REJECTED",
-  "dispatch_id": "r2a2l4",
-  "boundary_violation": "Read /home/paseo/.grok/memory-v2/.../topics/tome4-cn-loc.md and tome4-source-mechanics.md containing prior project terminology decisions/mechanism summaries, outside frozen input and permitted fixed source.",
-  "raw_retained": ".ai/reviews/repair-w5-20260922/raw-r2a2l4.txt",
-  "no_finding_consumed": true
-}

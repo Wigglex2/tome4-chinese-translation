@@ -1,6 +1,0 @@
-{"argv": ["python3", "-B", "tools/i18n", "production", "batch", "abandon"], "started_at": "2026-09-25T23:43:59.666318+00:00", "finished_at": "2026-09-25T23:47:01.337213+00:00", "wall_seconds": 181.6708937260264, "exit_code": 0, "log_path": ".artifacts/i18n/continuation-20260923/review293-abandon.log"}
-{
-  "abandoned": "batch-a5f999f9d09ac32f56d6",
-  "ok": true
-}
-

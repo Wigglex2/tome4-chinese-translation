@@ -1,3 +1,0 @@
-{"argv": ["python3", "-B", "tools/i18n", "production", "batch", "abandon"], "started_at": "2026-09-26T13:42:13.367028+00:00", "finished_at": "2026-09-26T13:44:03.100967+00:00", "wall_seconds": 109.73393737900187, "exit_code": 1, "log_path": ".artifacts/i18n/continuation-20260923/review315-abandon.log"}
-ERROR: accepted results require --discard-uncommitted-results
-

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r2a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 7,
-  "observed": "7 native calls, all reads of the frozen envelope, contract and repository source paths; no writes, no terminals"
-}

@@ -1,1 +1,0 @@
-{"task_id": "mechcmp-20261009-083", "dispatch_id": "full-a1", "agent_id": "2f32e7be-7a92-484c-880e-41a0372905b9", "invalid_reason": "verdict count 45, expected 60; exclude entire output", "archive_confirmed": true, "archived_at": "2026-10-10T01:42:27.565Z", "raw_output_sha256": "3e811d1aba8f04c37791895b7d5e0dfa619df709bc67d0906eecc6b882afdb03"}

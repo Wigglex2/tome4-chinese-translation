@@ -1,7 +1,0 @@
-EXECUTOR；本次仅返回一条修订译文，不用工具、不写文件、不创建子代理。只输出完整中文译文文本，不解释、不加编号或代码块。最小修改，保持占位符类型和参数语义、颜色标记，换行对齐英文；数值占位符前后留 ASCII 空格。
-英文：A talent category contains talents you may learn. You gain a talent category point at level 10, 20 and 34. You may also find trainers or artifacts that allow you to learn more.
-A talent category point can be used either to learn a new category or increase the mastery of a known one.
-现译：一个技能树包含你可以学习的技能。你会在 10、20 和 34 级时各获得一个技能树点数，也可以找到训练师或神器来学习更多。
-每一点技能树点数可以用来学习一个新的技能树，或者提升一个已知技能树的熟练度。
-修正要求：本界面统一数值名称，例如技能树掌握度；保留每点加0.2。
-源码事实：learnType对已知技能树调用setTalentTypeMastery加0.2；提示category mastery与category efficiency及本说明mastery均是同一数值。项目4240掌握度、4244精通度、本条熟练度未统一。

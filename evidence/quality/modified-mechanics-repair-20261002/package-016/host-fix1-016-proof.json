@@ -1,7 +1,0 @@
-{
-  "status": "passed",
-  "inverse_sha256": "dc834c03c3222fb032b07eb34f86d66fe4d78d37dea78df81933de3201634573",
-  "postimage_sha256": "44452a3b6a120692b81adf399bd582ed335072995d7648486be4df3aed75023d",
-  "source_reference": "FIX-1.json",
-  "invariants": "All9 lexical target and LuaJIT field/strictproposal checks pass; holdout unchanged"
-}

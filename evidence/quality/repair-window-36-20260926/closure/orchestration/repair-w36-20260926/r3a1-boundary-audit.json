@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 11,
-  "observed": "11 native calls: read own envelope, the v2 contract and Cults source (lore/zones.lua, talents/demented/doom.lua, rift.lua) under /workspace/tome4-dlcs/cults; no writes, no other task/review reads"
-}

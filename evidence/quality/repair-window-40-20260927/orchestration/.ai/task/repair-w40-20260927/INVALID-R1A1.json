@@ -1,9 +1,0 @@
-{
- "dispatch_id": "r1a1",
- "reason": "revision_key echo error: verdicts entry for 5362d5e743 echoed '5362d5e743673593b20a456f4bf952aeca57a80fca91a75c3677f7' (the 9 hex characters 'e7841fd1c' after '80fca' dropped) instead of the frozen key; contextual_result_check.validate_result_bytes rejected before result acceptance",
- "raw_output_path": ".ai/reviews/repair-w40-20260927/raw-r1a1.txt",
- "raw_output_sha256": "bd5c42ed720d73bd68ae21b71e7a0c7fa21d050f4aed925b9fa4e704f6eb8f1c",
- "boundary": "9 native calls read-only (own envelope printed via python3 with a sandbox-escalation request, v2 contract); the scan's 'rm ' hit is a substring inside that read-only command, not a removal; no repository writes",
- "status": "rejected; no review record published; fresh retry r1a2 (same role/purpose/workspace/lineage, RE_REVIEW cycle 1 attempt 2)",
- "host_note": "No verdict from this invalid output is adopted (its 52bc32cb74 observation is re-checked only through the retry). Invalid attempts do not consume max_cycles."
-}

@@ -1,7 +1,0 @@
-{
-  "reason": "strict_json: prose before JSON; raw retained unchanged, no completion record",
-  "source": "canonical native final passed origin proof, strict parser rejected at character0",
-  "tool_calls_inspected": 5,
-  "read_boundary": "passed: own frozen input/contract/pinned core only",
-  "next": "archive then fresh same frozen input with higher attempt"
-}

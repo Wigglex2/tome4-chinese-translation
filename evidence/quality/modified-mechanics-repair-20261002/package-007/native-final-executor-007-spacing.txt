@@ -1,5 +1,0 @@
-已完成：mod-tome.lua 冻结单条 target 仅新增三个 ASCII 空格。字节证明确认其余内容及既有机制修正全部保留。
-
-doctor、strict lint（30308 条，0 错误、0 警告）、git diff --check 均通过。无计划偏差或未解决问题；未 stage、commit 或创建 child。
-
-SHA、旧新 target、三字节范围证明与检查结果已写入[执行报告](/workspace/tome4-chinese-translation/.artifacts/i18n/modified-mechanics-repair-20261002/executor-007-spacing-report.json)。

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r1a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "own frozen envelope and v2 contract; four python reads of envelope-declared public_source_path files under /workspace/tome4-dlcs/cults with SHA checks; no /workspace scan, no translation, terminology, .ai/reviews or SOURCE-CLAIMS reads; no writes"
-}

@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "f2a2",
-  "read_boundary_valid": true,
-  "native_tool_calls": 12,
-  "observed": "read its frozen envelope and the v2 contract, pinned-commit t-engine4 git show, and one path inside the SOURCE-ANCHORS Orcs checkout (12 tool calls); /tmp/ctx.txt scratch write only (user-authorized 2026-09-25); no repository writes"
-}

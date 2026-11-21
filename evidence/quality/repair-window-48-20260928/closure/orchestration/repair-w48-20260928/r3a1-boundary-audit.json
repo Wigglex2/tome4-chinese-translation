@@ -1,6 +1,0 @@
-{
-  "dispatch_id": "r3a1",
-  "read_boundary_valid": true,
-  "native_tool_calls": 13,
-  "observed": "13 native tool calls, reads of the frozen envelope, the v2 contract and the Ashes source excerpt paths; no writes, no terminal"
-}

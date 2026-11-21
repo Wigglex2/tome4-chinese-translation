@@ -1,8 +1,0 @@
-projection-cache: hit exact key and objects verified
---- contextual-export: exit=0 elapsed=1.6s projections=0 projection_elapsed=0.0s
-{
-  "batch_id": "batch-2dd6d21e34b360ebb6d9",
-  "entries": 11,
-  "ok": true,
-  "runs": 2
-}

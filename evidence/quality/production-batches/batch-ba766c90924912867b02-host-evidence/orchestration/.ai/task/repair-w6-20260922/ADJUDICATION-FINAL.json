@@ -1,9 +1,0 @@
-{
-  "review": ".ai/reviews/repair-w6-20260922/f0a2.json",
-  "raw_ok": 2,
-  "raw_issue": 0,
-  "confirmed": [],
-  "pending": [],
-  "advisory": [],
-  "decision": "final review passed; run full gates"
-}

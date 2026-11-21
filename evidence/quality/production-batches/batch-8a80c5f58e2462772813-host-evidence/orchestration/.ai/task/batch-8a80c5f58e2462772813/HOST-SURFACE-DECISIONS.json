@@ -1,7 +1,0 @@
-{
-  "status": "surface-only batch: every lane returned OK, so no observation needed adjudication and no contextual run was needed",
-  "slid_observations": null,
-  "additional_host_observations": [],
-  "slide_check": "all 0 observations checked against their own frozen source/target; none slid",
-  "rows": []
-}
