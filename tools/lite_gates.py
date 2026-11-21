@@ -139,6 +139,7 @@ def main():
                               '05-production-shadow-surface-ledger-tests'],
                   'skip_basis': 'tool unit-test groups test tools/ and tests/ code with fixtures; unchanged since the '
                                 'last full PASS recorded in full-gates.json'}
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(record, ensure_ascii=False, indent=1) + '\n')
     print('GATES', 'PASS' if ok else 'FAIL', record['mode'])
     sys.exit(0 if ok else 1)

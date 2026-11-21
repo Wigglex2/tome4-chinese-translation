@@ -27,7 +27,24 @@ cd "$WT" || exit 1
 git fetch -q "$SRC" develop || exit 1
 LAST=$(cat "$MAP")
 for c in $(git rev-list --reverse "$LAST..FETCH_HEAD"); do
-  if git -C "$SRC" diff-tree --no-commit-id --name-only -r "$c" | grep -q '^evidence/full-review/'; then
+  fr_state=$(python3 - "$SRC" "$c" <<'EOF'
+import subprocess, sys
+src, c = sys.argv[1], sys.argv[2]
+lines = subprocess.check_output(['git', '-C', src, 'diff-tree', '--no-commit-id', '--name-status', '-r', c], text=True).splitlines()
+has_fr = any(l.split('	', 1)[1].startswith('evidence/full-review/') for l in lines if '	' in l)
+if not has_fr:
+    print('none')
+elif lines and all(l.startswith('D	evidence/full-review/') for l in lines):
+    print('pure-delete')
+else:
+    print('mixed')
+EOF
+)
+  if [ "$fr_state" = pure-delete ]; then
+    echo "skipping mirror-noop full-review deletion commit $c"
+    echo "$c" > "$MAP"
+    continue
+  elif [ "$fr_state" = mixed ]; then
     echo "commit $c touches evidence/full-review; refusing (untrack it locally first)"; exit 1
   fi
   git cherry-pick --allow-empty -x "$c" >/dev/null || { echo "cherry-pick failed at $c"; exit 1; }

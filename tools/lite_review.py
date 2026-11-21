@@ -24,8 +24,14 @@ from i18nlib.config import load_manifest  # noqa: E402
 from i18nlib.cli_common import _inject_public_dlc_env  # noqa: E402
 
 LITE = ROOT / 'evidence/lite-review'
+SCRATCH = ROOT / '.artifacts/i18n/lite-review/batches'
 SEED = LITE / 'seed-R296.json'
 LEDGER = LITE / 'ledger.jsonl'
+
+
+def _scratch_file(batch, name):
+    cand = SCRATCH / batch / name
+    return cand if cand.exists() else LITE / 'batches' / batch / name
 CORE = '624a67329fe2ad440c5b344785a9c73fcf22ae63'
 ENGINE_REPO = Path('/workspace/t-engine4')
 DLC = {'tome-cults': Path('/workspace/tome4-dlcs/cults'), 'tome-orcs': Path('/workspace/tome4-dlcs/orcs'),
@@ -180,8 +186,8 @@ def prepare(batch, max_n, path, units_file, lane=None):
         chosen = select(us, done, max_n, path, lane or 'A')
     if not chosen:
         raise SystemExit('nothing pending')
-    d = LITE / 'batches' / batch
-    if (d / 'input.json').exists():
+    d = SCRATCH / batch
+    if (d / 'input.json').exists() or (LITE / 'batches' / batch / 'decision.json').exists():
         raise SystemExit('batch exists: ' + batch)
     d.mkdir(parents=True, exist_ok=True)
     entries = [entry(u) for u in chosen]   # blind review (2026-11-04): no review history or change reasons in the input
@@ -211,8 +217,9 @@ def first_json(raw):
 
 
 def collect(batch, lane, raw_path):
-    d = LITE / 'batches' / batch
-    inp = json.loads((d / 'input.json').read_text())
+    d = SCRATCH / batch
+    d.mkdir(parents=True, exist_ok=True)
+    inp = json.loads(_scratch_file(batch, 'input.json').read_text())
     raw = Path(raw_path).read_text()
     obj = first_json(raw)
     ids = [e['id'] for e in inp['entries']]
@@ -239,16 +246,16 @@ def record(batch):
     Units whose current revision still equals the frozen input revision are recorded as reviewed by A and B;
     confirmed units are recorded with their decision and return to the queue after the edit (new revision)."""
     d = LITE / 'batches' / batch
-    inp = json.loads((d / 'input.json').read_text())
+    inp = json.loads(_scratch_file(batch, 'input.json').read_text())
     dec = json.loads((d / 'decision.json').read_text())
-    lanes = {lane: json.loads((d / f'{lane}.json').read_text()) for lane in inp.get('lanes', ['A', 'B'])}
+    lanes = {lane: json.loads(_scratch_file(batch, f'{lane}.json').read_text()) for lane in inp.get('lanes', ['A', 'B'])}
     conf = {c['id'] for c in dec.get('confirmed', [])}
     adv = {c['id'] for c in dec.get('advisory', [])}
     rej = {c['id'] if isinstance(c, dict) else c for c in dec.get('rejected', [])}   # {"id","reason"} or a bare id
     issues = {k for lane in lanes.values() for v in lane['verdicts'] if v['verdict'] == 'ISSUE' for k in [v['id']]}
     if not issues <= conf | adv | rej:
         raise SystemExit(f'unadjudicated ISSUE: {sorted(issues - conf - adv - rej)}')
-    if conf and not (d / 'strict-result.json').exists():
+    if conf and not _scratch_file(batch, 'strict-result.json').exists():
         raise SystemExit('confirmed edits need `lite_review.py strict BATCH` first')
     already = set()
     if LEDGER.exists():
@@ -277,7 +284,9 @@ def strict(batch):
     from i18nlib.workset import create_workset, proposal_template_for
     from i18nlib.lint import stable_entry_id
     d = LITE / 'batches' / batch
-    inp = {e['id']: e for e in json.loads((d / 'input.json').read_text())['entries']}
+    s = SCRATCH / batch
+    s.mkdir(parents=True, exist_ok=True)
+    inp = {e['id']: e for e in json.loads(_scratch_file(batch, 'input.json').read_text())['entries']}
     dec = json.loads((d / 'decision.json').read_text())
     m = load_manifest()
     comp = {c.translation: c.id for c in m.components}
@@ -323,7 +332,7 @@ def strict(batch):
         if r.returncode:
             print(r.stdout[-3000:], r.stderr[-3000:])
             raise SystemExit(f'strict proposal failed for {component}')
-    (d / 'strict-result.json').write_text(json.dumps(results, ensure_ascii=False, indent=1) + '\n')
+    (s / 'strict-result.json').write_text(json.dumps(results, ensure_ascii=False, indent=1) + '\n')
     print('strict ok:', {g: len(v) for g, v in groups.items()})
 
 

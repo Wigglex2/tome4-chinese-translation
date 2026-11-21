@@ -11,8 +11,11 @@ B=$1; NB=$(printf '%04d' $((10#$B+1)))
 python3 - "$B" <<'EOF' || exit 1
 import json,os,sys
 B=sys.argv[1]; b=f'evidence/lite-review/batches/{B}/'
-inp={e['id']:e for e in json.load(open(b+'input.json'))['entries']}
-V={v['id']:v for v in json.load(open(b+'B.json'))['verdicts'] if v['verdict']=='ISSUE'}
+s=f'.artifacts/i18n/lite-review/batches/{B}/'
+if not os.path.exists(s+'input.json'): s=b
+os.makedirs(b, exist_ok=True)
+inp={e['id']:e for e in json.load(open(s+'input.json'))['entries']}
+V={v['id']:v for v in json.load(open(s+'B.json'))['verdicts'] if v['verdict']=='ISSUE'}
 Q='/tmp/bfill-naming-queue.json'; q=json.load(open(Q)) if os.path.exists(Q) else []
 have={x['id'] for x in q}
 for k,v in V.items():

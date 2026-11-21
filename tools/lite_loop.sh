@@ -12,11 +12,14 @@ while :; do
   grep -qx 'DISPATCH-DONE' $L || { echo "NOT-DONE $B"; exit 1; }
   grep -q 'COLLECT-.*-FAIL' $L && { echo "COLLECT-FAIL $B"; grep -v '^{"tool"' $L | tail -5; exit 1; }
   na=$(grep -c '^[AB] [0-9]* verdicts; ISSUE 0:' $L)
-  nl=$(python3 -c "import json;print(len(json.load(open('evidence/lite-review/batches/$B/input.json')).get('lanes','AB')))")
+  S=.artifacts/i18n/lite-review/batches/$B
+  [ -f "$S/input.json" ] || S=evidence/lite-review/batches/$B
+  nl=$(python3 -c "import json;print(len(json.load(open('$S/input.json')).get('lanes','AB')))")
   [ "$na" = "$nl" ] || { echo "NEEDS-ADJUDICATION $B"; grep -v '^{"tool"' $L | cut -c1-1500 | tail -8; exit 2; }
   D=evidence/lite-review/batches/$B
-  n=$(python3 -c "import json;print(len(json.load(open('$D/input.json'))['entries']))")
-  secs=$(python3 -c "import json;print(', '.join(json.load(open('$D/input.json'))['sections']))" 2>/dev/null || true)
+  mkdir -p "$D"
+  n=$(python3 -c "import json;print(len(json.load(open('$S/input.json'))['entries']))")
+  secs=$(python3 -c "import json;print(', '.join(json.load(open('$S/input.json'))['sections']))" 2>/dev/null || true)
   echo '{"confirmed": [], "advisory": [], "rejected": [], "notes": "A and B returned no ISSUE."}' > $D/decision.json
   python3 -B tools/lite_review.py record $B || exit 1
   LEFT=$((LEFT-1)); NB=$(printf '%04d' $((10#$B+1)))

@@ -29,9 +29,9 @@
 
 ## 账本
 
-- 旧证据 `evidence/full-review/release-20261013/` 冻结在 R296（提交 fab80aa3），原样保留、不改写。
+- 旧证据 `evidence/full-review/release-20261013/` 冻结在 R296（提交 fab80aa3）；2026-11-20 起从 `develop` 工作树移出，完整快照归档于标签 `archive/evidence-pre-cleanup-20261120`。
 - `evidence/lite-review/seed-R296.json`：R296 时 A／B 有效完成的单元及其 revision，作为起点。
-- `evidence/lite-review/batches/NNNN/`：每批的输入、A／B 原始结果、宿主裁决。
+- `evidence/lite-review/batches/NNNN/`：每批仅入库宿主裁决（`decision.json` / `maintenance.json`）与门禁记录（`gates.json`）；过程日志（`input.json`、`prompt-*.txt`、`*.raw.txt`、`A.json`/`B.json`、`strict-result.json`）改写至被忽略的 `.artifacts/i18n/lite-review/batches/NNNN/`。
 - `evidence/lite-review/ledger.jsonl`：每个已审单元一行（unit、revision、A/B 结论、裁决、批次）。
 - 单元以 (component, section, source, source_tag) 标识；revision 另含 target、args_order、special。
   译文改动后 revision 变化，该单元自动回到待审，下一批重审。

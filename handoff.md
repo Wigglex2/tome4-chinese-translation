@@ -8,6 +8,10 @@
   - 规范译文：**30,317 条**（11 组件；`tools/i18n lint --strict` 0 errors / 0 warnings）；术语库：**931 行**（11 领域，`terminology/*.tsv` 保持 931 行不变）。
   - 相对固定官方 1.7.6 locale 改动量（`tools/i18n status`）：`tome` `same=10,990 / changed=8,017 / new=130 / official-only=7`；`engine` `same=726 / changed=223 / new=2`；`boot` `same=180 / changed=56 / new=7 / official-only=3`。
   - 轻量审核队列（`tools/lite_review.py status`）：29,554 个 release-required 单元中 `reviewed_A=29,292 / reviewed_B=29,292 / pending_A=262 / pending_B_backfill=0`。该 262 条 `pending_A` 全部来自维护者直接授权的维护批 `0571–0575`（`engine.lua` 2、`mod-tome.lua` 209、`tome-ashes-urhrok.lua` 9、`tome-cults.lua` 9、`tome-orcs.lua` 33），此前至 `0570` 结束时为 29,554/29,554 全清零。
+- **2026-11-20 `evidence/` 架构精简（本地 `develop`，尚未推送远端）**：
+  - 清理前快照已打注释标签 `archive/evidence-pre-cleanup-20261120`（指向 `f805400b3`），历史可随时按标签还原；同步移除干净的 `.worktrees/automation-pilot` 工作树（分支 `codex/automation-pilot` 保留）。
+  - 从 `develop` HEAD 移出冻结的 `evidence/full-review/`（176 GB）与旧代流水线遗产（`production-review-v2-lite/`、`translation-audit/`、`spotchecks/`、`plan-review/`、`reconciliations/`、2026-08~10 旧 `quality/` 窗口及已关闭 `lite-review` 批次过程日志），`evidence/` 由 177 GB / 149,601 文件精简至 ~57 MB / ~1,934 文件，`.git/index` 由 29 MB 降至 317 KB。
+  - 保留 `evidence/releases/`、`evidence/lite-review/{seed-R296.json,ledger.jsonl,full-gates.json,batches/*/{decision,maintenance,gates}.json}`、`evidence/quality/semantic-claim-regressions-v1.json` 及 2026-11 专题报告；`tools/lite_review.py` 及驱动脚本已改将新批次过程日志写入 `.artifacts/i18n/lite-review/batches/`，`tools/push_github.sh` 已兼容跳过纯 `evidence/full-review/` 删除提交。
 - **`develop` 待发布内容（位于 `v0.3.17` 来源 `10c6cf260` 之上）**
   - **0575 墓穴召唤与地窖地名/伴随文案统一（`de3ff2869`，过滤镜像 `b20db50e86`，维护批，17/17 完整门禁通过）**：`mod-tome.lua` 共 12 处精确编辑（`terminology/*.tsv` 保持 931 条不变）：① 亡灵系技能 `Call of the Crypt` 回调为 `墓穴召唤`（原 `地宫召唤`）；② `Shadow Crypt` 回调为 `阴影地窖`、`Entrance to a dark crypt` 回调为 `阴影地窖入口`（2 处区名 + 1 处入口）；③ `Dark crypt`（`crypt-kryl-feijan`）伴随文案（区名 `Crypt`、遭遇提示/选项、`greater-crypt` 地形变化、卡洛·斐济逃脱任务日志、梅琳达对话共 8 处）由 `地宫` 统一为 `地窖`（`Forsaken Crypt` 保持 `废弃地宫`）。
 - 当前最新公开插件：**v0.3.17**（2026-11-20 发布，发布仓库 `tome4-chn-mod` master `c1c17b91`，tag `v0.3.17`，Release id `452645190`，工作树干净）。

@@ -5,7 +5,8 @@
 # moving its /tmp/lite-review/BATCH/*-LANE files aside).
 set -u -o pipefail
 cd "$(dirname "$0")/.."
-B=$1; D=evidence/lite-review/batches/$B
+B=$1; D=.artifacts/i18n/lite-review/batches/$B
+[ -f $D/input.json ] || D=evidence/lite-review/batches/$B
 LN=${LITE_LANE:-A B}
 M=.ai/task/full-review-20261013-takeover-runtime/mcpcall.py
 W=${TOME_PASEO_WORKSPACE:?}
