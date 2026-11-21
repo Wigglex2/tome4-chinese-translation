@@ -27,12 +27,25 @@
 - 因格式细节（JSON 前导语等）整条作废重派：宿主取出结果中的 JSON 值即可，内容不完整才重派。
 - SPEC／PLAN／SCOPE／STATE 等任务文件与 DONE_VERIFIED 闭合谓词。
 
-## 账本
+## 账本与维护期三档审核架构（2026-11-21 收敛版）
 
-- 旧证据 `evidence/full-review/release-20261013/` 冻结在 R296（提交 fab80aa3）；2026-11-20 起从 `develop` 工作树移出，完整快照归档于标签 `archive/evidence-pre-cleanup-20261120`。
-- `evidence/lite-review/seed-R296.json`：R296 时 A／B 有效完成的单元及其 revision，作为起点。
-- `evidence/lite-review/batches/NNNN/`：每批仅入库宿主裁决（`decision.json` / `maintenance.json`）与门禁记录（`gates.json`）；过程日志（`input.json`、`prompt-*.txt`、`*.raw.txt`、`A.json`/`B.json`、`strict-result.json`）改写至被忽略的 `.artifacts/i18n/lite-review/batches/NNNN/`。
-- `evidence/lite-review/ledger.jsonl`：每个已审单元一行（unit、revision、A/B 结论、裁决、批次）。
+- **状态层（基线快照 + 增量处置账本）**：
+  - `evidence/lite-review/state-snapshot.json`（schema v2）：由 `python3 -B tools/lite_review.py compact` 生成，仅保留在世单元及其各 lane（`A`/`B`/`M`）的最新 revision，取代原 `seed-R296.json`（完整历史归档于标签 `archive/evidence-pre-cleanup-20261120`）。`compact` 落盘后自动重载并断言各 lane 与待审集合 100% 等价。
+  - `evidence/lite-review/ledger.jsonl`：记录自上次 `compact` 起的增量处置（每行含 `unit_id`、`revision_key`、`lanes`、`host`）。发版验收后可执行 `compact` 前移快照并清空增量账本。
+  - **独立 `M` lane（维护者认证）**：纯术语/专名回调通过 `lite_review.py attest BATCH (--units FILE | --all-pending) [--exclude FILE] --reason STR` 记入 `M` lane。`M` 单元从 `pending_A` 移出，但**绝不计入 `reviewed_A`/`reviewed_B`**，`status` 单独报告 `attested_M` 与 `pending_AB_incl_M`。
+  - **去噪规则**：
+    - `lite_review.py record` 在所有预期 lane 100% 覆盖 `input.json` 且 0 ISSUE 时允许不写空 `decision.json`；一旦存在任何 ISSUE 且无 `decision.json` 则强失败。
+    - `lite_gates.py` 仅在 `mode == "full"` 且 `passed == True` 时写入 `evidence/lite-review/batches/NNNN/gates.json`（供 `--mark` 锚定 `full-gates.json`）；子集门禁与失败诊断写入 `.artifacts/i18n/lite-review/batches/NNNN/gates.json`。
+    - 过程日志（`input.json`、`prompt-*.txt`、`*.raw.txt`、`A.json`/`B.json`、`strict-result.json`）一律写入 `.artifacts/i18n/lite-review/batches/NNNN/`。
+- **T1（快速通道 + 红线阻断门禁）**：
+  - 适用：明确错字及维护者已授权、语境吻合的专名/术语回调（纯措辞改动按内容进入 T2，不整批豁免）。
+  - 机器阻断：`terminology/*.tsv` 统一为 9 列（新增可选 `reject` 列，竖线分隔禁用译名），`lint_terminology` 校验列宽与自相矛盾；`tools/audit_dynamic.py` 新增 **S2.4 红线阻断检查**（`nil`/空 tag 跨全 tag 词边界匹配、`_t`/`tformat` 同 tag 词边界匹配、其余特定命名 tag 精确 source+tag 匹配），命中即写 stderr 并以退出码 `1` 阻断门禁。
+- **T2（变更盲审）**：
+  - `lite_review.py prepare BATCH --from-diff REVSPEC [--lane {A,B}]` 仅用 `git diff` 选条，**绝不向审核员暴露旧译或修改背景**；默认开启 `--expand-runtime-keys`，自动拉齐跨组件同 `(source, source_tag)` 运行时键。
+  - 单审/双审按内容性质分档：纯措辞润色可单路（`--lane A`）；凡涉及数值、对象、方向或触发条件，即使只有两字也走双路（A+B）并核对源码。
+- **T3（周期性分层盲审抽检）**：
+  - `lite_review.py sample-t3 TAG --since COMMIT --seed INT [--changed N] [--unchanged M]` 对「Stratum 1（本期去重变更，强制包含 `M` 认证条目）」与「Stratum 2（全库未改存量）」分别抽样、分报结果。
+  - 审核员仅读取统一 `terminology/` 与源码，输入包**不附逐条 `preferred` 提示**、不暴露旧译或 `M` 标记；原料写 `.artifacts/i18n/sample-quality/<TAG>/`，精简报告落盘 `evidence/quality/sample-<TAG>.md`。
 - 单元以 (component, section, source, source_tag) 标识；revision 另含 target、args_order、special。
   译文改动后 revision 变化，该单元自动回到待审，下一批重审。
 
@@ -95,11 +108,11 @@
 `python3 -B tools/lite_review.py status` 报告：当前单元总数、已审（A）、已审（B）、待审。
 最新批次进展与发布对应关系统一维护在 [`handoff.md`](../handoff.md)。
 
-### 2026-11-20 状态
+### 2026-11-21 状态
 
-已推进至第 `0575` 批（账本 27,693 行，覆盖全库首轮双审、多轮专项清扫、两轮说明文精简及 `0571–0575` 社区术语/经典专名回调维护批）。
-`lite_review.py status` 当前为：`release_required_units=29,554`、`reviewed_A=29,292`、`reviewed_B=29,292`、`pending_A=262`（均为维护者直接授权的维护批 `0571–0575` 改动单元）、`pending_B_backfill=0`。
-插件已发布至 `v0.3.17`（覆盖至 `0574`），`0575` 暂留 `develop`。
+已推进至第 `0575` 批并完成维护期审核架构收敛（状态快照压缩 + `M` 认证 + S2.4 红线阻断门禁 + T2/T3 工具化）。
+`lite_review.py status` 当前为：`release_required_units=29,554`、`reviewed_A=29,292`、`reviewed_B=29,292`、`attested_M=259`（`0571–0575` 纯术语/专名回调）、`pending_A=3`（`0571` 中 3 条 `inscriptions.lua` `short_info` 非替换润色，留待 T2 复审）、`pending_AB_incl_M=262`、`pending_B_backfill=0`。
+插件已发布至 `v0.3.17`（覆盖至 `0574`），`0575` 及本次工具/证据精简提交暂留本地 `develop`。
 
 ### 2026-11-03 状态（历史节点）
 
