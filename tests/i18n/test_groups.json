@@ -24,7 +24,8 @@
       "tests/i18n/test_test_groups.py",
       "tests/i18n/test_review_phase_timing.py",
       "tests/i18n/test_ci_gates.py",
-      "tests/i18n/test_gate_binding_cache.py"
+      "tests/i18n/test_gate_binding_cache.py",
+      "tests/i18n/test_lite_review_and_reject_gate.py"
     ],
     "quality-facts": [
       "tests/i18n/test_quality_contracts.py",
@@ -70,7 +71,7 @@
       "tests/i18n/test_git_evidence_reader.py",
       "tests/i18n/test_production_review_v2_lite_batch.py",
       "tests/i18n/test_capacity_policy.py",
-    "tests/i18n/test_production_review_v2_lite_evidence.py",
+      "tests/i18n/test_production_review_v2_lite_evidence.py",
       "tests/i18n/test_surface_screen_manifest.py",
       "tests/i18n/test_surface_screen_result_check.py",
       "tests/i18n/test_translation_review_ledger.py",

@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Any
 
 from .errors import ValidationError
-from .lint import TERMINOLOGY_FIELDS, TERMINOLOGY_REQUIRED_FIELDS
+from .lint import TERMINOLOGY_ALLOWED_HEADERS, TERMINOLOGY_EXTENDED_FIELDS, TERMINOLOGY_FIELDS, TERMINOLOGY_REQUIRED_FIELDS
 
 
 def terminology_files(path: Path) -> list[Path]:
@@ -50,13 +50,18 @@ def load_terminology_rows(path: Path) -> list[dict[str, Any]]:
             with store_path.open("r", encoding="utf-8", newline="") as handle:
                 reader = csv.DictReader(handle, delimiter="\t", strict=True)
                 fieldnames = tuple(reader.fieldnames or ())
-                if fieldnames != TERMINOLOGY_FIELDS:
+                if fieldnames not in TERMINOLOGY_ALLOWED_HEADERS:
                     raise ValidationError(
                         f"invalid terminology TSV: {store_path}: line 1: "
-                        f"expected fields {TERMINOLOGY_FIELDS!r}, got {fieldnames!r}"
+                        f"expected fields {TERMINOLOGY_FIELDS!r} or {TERMINOLOGY_EXTENDED_FIELDS!r}, got {fieldnames!r}"
                     )
                 for row in reader:
                     line = max(reader.line_num, 2)
+                    if None in row:
+                        raise ValidationError(
+                            f"invalid terminology TSV: {store_path}: line {line}: "
+                            f"extra TSV fields beyond {len(fieldnames)} header columns"
+                        )
                     missing = [
                         field
                         for field in TERMINOLOGY_REQUIRED_FIELDS
@@ -66,6 +71,11 @@ def load_terminology_rows(path: Path) -> list[dict[str, Any]]:
                         raise ValidationError(
                             f"invalid terminology TSV: {store_path}: line {line}: "
                             f"missing required fields: {', '.join(missing)}"
+                        )
+                    if "reject" in fieldnames and row.get("reject") is None:
+                        raise ValidationError(
+                            f"invalid terminology TSV: {store_path}: line {line}: "
+                            f"missing reject column (expected {len(fieldnames)} TSV fields)"
                         )
                     empty = [
                         field
@@ -78,6 +88,7 @@ def load_terminology_rows(path: Path) -> list[dict[str, Any]]:
                             f"empty required fields: {', '.join(empty)}"
                         )
                     validated_row: dict[str, Any] = dict(row)
+                    validated_row.setdefault("reject", "")
                     validated_row["_line"] = line_offset + line
                     validated_row["_source"] = store_path.name
                     rows.append(validated_row)

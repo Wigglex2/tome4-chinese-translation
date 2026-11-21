@@ -46,6 +46,8 @@ TERMINOLOGY_FIELDS = (
     "scope",
     "notes",
 )
+TERMINOLOGY_EXTENDED_FIELDS = TERMINOLOGY_FIELDS + ("reject",)
+TERMINOLOGY_ALLOWED_HEADERS = (TERMINOLOGY_FIELDS, TERMINOLOGY_EXTENDED_FIELDS)
 TERMINOLOGY_REQUIRED_FIELDS = (
     "source",
     "target",
@@ -624,12 +626,13 @@ def lint_terminology(path: Path) -> tuple[list[Issue], dict[str, Any]]:
             with store_path.open("r", encoding="utf-8", newline="") as handle:
                 reader = csv.DictReader(handle, delimiter="\t", strict=True)
                 read_error_line = 1
-                if tuple(reader.fieldnames or ()) != TERMINOLOGY_FIELDS:
+                file_fields = tuple(reader.fieldnames or ())
+                if file_fields not in TERMINOLOGY_ALLOWED_HEADERS:
                     issues.append(
                         Issue(
                             "error",
                             "terminology-header",
-                            f"expected TSV fields {TERMINOLOGY_FIELDS!r}, got {reader.fieldnames!r}",
+                            f"expected TSV fields {TERMINOLOGY_FIELDS!r} or {TERMINOLOGY_EXTENDED_FIELDS!r}, got {reader.fieldnames!r}",
                             str(store_path),
                             1,
                         )
@@ -645,15 +648,15 @@ def lint_terminology(path: Path) -> tuple[list[Issue], dict[str, Any]]:
                     line = base_line + reader.line_num
                     missing_fields = tuple(
                         field
-                        for field in TERMINOLOGY_FIELDS
+                        for field in file_fields
                         if field not in row or row[field] is None
                     )
                     extra_values = [
                         value
                         for field, value in row.items()
-                        if field not in TERMINOLOGY_FIELDS
+                        if field not in file_fields
                     ]
-                    if missing_fields == ("notes",) and not extra_values:
+                    if file_fields == TERMINOLOGY_FIELDS and missing_fields == ("notes",) and not extra_values:
                         # The canonical terminology has historically omitted the
                         # final delimiter when an optional notes cell is empty.
                         row["notes"] = ""
@@ -664,7 +667,7 @@ def lint_terminology(path: Path) -> tuple[list[Issue], dict[str, Any]]:
                             for value in extra_values
                         )
                         actual_count = (
-                            len(TERMINOLOGY_FIELDS) - len(missing_fields) + extra_count
+                            len(file_fields) - len(missing_fields) + extra_count
                         )
                         details = []
                         if missing_fields:
@@ -677,19 +680,16 @@ def lint_terminology(path: Path) -> tuple[list[Issue], dict[str, Any]]:
                             Issue(
                                 "error",
                                 "terminology-row-width",
-                                f"expected {len(TERMINOLOGY_FIELDS)} TSV fields, "
+                                f"expected {len(file_fields)} TSV fields, "
                                 f"got {actual_count} ({'; '.join(details)})",
                                 str(store_path),
                                 line,
                             )
                         )
                         continue
-                    rows.append(
-                        (
-                            {field: row[field] for field in TERMINOLOGY_FIELDS},
-                            line,
-                        )
-                    )
+                    normalized = {field: row[field] for field in file_fields}
+                    normalized.setdefault("reject", "")
+                    rows.append((normalized, line))
                 base_line += reader.line_num
         except (OSError, UnicodeDecodeError, csv.Error) as error:
             issues.append(
@@ -763,6 +763,32 @@ def lint_terminology(path: Path) -> tuple[list[Issue], dict[str, Any]]:
                     line,
                 )
             )
+        reject_raw = row.get("reject") or ""
+        if reject_raw:
+            reject_parts = [part.strip() for part in reject_raw.split("|")]
+            if any(not part for part in reject_parts):
+                issues.append(
+                    Issue(
+                        "error",
+                        "terminology-reject-format",
+                        f"terminology reject contains empty segment: {reject_raw!r}",
+                        str(path),
+                        line,
+                    )
+                )
+            else:
+                target_val = (row.get("target") or "").strip()
+                contradictions = [part for part in reject_parts if target_val and part in target_val]
+                if contradictions:
+                    issues.append(
+                        Issue(
+                            "error",
+                            "terminology-reject-contradiction",
+                            f"terminology target {target_val!r} matches rejected form(s) {contradictions!r}",
+                            str(path),
+                            line,
+                        )
+                    )
         key = (row.get("source") or "", row.get("source_tag") or "", row.get("scope") or "")
         contexts[key].append((row, line))
 

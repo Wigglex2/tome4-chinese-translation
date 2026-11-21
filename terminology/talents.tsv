@@ -1,351 +1,351 @@
-source	target	category	domain	source_tag	status	scope	notes
-class	职业	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core	
-race	种族技能	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core	
-technique	格斗	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core	
-spell	法术	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core	
-chronomancy	时空	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core	
-corruption	堕落	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core	
-inscriptions	刻印	T.GAME.TALENT_CATEGORY	talents	talent category	preferred	global	统一核心和兽人战役的技能类别译法；具体类型仍使用“纹身/符文”
-infusions	纹身	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core	
-wildfire	焱	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	技能类型与技能树内部名称；与“焱系”“焱之书”保持一致，普通描述中的 wildfire 仍按语境译为“野火”
-infusion	充能	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	炼金术士为宝石炸弹注入元素力量的技能类型；区别于刻印物品 Infusion（纹身）
-necrosis	坏死	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	死灵法师操控生命衰败、负生命与死亡边界的技能类型；区别于 necromancy（死灵法术）
-runes	符文	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core	
-psionic	灵能	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-wild-gift	自然	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-celestial	天空	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-cursed	诅咒	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-golem	傀儡	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-undead	亡灵	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-demented	疯狂	T.GAME.TALENT_CATEGORY	talents	talent category	existing	dlc	
-sher'tul	夏·图尔	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-uber	觉醒技	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	高阶/觉醒技能类别
-misc	杂项	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-other	其他	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	
-trance	入定	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	灵能系技能类型；指专注的入定状态，不是幻想
-Psychic Assault	心灵突袭	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	灵能系直接攻击技能类型
-Thought-Forms	具象之弧	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	灵能塑造的精神体技能类型；2026-11-20 维护者裁决回退为经典译名“具象之弧”
-mentalism	唯心主义	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	心灵能力技能类型；2026-11-20 维护者裁决回退为经典译名“唯心主义”
-slumber	沉睡	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	深度睡眠技能类型；与施加催眠的动作区分
-dread	惊骇	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	兽人战役 steam talent type；不是 Dread 召唤物名称
-dreadmaster	噩灵之王	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	Dreadmaster 技能类别
-taints	污印	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	堕落系技能类型
-steam	蒸汽	T.GAME.TALENT_CATEGORY	talents	talent category	existing	dlc	Embers of Rage 技能类别
-demon seeds	恶魔之种	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-demonic pact	恶魔契约	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-infernal combat	地狱格斗	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-doom shield	毁灭之盾	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-black-magic	黑暗魔法	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-doom covenant	末日契约	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-spellblaze	魔法大爆炸	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-brutality	残暴	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-torture	折磨	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-wrath	愤怒	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-Fearfire	恐惧之炎	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-Heart of Fire	狱火之核	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-demonic strength	恶魔之力	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-Oppression	压制	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-doomelf	魔化精灵	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名
-tentacles	触手	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-horrific body	恐怖身躯	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-writhing body	扭曲身体	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-path of horror	恐魔之路	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-controlled horrors	恐魔操控	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-nether	彼世	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-void	虚空	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-entropy	熵	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-timethief	窃时	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-oblivion	毁灭	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-rift	裂隙	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-chronophage	噬宙	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-doom	末日	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Cults of Entropy 技能树/技能类别名；P1 审核确认
-prophecy	预言	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-calamity	灾厄	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-beyond sanity	非理性	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-drem	德瑞姆	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-krog	克罗格	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-parasite	寄生	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名
-object techniques	物品战技	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-yeti	雪人	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-whitehooves	白蹄	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-gestalt	格式塔	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-action at a distance	超距作用	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 灵能技能树名（psionic.lua）；2026-11-01 用户裁决：远程动作→超距作用（物理学术语 action at a distance）
-psionic fog	灵能之雾	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-galvanic technomancy	科技法术：放电	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-terrene technomancy	科技法术：寒岩	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-occult technomancy	科技法术：玄机	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-other technomancy	科技法术：其他	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-armament	武装	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-assault	强袭	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-implants	植入物	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 技能树/技能类别名；2026-11-09 用户裁决 implant 统一为植入物
-physics	物理	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-chemistry	化学	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-engineering	工程	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-sawmaiming	链锯	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-battlefield management	战地控制	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-battle machinery	战术机械	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-automation	自动化	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-psytech gunnery	灵能射击	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-thoughts of iron	钢铁意志	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-mechstar	机械灵晶	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-magnetism	磁力	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 技能树类别名；使用名词性的磁力，不作过程含义的“磁化”
-demolition	爆破	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-gadgets	工具	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-heavy weapons	重装武器	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-turrets	炮台	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-artillery	火炮	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-mecharachnid	机械蜘蛛	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-chemical warfare	化学武器	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名
-elusiveness	飘忽身法	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 斗篷机动技能树类别名；指难以捉摸的身法，不作“狡诈”
-steamtech	蒸汽科技	T.GAME.TALENT_CATEGORY	talents	talent category	existing	dlc	
-Crimson Templar	血色圣殿骑士	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	global	堕落圣骑士由 Guardian 转化的技能系，兼作称号（Crimson Templar John＝血色圣殿骑士约翰）；不作赤红守卫／深红骑士（待审 #15）
-Manathrust	奥术射线	T.GAME.TALENT	talents	talent name	existing	core	
-Garkul's Revenge	加库尔的复仇	T.GAME.TALENT	talents	talent name	existing	core	
-Life Tap	生命分流	T.GAME.TALENT	talents	talent name	existing	core	
-Paradox Clone	悖论分身	T.GAME.TALENT	talents	talent name	preferred	core	召唤未来的自己并随后将本体拉回过去，形成时间悖论；不译作“无序克隆”
-Cursed Sentry	诅咒护卫	T.GAME.TALENT	talents	talent name	existing	core	
-Ghoulish Leap	定向跳跃	T.GAME.TALENT	talents	talent name	existing	core	
-Psionic Disruption	灵能瓦解	T.GAME.TALENT	talents	talent name	existing	dlc	
-Mana Clash	奥术对撞	T.GAME.TALENT	talents	talent name	existing	core	
-Acid Spray	酸液喷吐	T.GAME.TALENT	talents	talent name	existing	global	
-Blindside	闪电突袭	T.GAME.TALENT	talents	talent name	preferred	core	技能会以极快速度瞬移至目标身边并攻击；按机制译作“闪电突袭”，不按普通动词字面译作“偷袭”
-Call of Amakthel	阿马克泰尔的呼唤	T.GAME.TALENT	talents	talent name	existing	global	
-Crush	压碎	T.GAME.TALENT	talents	talent name	existing	core	
-Death Dance	死亡之舞	T.GAME.TALENT	talents	talent name	existing	core	
-Defensive Throw	闪身投掷	T.GAME.TALENT	talents	talent name	preferred	core	空手闪避近战攻击后将目标摔倒的防御性投掷；统一技能名、战斗日志与状态说明，不与 Counterstrike“反击”混用
-Fade	消隐	T.GAME.TALENT	talents	talent name	existing	core	
-Fireflash	爆裂火球	T.GAME.TALENT	talents	talent name	existing	core	
-Flame	火焰术	T.GAME.TALENT	talents	talent name	preferred	core	法术/火焰系入门技能（火焰箭→5 级射线→宽射线），“术”不锁定弹道形态并与闪电术对应；避开 Flame Bolt 火焰箭与 Fireflash 爆裂火球；2026-09-23 维护者批准（三方讨论一致）
-Flameshock	火焰冲击	T.GAME.TALENT	talents	talent name	existing	core	
-Frenzy	狂热	T.GAME.TALENT	talents	talent name	existing	global	
-Frost Grab	冰霜飞爪	T.GAME.TALENT	talents	talent name	existing	global	
-Kick	踢	T.GAME.TALENT	talents	talent name	existing	global	
-Lightning	闪电术	T.GAME.TALENT	talents	talent name	existing	core	
-Overgrowth	过度生长	T.GAME.TALENT	talents	talent name	existing	dlc	
-Phase Door	相位之门	T.GAME.TALENT	talents	talent name	existing	core	
-Self-destruction	自爆	T.GAME.TALENT	talents	talent name	existing	global	
-Silence	沉默	T.GAME.TALENT	talents	talent name	existing	global	
-Stunning Blow	震慑打击	T.GAME.TALENT	talents	talent name	existing	core	
-Sunshield	太阳护盾	T.GAME.TALENT	talents	talent name	existing	core	
-Tumble	翻筋斗	T.GAME.TALENT	talents	talent name	existing	core	
-Vault	撑杆跳	T.GAME.TALENT	talents	talent name	existing	core	
-Warshout	战争怒吼	T.GAME.TALENT	talents	talent name	existing	core	
-Mind Sear	心灵灼烧	T.GAME.TALENT	talents	talent name	preferred	core	sear 指灼烧；技能机制虽为射线，名称不增译“光束”
-Psychic Lobotomy	心灵脑叶切除	T.GAME.TALENT	talents	talent name	preferred	core	与技能日志中的 lobotomy 统一
-Slumber	沉睡	T.GAME.TALENT	talents	talent name	preferred	core	技能名；指睡眠状态，不是催眠动作
-Thought-Forms	具象之弧	T.GAME.TALENT	talents	talent name	preferred	core	技能名及同系技能前缀统一（2026-11-20 维护者裁决回退为“具象之弧”）
-Trance of Purity	净化入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列
-Trance of Well-Being	康健入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列
-Trance of Focus	专注入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列
-Deep Trance	深度入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列
-Constrict	缠绕	T.GAME.TALENT	talents	talent name	preferred	core	1.8beta 在技能名、状态和战斗日志中统一使用
-Dread	噩灵	T.GAME.TALENT	talents	talent name	preferred	core	召唤物名称；与恐惧类普通文本区分
-Dreadmaster	噩灵之王	T.GAME.TALENT	talents	talent name	preferred	core	Dread 的升级召唤物
-Infusion: Wild	纹身：野性	T.GAME.TALENT	talents	talent name	preferred	core	1.8beta 统一 Wild infusion 的译名
-Infusion: Wild Growth	纹身：野性生长	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“野性生长”
-Rune: Acid Wave	符文：酸浪	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“酸浪”
-Rune: Biting Gale	符文：冰风	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“冰风”
-Rune: Dissipation	符文：消散	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“消散”
-Rune: Manasurge	符文：法力风暴	T.GAME.TALENT	talents	talent name	preferred	core	2026-11-20 用户裁决回退为中文社区惯用译名“符文：法力风暴”；与 Manaflow“法力涌动”区分
-Shockwave Bomb	冲击波炸弹	T.GAME.TALENT	talents	talent name	preferred	core	比“烈性炸弹”更准确地对应 shockwave
-Forced Gestalt	强制格式塔	T.GAME.TALENT	talents	talent name	existing	dlc	Embers of Rage 技能名；表示将格式塔强加于敌人，并非“强力”
-Foul Convergence	污秽夹击	T.GAME.TALENT	talents	talent name	preferred	dlc	与蠕行者一同传送到敌人身边夹击（WORM_THAT_STABS）；官方“夹击”；P2 审核确认
-Electron Incantation	电子咒式	T.GAME.TALENT	talents	talent name	existing	dlc	Embers of Rage 科技法术技能名；与同名状态统一
-Resolve	坚定意志	T.GAME.TALENT	talents	talent name	existing	core	反魔技能名；与同名临时效果及状态日志统一
-Slime Roots	史莱姆根须	T.GAME.TALENT	talents	talent name	preferred	core	史莱姆系位移技能名；roots 指钻入地下的根须，避免与 Tentacle Grab 的触须混淆
-Cosmic Cycle	宇宙圈	T.GAME.TALENT	talents	talent name	preferred	core	时空系天赋名及机制称谓；描述中统一不用“宇宙轮回”
-Polarity Shift	极性转换	T.GAME.TALENT	talents	talent name	preferred	core	宇宙圈极性切换天赋；polarity 译作“极性”，不是“奇点”
-Polarity Bolt	极性飞弹	T.GAME.TALENT	talents	_t	preferred	core	极性转换触发的追踪飞弹；与 Polarity Shift 的“极性”统一
-Temporal Hounds	时空猎犬	T.GAME.TALENT	talents	talent type	preferred	core	时空系召唤技能类别及生物称谓；统一不用“时空猎狗”
-Manifold	多重效应	T.GAME.TALENT	talents	talent type	preferred	core	Weapon Folding 可触发的多种被动效果类别；区别于 Spacetime Folding“时空折叠”
-Age Manipulation	年龄操纵	T.GAME.TALENT	talents	talent type	preferred	core	操纵生物年龄的时空技能类别，不泛化为“时光操纵”
-paradox	紊乱	T.GAME.TALENT	talents	talent type	preferred	core	时空技能类别名；资源数值在其他语境使用“紊乱值”
-two-handed maiming	双手重创	T.GAME.TALENT	talents	talent type	preferred	core	双手武器致残系技能类别；区别于 two-handed assault“双手战技”
-Haste of the Doomed	末日加速	T.GAME.TALENT	talents	talent name	preferred	dlc	Ashes of Urh'Rok 魔化精灵种族技能；保留 of the Doomed 限定，不缩写为“加速”
-Mental Tyranny	心灵暴政	T.GAME.TALENT	talents	talent name	preferred	core	意志系奥义技能名；Tyranny 表示以意志统治一切，不译作“灵魂之怒”
-Retch	腐秽呕吐	T.GAME.TALENT	talents	talent name	preferred	core	食尸鬼种族技能；在地面制造呕吐区域，治疗不死族并伤害其他生物
-Gnaw	啃噬	T.GAME.TALENT	talents	talent name	preferred	core	食尸鬼近战技能及召唤物能力；与技能描述中的啃咬动作保持一致
-Lich Regeneration	巫妖再生	T.GAME.TALENT	talents	tformat	preferred	core	不死之躯死亡选项；强调身体再生至满生命，不泛化为普通复活
-Moment of Prescience	预知时刻	T.GAME.TALENT	talents	talent name	preferred	core	短暂将意识完全收束于当下并强化侦测、闪避与命中；Moment 不译作“门”
-Gather the Threads	聚拢时间线	T.GAME.TALENT	talents	talent name	preferred	core	从其他时间线聚集能量的时空技能；Threads 指多条时间线，不译作“螺旋”
-Temporal Wake	时空尾迹	T.GAME.TALENT	talents	talent name	preferred	core	传送经过路径留下的时空尾迹；Wake 指尾迹而非“苏醒”
-Spin Fate	命运之丝	T.GAME.TALENT	talents	talent name	preferred	core	受击时叠加、提高闪避与豁免的增益；单层效果值与层数需明确区分
-Uppercut	上勾拳	T.GAME.TALENT	talents	talent name	preferred	core	终结技名称及动作日志；按拳击术语统一使用“勾拳”，不写作“钩拳”
-Lord of Skulls	骷髅王	T.GAME.TALENT	talents	talent name	preferred	core	亡灵随从强化技能；与正文、状态日志及职业变体统一，不写作“骷髅之王”
-Eldritch Stone	奥术岩盾	T.GAME.TALENT	talents	talent name	preferred	core	岩石守卫护盾技能；吸收伤害并在结束时将失衡值转化为奥术爆炸，不漏译 Eldritch
-Rain of Spikes	岩刺之雨	T.GAME.TALENT	talents	talent name	preferred	core	水晶分身的大范围流血技能；统一技能名与 Power Core 说明，不写作“尖刺之雨”
-Arcane Amplification Drone	奥术增幅装置	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 奥术技能生成的伤害增幅装置；统一技能名、效果名、说明及小写运行时条目，不写作“增福装置”
-Cleansing Flames	净化之焰	T.GAME.TALENT	talents	talent name	preferred	core	净化者站在火焰地形中触发的持续净化效果；统一技能名、状态名、说明及获得日志，不写作“净化之炎”
-Corrupting Strike	腐化打击	T.GAME.TALENT	talents	talent name	preferred	core	疫病双持攻击技能，先腐化目标、移除自然持续效果再以双武器攻击；统一技能名、使用条件日志及同名状态，不写作“黑暗连击”
-Chromatic Fury	多彩之怒	T.GAME.TALENT	talents	talent name	preferred	core	高等龙族被动技能，强化多种伤害、抗性与抗性穿透；与 Chromatic Resonance、Chromatic Resistance 的“多彩”译法统一，不引入原文没有的天龙概念
-Indiscernible Anatomyblabla	难以辨认的解剖结构	T.GAME.TALENT	talents	talent name	preferred	core	软泥身体技能；上游名称带有残留占位后缀 blabla，按内部器官融合、解剖结构模糊的实际语境翻译，不误写成仅指骨骼
-Darkest Light	至暗之光	T.GAME.TALENT	talents	talent name	preferred	core	堕落太阳系日蚀技能；同时造成光系与暗影伤害并在两者间转换敌方伤害，不误写为“无尽黑暗”
-Cloaking Device	隐形装置	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 蒸汽科技技能；利用披风上的反射镜获得潜行强度，不译作含义模糊的“屏蔽设备”
-Explosive Steam Engine	爆炸蒸汽引擎	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 战争机械技能；投掷会爆炸的不稳定蒸汽引擎，保持名词性技能名并同步后续说明中的引用
-Hymn of Detection	侦测圣诗	T.GAME.TALENT	talents	talent name	preferred	core	月亮圣诗技能；提高潜行与隐形侦测、允许无惩罚攻击不可见目标并强化暴击伤害，统一技能名及圣诗入门/专家中的引用
-thuggery	暴徒手段	T.GAME.TALENT	talents	talent type	preferred	core	以头槌、暴力抗性、恶毒打击和不择手段为主题的技能树类别；与 assassination“暗杀”区分，叙述语境可按句义译作“暴力”
-Curse of Defenselessness	无防备诅咒	T.GAME.TALENT	talents	talent name	preferred	core	堕落系诅咒技能；降低目标闪避与所有豁免，使其难以防御，不写作含义宽泛的“衰竭诅咒”
-Reality Breach	现实切裂	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 科技法术技能名；统一技能标题、施放条件和相关技能说明中的引用
-Medical Injector	医疗注射器	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 药剂注射技能与植入物选择项名称；统一为“医疗注射器”，不写作“药物注射器”
-Time Shield	时间盾	T.GAME.TALENT	talents	talent name	preferred	core	时空静止系技能及同名状态；统一技能说明与异常效果中的引用，并与 Temporal Shield“时光之盾”区分
-Giant Leap	战争践踏	T.GAME.TALENT	talents	talent name	preferred	core	力量系奥义及骷髅王战士技能；2026-11-20 维护者裁决回退为经典译名“战争践踏”
-You Shall Be My Weapon!	化作星星吧！！	T.GAME.TALENT	talents	talent name	preferred	core	力量系奥义及骷髅王骨巨人技能；2026-11-20 维护者裁决回退为经典译名“化作星星吧！！”
-Bone Grab	白骨之握	T.GAME.TALENT	talents	talent name	preferred	core	白骨系抓取技能；将目标拉近或推远并定身，统一技能名与抵抗传送日志，不与 Bone Spear“白骨之矛”混淆
-Impaler Shell	穿刺弹	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 蒸汽枪弹药技能及材质等级名称模板；Impaler 表示穿刺，不写作“冲击弹”
-Twilit Echoes	暮光回响	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 黄昏系技能；光系伤害造成减速，暗影伤害生成可由后续伤害刷新的地块效果，统一重复运行时键及状态说明
-Probability Travel	次元移动	T.GAME.TALENT	talents	talent name	preferred	core	时空系概率旅行技能；通过概率效应穿越墙壁，统一技能名、状态名及异常名称，不写作“相位移动”或直译为“概率移动”
-Temporal Clone	时空复制	T.GAME.TALENT	talents	talent name	preferred	core	时空系复制技能；统一技能标题及异常名称；普通名词 temporal clone 可按实体语境译作“时空克隆体”
-Searing Sight	灼热之视	T.GAME.TALENT	talents	talent name	preferred	core	光辉系技能；每回合灼烧光辉范围内敌人并可能使其眩晕且致盲，不写作“灼烧/灼热之矛”
-Searing Sight	灼热之视	T.GAME.TALENT	talents	tformat	preferred	core	灼热之视在增益效果与职业进阶说明中的引用
-Searing Sight	灼热之视	T.GAME.TALENT	talents	_t	preferred	core	灼热之视在职业进阶解锁文本中的引用
-Poisonous Crawl	剧毒攀附	T.GAME.TALENT	talents	talent name	preferred	core	生物攀附到目标身上并以毒液覆盖目标的技能；crawl 指攀附动作，不作“爪”
-Acidic Crawl	酸蚀攀附	T.GAME.TALENT	talents	talent name	preferred	core	生物攀附到目标身上并以酸液覆盖目标的技能；与 Poisonous Crawl 成对，不作“酸爪”
-Jumpgate Two	跃迁之门II	T.GAME.TALENT	talents	talent name	preferred	core	暮光系第二座跃迁之门技能；保留罗马数字 II，并与其传送技能保持前缀一致
-Jumpgate Two: Teleport To	跃迁之门II：传送	T.GAME.TALENT	talents	talent name	preferred	core	传送至第二座跃迁之门的技能；不写作“跃迁之门：传送II”
-Frost Infusion	冰霜充能	T.GAME.TALENT	talents	talent name	preferred	core	炼金术士为炸弹注入寒冷伤害的持续技能；说明引用中不写作“寒冰充能”
-Frost Infusion	冰霜充能	T.GAME.TALENT	talents	tformat	preferred	core	技能说明中对同名持续技能的引用；与 talent name 保持一致
-Hiemal Shield	寒冬护盾	T.GAME.TALENT	talents	talent name	preferred	core	荒芜之地系寒冰护盾技能专名；统一技能名及说明引用
-hiemal shield	寒冬护盾	T.GAME.TALENT	talents	tformat	preferred	core	技能说明中的小写专名引用；不写作“寒冰护盾”
-Evasive Shots	闪避射击	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 枪手闪避反击技能；名称保留 evasive 的闪避语义，不作“反击射击”
-Flamethrower	火焰喷射器	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 重装武器技能名；统一多个技能入口
-Flamethrower	火焰喷射器	T.GAME.TALENT	talents	tformat	preferred	dlc	重装武器说明中的同名武器引用；与 talent name 保持一致
-Trained Reactions	特种训练	T.GAME.TALENT	talents	talent name	preferred	core	杂耍系防御持续技能；2026-11-20 维护者裁决回退为经典译名“特种训练”，并统一两个技能定义及相关冷却、触发状态
-Anomaly Spacetime Tear	异常：时空裂口	T.GAME.TALENT	talents	talent name	preferred	core	时空异常技能名；在时空结构上撕开裂口，不写作“异常：空间撕裂”
-Cannibalize	吞噬	T.GAME.TALENT	talents	talent name	preferred	dlc	possessors 支配系技能：吞噬储备身体以补充当前身体；统一技能名、对话框按钮与描述，不写作“合并”
-Writhing Psionic Mass	扭动灵能团	T.GAME.TALENT	talents	talent name	preferred	dlc	possessors 深恐系技能：身体周围扭动的灵能团块；统一技能名与状态串，不写作“扭曲装甲”
-superiority	战术优化	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	superiority 技能树分类译名；与 effect subtype 的“优势”区分；P0 审核确认
-Breach	破防	T.GAME.TALENT	talents	talent name	preferred	core	时空战斗系主动技能：通过降低护甲强度和震慑、定身、致盲、混乱免疫来突破防御，而非毁灭目标；不得译为“破灭”
-Breach	破防	T.GAME.TALENT	talents	_t	preferred	core	与技能名“破防”一致的效果/状态显示名（+破防/-破防）
-Writhing One	苦痛者	T.GAME.TALENT	talents	talent name	preferred	dlc	恐怖之路第4级被动，与职业同名（2026-11-20 用户裁决回退为中文社区惯用译名“苦痛者”）
-Mind Drones	精神无人机械	T.GAME.TALENT	talents	talent name	preferred	dlc	钢铁之思技能：灵能与蒸汽科技融合的机械造物，drone＝无人机械，不作“雄蜂”；效果 Mind Drone 与伤害类型 mind drone 同作“精神无人机械”（2026-09-28 Gemini 裁决“精神无人机”；2026-11-02 用户采纳 Gemini 4 Argon 方案改为“无人机械”，与 steam drone 蒸汽无人机械、subtype drone 无人机械统一）
-Aether Avatar	以太之体	T.GAME.TALENT	talents	talent name	preferred	core	技能可用状态提示同名；2026-10-01 三方讨论统一
-Aether Permeation	以太渗透	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Algid Rage	寒冰之怒	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Ambush Trap	伏击陷阱	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Antimagic Shield	反魔法护盾	T.GAME.TALENT	talents	talent name	preferred	core	技能说明引用用全称；伤害盾标签“反魔盾”另指 antimagic，不按本行；2026-10-01 三方讨论统一
-Arcane Combat	奥术格斗	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Arcane Dynamo	奥术发电机	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Arcane Eye	奥术之眼	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Arcane Reconstruction	奥术重组	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Assume Form	附身	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Automated Reflex System	自动化反射系统	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Automated Repair System	自动修复系统	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Avatar of a Distant Sun	日耀神使	T.GAME.TALENT	talents	talent name	preferred	core	职业进阶名；对话提示同名；2026-10-01 三方讨论统一
-Bash and Smash	击退射击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Bleak Outcome	悲惨结局	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 4 处，引用译名一致（2026-10-01 补录）
-Blink Blade	闪烁灵刃	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Blood Spray	鲜血喷射	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Body of Stone	岩石身躯	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）
-Breathing Room	喘息间隙	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，其中 1 处含本译名，其余为省略或改写（2026-10-01 补录）
-Burning Wake	无尽之焰	T.GAME.TALENT	talents	talent name	preferred	core	Orcs 放电柱技能说明的联动引用同名；2026-10-01 三方讨论统一
-Called Shots	精准射击	T.GAME.TALENT	talents	talent name	preferred	core	技能树与标记说明的引用同名；2026-10-01 三方讨论统一
-Chain Lightning	连锁闪电	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Chant of Fortitude	坚韧赞歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Chant of Fortress	堡垒赞歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Chant of Resistance	元素赞歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Charged Shield	电能护盾	T.GAME.TALENT	talents	talent name	existing	core	Spiked Charged Shield 是另一技能，不按本行要求
-Combat Accuracy	强化命中	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）
-Corruption of the Doomed	末日腐化	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Coup de Grace	致命一击！	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）
-Crippling Poison	致残毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Cryogenic Digs	低温掘进	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Crystalline Focus	水晶力场	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Dark Reign	黑暗支配	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Dark Whispers	黑暗低语	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-deeprock	深岩	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	法术技能树（spells.lua spell/deeprock）；2026-10-01 用户裁决改为“深岩”，与技能 Deeprock Form“深岩形态”区分
-Deeprock Form	深岩形态	T.GAME.TALENT	talents	talent name	preferred	core	岩石变身技能；2026-10-01 用户裁决：技能树 deeprock 改“深岩”，本技能保持“深岩形态”；说明中 Deeprock Elemental（变身后的元素体）作“深岩元素形态”
-Dire Plague	恐怖瘟疫	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Dirge of Pestilence	瘟疫挽歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Disruption Shield	干扰护盾	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 4 处，引用译名一致（2026-10-01 补录）
-Dual Strike	双持打击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，其中 1 处含本译名，其余为省略或改写（2026-10-01 补录）
-Earthen Missiles	岩石飞弹	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Elemental Array Burst	元素阵爆发	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Elemental Surge	元素狂潮	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 7 处，引用译名一致（2026-10-01 补录）
-Entropic Gift	熵之礼物	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 6 处，引用译名一致（2026-10-01 补录）
-Fire Drake	召唤：火龙	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“火龙”，不带“召唤：”
-Fold Fate	命运折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Fold Gravity	重力折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Fold Warp	扭曲折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Frightening Presence	恐怖存在	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Galvanic Arcing	电弧放射	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Gelid Host	霜寒宿主	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）
-Gem Golem	宝石傀儡	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Gesture of Pain	痛苦手势	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）
-Ghost Walk	游魂行走	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 4 处，引用译名一致（2026-10-01 补录）
-Grand Oration	隆重演说	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）
-Gravitic Effulgence	光辉引力	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Healing Nexus	治疗转移	T.GAME.TALENT	talents	talent name	existing	core	状态名 Healing Nexus Redirection 另译“治疗被转移”
-Hidden Blades	隐匿刀锋	T.GAME.TALENT	talents	talent name	preferred	core	技能使用提示同名；2026-10-01 三方讨论统一
-Hideous Visions	惊骇幻象	T.GAME.TALENT	talents	talent name	preferred	dlc	Cults 技能；“失智冲击”是 Sanity Warp 的译名，不得混用；2026-10-01 统一
-High Thaumaturgist	高阶奇术师	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Hymn of Perseverance	坚毅圣诗	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Hymn of Shadows	暗影圣诗	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Ice Shards	寒冰箭	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Ice Storm	冰雪风暴	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Improved Gestalt	强化格式塔	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Incinerating Blows	焚尽强击	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Inner Demons	心魔	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Insidious Poison	阴险毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Irresistible Sun	无御之日	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Kinetic Shield	动能护盾	T.GAME.TALENT	talents	talent name	existing	core	Spiked Kinetic Shield 是另一技能，不按本行要求
-Last Stand	破釜沉舟	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，其中 0 处含本译名，其余为省略或改写（2026-10-01 补录）
-Leeching Poison	吸血毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Lucid Dreamer	清晰梦境	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Mana Gale	法力风暴	T.GAME.TALENT	talents	talent name	preferred	core	教学技能；符文与习得提示同名；2026-10-01 三方讨论统一（原技能名“魔法风暴”）
-Master Summoner	召唤精通	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Metaphasic Spin	相位旋转	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Miasma Engine	瘴气引擎	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Mirror Image	镜像	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Night Terror	梦魇降临	T.GAME.TALENT	talents	talent name	existing	core	技能名；被召唤的生物“暗夜恐魔”是另一实体，不混用
-Numbing Poison	麻木毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Obliterating Smash	歼灭挥斩	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Orb of Thaumaturgy	奇术之球	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Pain Enhancement System	痛苦强化系统	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Prophecy of Madness	疯狂预言	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Prophecy of Ruin	毁灭预言	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Prophecy of Treason	背叛预言	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Pulverizing Auger	粉碎钻击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Rak'Shor's Cunning	拉克·肖的狡诈	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Reality Fracture	实境撕裂	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Resilience of the Dwarves	钢筋铁骨	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Rime Wraith	凛霜冰魂	T.GAME.TALENT	talents	talent name	preferred	core	技能名与同名技能类型、RIME_WRAITH 效果名；rime 指凛冽凝霜，原「远古」无依据；避开 Rimebark（雾凇），区别于 Gelid Host（霜寒宿主）；技能描述中的简称「冰魂」保留（2026-10-25 按用户指示采纳 Gemini 3.8 Flash 咨询结论）
-Ritch Flamespitter	召唤：喷火里奇	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“喷火里奇”
-Rogue's Brew	盗贼佳酿	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Sand Shredder	砂土粉碎	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；物品 Stralite Sand Shredder 译“蓝锆石掘沙者”，不混用
-Saw Wheels	链锯轮滑	T.GAME.TALENT	talents	talent name	preferred	dlc	借链锯轮高速移动；物品说明引用同名；2026-10-01 三方讨论统一
-See the Threads	命运螺旋	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Shadow Dance	暗影之舞	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Shield Pummel	盾牌连击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）
-Shield Wall	盾墙	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）
-Soul Leech	灵魂吸取	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Spacetime Tuning	时空调谐	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Steady Shot	稳固射击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）
-Steam Powered Armour	蒸汽动力装甲	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Steamgun Mastery	蒸汽枪掌握	T.GAME.TALENT	talents	talent name	preferred	dlc	炮台说明引用同名；2026-10-01 三方讨论统一
-Stone Golem	召唤：岩石傀儡	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“岩石傀儡”
-Striking Stance	攻击姿态	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Subcutaneous Metallisation	金属内皮	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Sun's Vengeance	阳光之怒	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Sunder Mind	碾碎心灵	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Telekinetic Punt	念力推送	T.GAME.TALENT	talents	talent name	preferred	core	教学技能；符文与习得提示同名；2026-10-01 三方讨论统一（原技能名“念力打击”）
-Thermal Shield	热能护盾	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Trap Mastery	陷阱专精	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Twist Fate	扭曲命运	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Twisted Evolution	扭曲进化	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Twofold Curse	双重诅咒	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）
-Unravel Existence	解构存在	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Venomous Strike	剧毒打击	T.GAME.TALENT	talents	talent name	preferred	core	技能名；2026-10-21 Gemini 纯名称裁决由“毒素爆发”改为“剧毒打击”（NAME-RULING-M3-043），投掷飞刀、魔之秘术、盗贼毒素解锁 3 处引用已于窗口-34 同步
-Virulent Disease	剧毒瘟疫	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Volatile Poison	易爆毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-Vulnerability Poison	脆弱毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）
-War Hound	召唤：战争猎犬	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“战争猎犬”
-Warp Mines	时空地雷	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Weapon Folding	武器折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）
-Weapon of Light	光明之刃	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）
-Worm Rot	蠕虫腐疫	T.GAME.TALENT	talents	talent name	preferred	core	腐化/腐烂系疾病技能（施加 EFF_WORM_ROT）；2026-10-22 Gemini 纯名称裁决由“腐肉虫”改为“蠕虫腐疫”（NAME-RULING-M3-060），以区别召唤物腐肉虫群；抵抗日志与效果名、感染/摆脱日志已于窗口-35 同步
-Worm that Walks	蠕虫合体	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 7 处，引用译名一致（2026-10-01 补录）
-Stealth	潜行	T.GAME.TALENT	talents	talent name	existing	core	技能名；说明中的潜行状态与潜行强度同用“潜行”
-Gloom	黑暗光环	T.GAME.TALENT	talents	talent name	existing	core	黑暗光环持续技能；地名 Heart of the Gloom 为“黑暗之心”，不按本行
-Radiance	光辉	T.GAME.TALENT	talents	talent name	existing	core	光辉光环技能；叙事中的普通 radiance 不按本行
-Invisibility	隐形	T.GAME.TALENT	talents	talent name	existing	core	技能名；说明中 invisibility power 另有“隐身强度”写法，待一致性复核
-combat veteran	战斗经验	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	技能树名保持「战斗经验」（界面显示「格斗／战斗经验」），不改为老兵类译法；2026-11-10 用户裁决
+source	target	category	domain	source_tag	status	scope	notes	reject
+class	职业	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core		
+race	种族技能	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core		
+technique	格斗	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core		
+spell	法术	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core		
+chronomancy	时空	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core		
+corruption	堕落	T.GAME.TALENT_CATEGORY	talents	talent category	existing	core		
+inscriptions	刻印	T.GAME.TALENT_CATEGORY	talents	talent category	preferred	global	统一核心和兽人战役的技能类别译法；具体类型仍使用“纹身/符文”	
+infusions	纹身	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core		
+wildfire	焱	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	技能类型与技能树内部名称；与“焱系”“焱之书”保持一致，普通描述中的 wildfire 仍按语境译为“野火”	
+infusion	充能	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	炼金术士为宝石炸弹注入元素力量的技能类型；区别于刻印物品 Infusion（纹身）	
+necrosis	坏死	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	死灵法师操控生命衰败、负生命与死亡边界的技能类型；区别于 necromancy（死灵法术）	
+runes	符文	T.GAME.TALENT_CATEGORY	talents	talent type	existing	core		
+psionic	灵能	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+wild-gift	自然	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+celestial	天空	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+cursed	诅咒	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+golem	傀儡	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+undead	亡灵	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+demented	疯狂	T.GAME.TALENT_CATEGORY	talents	talent category	existing	dlc		
+sher'tul	夏·图尔	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+uber	觉醒技	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global	高阶/觉醒技能类别	
+misc	杂项	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+other	其他	T.GAME.TALENT_CATEGORY	talents	talent category	existing	global		
+trance	入定	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	灵能系技能类型；指专注的入定状态，不是幻想	
+Psychic Assault	心灵突袭	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	灵能系直接攻击技能类型	
+Thought-Forms	具象之弧	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	灵能塑造的精神体技能类型；2026-11-20 维护者裁决回退为经典译名“具象之弧”	思想形态
+mentalism	唯心主义	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	心灵能力技能类型；2026-11-20 维护者裁决回退为经典译名“唯心主义”	
+slumber	沉睡	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	深度睡眠技能类型；与施加催眠的动作区分	
+dread	惊骇	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	兽人战役 steam talent type；不是 Dread 召唤物名称	
+dreadmaster	噩灵之王	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	Dreadmaster 技能类别	
+taints	污印	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	堕落系技能类型	
+steam	蒸汽	T.GAME.TALENT_CATEGORY	talents	talent category	existing	dlc	Embers of Rage 技能类别	
+demon seeds	恶魔之种	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+demonic pact	恶魔契约	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+infernal combat	地狱格斗	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+doom shield	毁灭之盾	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+black-magic	黑暗魔法	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+doom covenant	末日契约	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+spellblaze	魔法大爆炸	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+brutality	残暴	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+torture	折磨	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+wrath	愤怒	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+Fearfire	恐惧之炎	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+Heart of Fire	狱火之核	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+demonic strength	恶魔之力	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+Oppression	压制	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+doomelf	魔化精灵	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Ashes of Urh'Rok 技能树/技能类别名	
+tentacles	触手	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+horrific body	恐怖身躯	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+writhing body	扭曲身体	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+path of horror	恐魔之路	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+controlled horrors	恐魔操控	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+nether	彼世	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+void	虚空	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+entropy	熵	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+timethief	窃时	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+oblivion	毁灭	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+rift	裂隙	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+chronophage	噬宙	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+doom	末日	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Cults of Entropy 技能树/技能类别名；P1 审核确认	
+prophecy	预言	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+calamity	灾厄	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+beyond sanity	非理性	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+drem	德瑞姆	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+krog	克罗格	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+parasite	寄生	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+object techniques	物品战技	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+yeti	雪人	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+whitehooves	白蹄	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+gestalt	格式塔	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+action at a distance	超距作用	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 灵能技能树名（psionic.lua）；2026-11-01 用户裁决：远程动作→超距作用（物理学术语 action at a distance）	
+psionic fog	灵能之雾	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+galvanic technomancy	科技法术：放电	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+terrene technomancy	科技法术：寒岩	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+occult technomancy	科技法术：玄机	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+other technomancy	科技法术：其他	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+armament	武装	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+assault	强袭	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+implants	植入物	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 技能树/技能类别名；2026-11-09 用户裁决 implant 统一为植入物	
+physics	物理	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+chemistry	化学	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+engineering	工程	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+sawmaiming	链锯	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+battlefield management	战地控制	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+battle machinery	战术机械	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+automation	自动化	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+psytech gunnery	灵能射击	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+thoughts of iron	钢铁意志	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+mechstar	机械灵晶	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+magnetism	磁力	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 技能树类别名；使用名词性的磁力，不作过程含义的“磁化”	
+demolition	爆破	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+gadgets	工具	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+heavy weapons	重装武器	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+turrets	炮台	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+artillery	火炮	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+mecharachnid	机械蜘蛛	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+chemical warfare	化学武器	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Embers of Rage 技能树/技能类别名	
+elusiveness	飘忽身法	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 斗篷机动技能树类别名；指难以捉摸的身法，不作“狡诈”	
+steamtech	蒸汽科技	T.GAME.TALENT_CATEGORY	talents	talent category	existing	dlc		
+Crimson Templar	血色圣殿骑士	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	global	堕落圣骑士由 Guardian 转化的技能系，兼作称号（Crimson Templar John＝血色圣殿骑士约翰）；不作赤红守卫／深红骑士（待审 #15）	
+Manathrust	奥术射线	T.GAME.TALENT	talents	talent name	existing	core		
+Garkul's Revenge	加库尔的复仇	T.GAME.TALENT	talents	talent name	existing	core		
+Life Tap	生命分流	T.GAME.TALENT	talents	talent name	existing	core		
+Paradox Clone	悖论分身	T.GAME.TALENT	talents	talent name	preferred	core	召唤未来的自己并随后将本体拉回过去，形成时间悖论；不译作“无序克隆”	
+Cursed Sentry	诅咒护卫	T.GAME.TALENT	talents	talent name	existing	core		
+Ghoulish Leap	定向跳跃	T.GAME.TALENT	talents	talent name	existing	core		
+Psionic Disruption	灵能瓦解	T.GAME.TALENT	talents	talent name	existing	dlc		
+Mana Clash	奥术对撞	T.GAME.TALENT	talents	talent name	existing	core		
+Acid Spray	酸液喷吐	T.GAME.TALENT	talents	talent name	existing	global		
+Blindside	闪电突袭	T.GAME.TALENT	talents	talent name	preferred	core	技能会以极快速度瞬移至目标身边并攻击；按机制译作“闪电突袭”，不按普通动词字面译作“偷袭”	
+Call of Amakthel	阿马克泰尔的呼唤	T.GAME.TALENT	talents	talent name	existing	global		
+Crush	压碎	T.GAME.TALENT	talents	talent name	existing	core		
+Death Dance	死亡之舞	T.GAME.TALENT	talents	talent name	existing	core		
+Defensive Throw	闪身投掷	T.GAME.TALENT	talents	talent name	preferred	core	空手闪避近战攻击后将目标摔倒的防御性投掷；统一技能名、战斗日志与状态说明，不与 Counterstrike“反击”混用	
+Fade	消隐	T.GAME.TALENT	talents	talent name	existing	core		
+Fireflash	爆裂火球	T.GAME.TALENT	talents	talent name	existing	core		
+Flame	火焰术	T.GAME.TALENT	talents	talent name	preferred	core	法术/火焰系入门技能（火焰箭→5 级射线→宽射线），“术”不锁定弹道形态并与闪电术对应；避开 Flame Bolt 火焰箭与 Fireflash 爆裂火球；2026-09-23 维护者批准（三方讨论一致）	
+Flameshock	火焰冲击	T.GAME.TALENT	talents	talent name	existing	core		
+Frenzy	狂热	T.GAME.TALENT	talents	talent name	existing	global		
+Frost Grab	冰霜飞爪	T.GAME.TALENT	talents	talent name	existing	global		
+Kick	踢	T.GAME.TALENT	talents	talent name	existing	global		
+Lightning	闪电术	T.GAME.TALENT	talents	talent name	existing	core		
+Overgrowth	过度生长	T.GAME.TALENT	talents	talent name	existing	dlc		
+Phase Door	相位之门	T.GAME.TALENT	talents	talent name	existing	core		
+Self-destruction	自爆	T.GAME.TALENT	talents	talent name	existing	global		
+Silence	沉默	T.GAME.TALENT	talents	talent name	existing	global		
+Stunning Blow	震慑打击	T.GAME.TALENT	talents	talent name	existing	core		
+Sunshield	太阳护盾	T.GAME.TALENT	talents	talent name	existing	core		
+Tumble	翻筋斗	T.GAME.TALENT	talents	talent name	existing	core		
+Vault	撑杆跳	T.GAME.TALENT	talents	talent name	existing	core		
+Warshout	战争怒吼	T.GAME.TALENT	talents	talent name	existing	core		
+Mind Sear	心灵灼烧	T.GAME.TALENT	talents	talent name	preferred	core	sear 指灼烧；技能机制虽为射线，名称不增译“光束”	
+Psychic Lobotomy	心灵脑叶切除	T.GAME.TALENT	talents	talent name	preferred	core	与技能日志中的 lobotomy 统一	
+Slumber	沉睡	T.GAME.TALENT	talents	talent name	preferred	core	技能名；指睡眠状态，不是催眠动作	
+Thought-Forms	具象之弧	T.GAME.TALENT	talents	talent name	preferred	core	技能名及同系技能前缀统一（2026-11-20 维护者裁决回退为“具象之弧”）	思想形态
+Trance of Purity	净化入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
+Trance of Well-Being	康健入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
+Trance of Focus	专注入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
+Deep Trance	深度入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
+Constrict	缠绕	T.GAME.TALENT	talents	talent name	preferred	core	1.8beta 在技能名、状态和战斗日志中统一使用	
+Dread	噩灵	T.GAME.TALENT	talents	talent name	preferred	core	召唤物名称；与恐惧类普通文本区分	
+Dreadmaster	噩灵之王	T.GAME.TALENT	talents	talent name	preferred	core	Dread 的升级召唤物	
+Infusion: Wild	纹身：野性	T.GAME.TALENT	talents	talent name	preferred	core	1.8beta 统一 Wild infusion 的译名	
+Infusion: Wild Growth	纹身：野性生长	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“野性生长”	
+Rune: Acid Wave	符文：酸浪	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“酸浪”	
+Rune: Biting Gale	符文：冰风	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“冰风”	
+Rune: Dissipation	符文：消散	T.GAME.TALENT	talents	talent name	preferred	core	与 1.8beta 统一为“消散”	
+Rune: Manasurge	符文：法力风暴	T.GAME.TALENT	talents	talent name	preferred	core	2026-11-20 用户裁决回退为中文社区惯用译名“符文：法力风暴”；与 Manaflow“法力涌动”区分	符文：法力涌动
+Shockwave Bomb	冲击波炸弹	T.GAME.TALENT	talents	talent name	preferred	core	比“烈性炸弹”更准确地对应 shockwave	
+Forced Gestalt	强制格式塔	T.GAME.TALENT	talents	talent name	existing	dlc	Embers of Rage 技能名；表示将格式塔强加于敌人，并非“强力”	
+Foul Convergence	污秽夹击	T.GAME.TALENT	talents	talent name	preferred	dlc	与蠕行者一同传送到敌人身边夹击（WORM_THAT_STABS）；官方“夹击”；P2 审核确认	
+Electron Incantation	电子咒式	T.GAME.TALENT	talents	talent name	existing	dlc	Embers of Rage 科技法术技能名；与同名状态统一	
+Resolve	坚定意志	T.GAME.TALENT	talents	talent name	existing	core	反魔技能名；与同名临时效果及状态日志统一	
+Slime Roots	史莱姆根须	T.GAME.TALENT	talents	talent name	preferred	core	史莱姆系位移技能名；roots 指钻入地下的根须，避免与 Tentacle Grab 的触须混淆	
+Cosmic Cycle	宇宙圈	T.GAME.TALENT	talents	talent name	preferred	core	时空系天赋名及机制称谓；描述中统一不用“宇宙轮回”	
+Polarity Shift	极性转换	T.GAME.TALENT	talents	talent name	preferred	core	宇宙圈极性切换天赋；polarity 译作“极性”，不是“奇点”	
+Polarity Bolt	极性飞弹	T.GAME.TALENT	talents	_t	preferred	core	极性转换触发的追踪飞弹；与 Polarity Shift 的“极性”统一	
+Temporal Hounds	时空猎犬	T.GAME.TALENT	talents	talent type	preferred	core	时空系召唤技能类别及生物称谓；统一不用“时空猎狗”	
+Manifold	多重效应	T.GAME.TALENT	talents	talent type	preferred	core	Weapon Folding 可触发的多种被动效果类别；区别于 Spacetime Folding“时空折叠”	
+Age Manipulation	年龄操纵	T.GAME.TALENT	talents	talent type	preferred	core	操纵生物年龄的时空技能类别，不泛化为“时光操纵”	
+paradox	紊乱	T.GAME.TALENT	talents	talent type	preferred	core	时空技能类别名；资源数值在其他语境使用“紊乱值”	
+two-handed maiming	双手重创	T.GAME.TALENT	talents	talent type	preferred	core	双手武器致残系技能类别；区别于 two-handed assault“双手战技”	
+Haste of the Doomed	末日加速	T.GAME.TALENT	talents	talent name	preferred	dlc	Ashes of Urh'Rok 魔化精灵种族技能；保留 of the Doomed 限定，不缩写为“加速”	
+Mental Tyranny	心灵暴政	T.GAME.TALENT	talents	talent name	preferred	core	意志系奥义技能名；Tyranny 表示以意志统治一切，不译作“灵魂之怒”	
+Retch	腐秽呕吐	T.GAME.TALENT	talents	talent name	preferred	core	食尸鬼种族技能；在地面制造呕吐区域，治疗不死族并伤害其他生物	
+Gnaw	啃噬	T.GAME.TALENT	talents	talent name	preferred	core	食尸鬼近战技能及召唤物能力；与技能描述中的啃咬动作保持一致	
+Lich Regeneration	巫妖再生	T.GAME.TALENT	talents	tformat	preferred	core	不死之躯死亡选项；强调身体再生至满生命，不泛化为普通复活	
+Moment of Prescience	预知时刻	T.GAME.TALENT	talents	talent name	preferred	core	短暂将意识完全收束于当下并强化侦测、闪避与命中；Moment 不译作“门”	
+Gather the Threads	聚拢时间线	T.GAME.TALENT	talents	talent name	preferred	core	从其他时间线聚集能量的时空技能；Threads 指多条时间线，不译作“螺旋”	
+Temporal Wake	时空尾迹	T.GAME.TALENT	talents	talent name	preferred	core	传送经过路径留下的时空尾迹；Wake 指尾迹而非“苏醒”	
+Spin Fate	命运之丝	T.GAME.TALENT	talents	talent name	preferred	core	受击时叠加、提高闪避与豁免的增益；单层效果值与层数需明确区分	
+Uppercut	上勾拳	T.GAME.TALENT	talents	talent name	preferred	core	终结技名称及动作日志；按拳击术语统一使用“勾拳”，不写作“钩拳”	
+Lord of Skulls	骷髅王	T.GAME.TALENT	talents	talent name	preferred	core	亡灵随从强化技能；与正文、状态日志及职业变体统一，不写作“骷髅之王”	
+Eldritch Stone	奥术岩盾	T.GAME.TALENT	talents	talent name	preferred	core	岩石守卫护盾技能；吸收伤害并在结束时将失衡值转化为奥术爆炸，不漏译 Eldritch	
+Rain of Spikes	岩刺之雨	T.GAME.TALENT	talents	talent name	preferred	core	水晶分身的大范围流血技能；统一技能名与 Power Core 说明，不写作“尖刺之雨”	
+Arcane Amplification Drone	奥术增幅装置	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 奥术技能生成的伤害增幅装置；统一技能名、效果名、说明及小写运行时条目，不写作“增福装置”	
+Cleansing Flames	净化之焰	T.GAME.TALENT	talents	talent name	preferred	core	净化者站在火焰地形中触发的持续净化效果；统一技能名、状态名、说明及获得日志，不写作“净化之炎”	
+Corrupting Strike	腐化打击	T.GAME.TALENT	talents	talent name	preferred	core	疫病双持攻击技能，先腐化目标、移除自然持续效果再以双武器攻击；统一技能名、使用条件日志及同名状态，不写作“黑暗连击”	
+Chromatic Fury	多彩之怒	T.GAME.TALENT	talents	talent name	preferred	core	高等龙族被动技能，强化多种伤害、抗性与抗性穿透；与 Chromatic Resonance、Chromatic Resistance 的“多彩”译法统一，不引入原文没有的天龙概念	
+Indiscernible Anatomyblabla	难以辨认的解剖结构	T.GAME.TALENT	talents	talent name	preferred	core	软泥身体技能；上游名称带有残留占位后缀 blabla，按内部器官融合、解剖结构模糊的实际语境翻译，不误写成仅指骨骼	
+Darkest Light	至暗之光	T.GAME.TALENT	talents	talent name	preferred	core	堕落太阳系日蚀技能；同时造成光系与暗影伤害并在两者间转换敌方伤害，不误写为“无尽黑暗”	
+Cloaking Device	隐形装置	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 蒸汽科技技能；利用披风上的反射镜获得潜行强度，不译作含义模糊的“屏蔽设备”	
+Explosive Steam Engine	爆炸蒸汽引擎	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 战争机械技能；投掷会爆炸的不稳定蒸汽引擎，保持名词性技能名并同步后续说明中的引用	
+Hymn of Detection	侦测圣诗	T.GAME.TALENT	talents	talent name	preferred	core	月亮圣诗技能；提高潜行与隐形侦测、允许无惩罚攻击不可见目标并强化暴击伤害，统一技能名及圣诗入门/专家中的引用	
+thuggery	暴徒手段	T.GAME.TALENT	talents	talent type	preferred	core	以头槌、暴力抗性、恶毒打击和不择手段为主题的技能树类别；与 assassination“暗杀”区分，叙述语境可按句义译作“暴力”	
+Curse of Defenselessness	无防备诅咒	T.GAME.TALENT	talents	talent name	preferred	core	堕落系诅咒技能；降低目标闪避与所有豁免，使其难以防御，不写作含义宽泛的“衰竭诅咒”	
+Reality Breach	现实切裂	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 科技法术技能名；统一技能标题、施放条件和相关技能说明中的引用	
+Medical Injector	医疗注射器	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 药剂注射技能与植入物选择项名称；统一为“医疗注射器”，不写作“药物注射器”	
+Time Shield	时间盾	T.GAME.TALENT	talents	talent name	preferred	core	时空静止系技能及同名状态；统一技能说明与异常效果中的引用，并与 Temporal Shield“时光之盾”区分	
+Giant Leap	战争践踏	T.GAME.TALENT	talents	talent name	preferred	core	力量系奥义及骷髅王战士技能；2026-11-20 维护者裁决回退为经典译名“战争践踏”	巨跃
+You Shall Be My Weapon!	化作星星吧！！	T.GAME.TALENT	talents	talent name	preferred	core	力量系奥义及骷髅王骨巨人技能；2026-11-20 维护者裁决回退为经典译名“化作星星吧！！”	
+Bone Grab	白骨之握	T.GAME.TALENT	talents	talent name	preferred	core	白骨系抓取技能；将目标拉近或推远并定身，统一技能名与抵抗传送日志，不与 Bone Spear“白骨之矛”混淆	
+Impaler Shell	穿刺弹	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 蒸汽枪弹药技能及材质等级名称模板；Impaler 表示穿刺，不写作“冲击弹”	
+Twilit Echoes	暮光回响	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 黄昏系技能；光系伤害造成减速，暗影伤害生成可由后续伤害刷新的地块效果，统一重复运行时键及状态说明	
+Probability Travel	次元移动	T.GAME.TALENT	talents	talent name	preferred	core	时空系概率旅行技能；通过概率效应穿越墙壁，统一技能名、状态名及异常名称，不写作“相位移动”或直译为“概率移动”	
+Temporal Clone	时空复制	T.GAME.TALENT	talents	talent name	preferred	core	时空系复制技能；统一技能标题及异常名称；普通名词 temporal clone 可按实体语境译作“时空克隆体”	
+Searing Sight	灼热之视	T.GAME.TALENT	talents	talent name	preferred	core	光辉系技能；每回合灼烧光辉范围内敌人并可能使其眩晕且致盲，不写作“灼烧/灼热之矛”	
+Searing Sight	灼热之视	T.GAME.TALENT	talents	tformat	preferred	core	灼热之视在增益效果与职业进阶说明中的引用	
+Searing Sight	灼热之视	T.GAME.TALENT	talents	_t	preferred	core	灼热之视在职业进阶解锁文本中的引用	
+Poisonous Crawl	剧毒攀附	T.GAME.TALENT	talents	talent name	preferred	core	生物攀附到目标身上并以毒液覆盖目标的技能；crawl 指攀附动作，不作“爪”	
+Acidic Crawl	酸蚀攀附	T.GAME.TALENT	talents	talent name	preferred	core	生物攀附到目标身上并以酸液覆盖目标的技能；与 Poisonous Crawl 成对，不作“酸爪”	
+Jumpgate Two	跃迁之门II	T.GAME.TALENT	talents	talent name	preferred	core	暮光系第二座跃迁之门技能；保留罗马数字 II，并与其传送技能保持前缀一致	
+Jumpgate Two: Teleport To	跃迁之门II：传送	T.GAME.TALENT	talents	talent name	preferred	core	传送至第二座跃迁之门的技能；不写作“跃迁之门：传送II”	
+Frost Infusion	冰霜充能	T.GAME.TALENT	talents	talent name	preferred	core	炼金术士为炸弹注入寒冷伤害的持续技能；说明引用中不写作“寒冰充能”	
+Frost Infusion	冰霜充能	T.GAME.TALENT	talents	tformat	preferred	core	技能说明中对同名持续技能的引用；与 talent name 保持一致	
+Hiemal Shield	寒冬护盾	T.GAME.TALENT	talents	talent name	preferred	core	荒芜之地系寒冰护盾技能专名；统一技能名及说明引用	
+hiemal shield	寒冬护盾	T.GAME.TALENT	talents	tformat	preferred	core	技能说明中的小写专名引用；不写作“寒冰护盾”	
+Evasive Shots	闪避射击	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 枪手闪避反击技能；名称保留 evasive 的闪避语义，不作“反击射击”	
+Flamethrower	火焰喷射器	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 重装武器技能名；统一多个技能入口	
+Flamethrower	火焰喷射器	T.GAME.TALENT	talents	tformat	preferred	dlc	重装武器说明中的同名武器引用；与 talent name 保持一致	
+Trained Reactions	特种训练	T.GAME.TALENT	talents	talent name	preferred	core	杂耍系防御持续技能；2026-11-20 维护者裁决回退为经典译名“特种训练”，并统一两个技能定义及相关冷却、触发状态	反应训练
+Anomaly Spacetime Tear	异常：时空裂口	T.GAME.TALENT	talents	talent name	preferred	core	时空异常技能名；在时空结构上撕开裂口，不写作“异常：空间撕裂”	
+Cannibalize	吞噬	T.GAME.TALENT	talents	talent name	preferred	dlc	possessors 支配系技能：吞噬储备身体以补充当前身体；统一技能名、对话框按钮与描述，不写作“合并”	
+Writhing Psionic Mass	扭动灵能团	T.GAME.TALENT	talents	talent name	preferred	dlc	possessors 深恐系技能：身体周围扭动的灵能团块；统一技能名与状态串，不写作“扭曲装甲”	
+superiority	战术优化	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	superiority 技能树分类译名；与 effect subtype 的“优势”区分；P0 审核确认	
+Breach	破防	T.GAME.TALENT	talents	talent name	preferred	core	时空战斗系主动技能：通过降低护甲强度和震慑、定身、致盲、混乱免疫来突破防御，而非毁灭目标；不得译为“破灭”	
+Breach	破防	T.GAME.TALENT	talents	_t	preferred	core	与技能名“破防”一致的效果/状态显示名（+破防/-破防）	
+Writhing One	苦痛者	T.GAME.TALENT	talents	talent name	preferred	dlc	恐怖之路第4级被动，与职业同名（2026-11-20 用户裁决回退为中文社区惯用译名“苦痛者”）	扭曲者
+Mind Drones	精神无人机械	T.GAME.TALENT	talents	talent name	preferred	dlc	钢铁之思技能：灵能与蒸汽科技融合的机械造物，drone＝无人机械，不作“雄蜂”；效果 Mind Drone 与伤害类型 mind drone 同作“精神无人机械”（2026-09-28 Gemini 裁决“精神无人机”；2026-11-02 用户采纳 Gemini 4 Argon 方案改为“无人机械”，与 steam drone 蒸汽无人机械、subtype drone 无人机械统一）	
+Aether Avatar	以太之体	T.GAME.TALENT	talents	talent name	preferred	core	技能可用状态提示同名；2026-10-01 三方讨论统一	
+Aether Permeation	以太渗透	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Algid Rage	寒冰之怒	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Ambush Trap	伏击陷阱	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Antimagic Shield	反魔法护盾	T.GAME.TALENT	talents	talent name	preferred	core	技能说明引用用全称；伤害盾标签“反魔盾”另指 antimagic，不按本行；2026-10-01 三方讨论统一	
+Arcane Combat	奥术格斗	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Arcane Dynamo	奥术发电机	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Arcane Eye	奥术之眼	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Arcane Reconstruction	奥术重组	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Assume Form	附身	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Automated Reflex System	自动化反射系统	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Automated Repair System	自动修复系统	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Avatar of a Distant Sun	日耀神使	T.GAME.TALENT	talents	talent name	preferred	core	职业进阶名；对话提示同名；2026-10-01 三方讨论统一	
+Bash and Smash	击退射击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Bleak Outcome	悲惨结局	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 4 处，引用译名一致（2026-10-01 补录）	
+Blink Blade	闪烁灵刃	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Blood Spray	鲜血喷射	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Body of Stone	岩石身躯	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）	
+Breathing Room	喘息间隙	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，其中 1 处含本译名，其余为省略或改写（2026-10-01 补录）	
+Burning Wake	无尽之焰	T.GAME.TALENT	talents	talent name	preferred	core	Orcs 放电柱技能说明的联动引用同名；2026-10-01 三方讨论统一	
+Called Shots	精准射击	T.GAME.TALENT	talents	talent name	preferred	core	技能树与标记说明的引用同名；2026-10-01 三方讨论统一	
+Chain Lightning	连锁闪电	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Chant of Fortitude	坚韧赞歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Chant of Fortress	堡垒赞歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Chant of Resistance	元素赞歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Charged Shield	电能护盾	T.GAME.TALENT	talents	talent name	existing	core	Spiked Charged Shield 是另一技能，不按本行要求	
+Combat Accuracy	强化命中	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）	
+Corruption of the Doomed	末日腐化	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Coup de Grace	致命一击！	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）	
+Crippling Poison	致残毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Cryogenic Digs	低温掘进	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Crystalline Focus	水晶力场	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Dark Reign	黑暗支配	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Dark Whispers	黑暗低语	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+deeprock	深岩	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	法术技能树（spells.lua spell/deeprock）；2026-10-01 用户裁决改为“深岩”，与技能 Deeprock Form“深岩形态”区分	
+Deeprock Form	深岩形态	T.GAME.TALENT	talents	talent name	preferred	core	岩石变身技能；2026-10-01 用户裁决：技能树 deeprock 改“深岩”，本技能保持“深岩形态”；说明中 Deeprock Elemental（变身后的元素体）作“深岩元素形态”	
+Dire Plague	恐怖瘟疫	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Dirge of Pestilence	瘟疫挽歌	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Disruption Shield	干扰护盾	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 4 处，引用译名一致（2026-10-01 补录）	
+Dual Strike	双持打击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，其中 1 处含本译名，其余为省略或改写（2026-10-01 补录）	
+Earthen Missiles	岩石飞弹	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Elemental Array Burst	元素阵爆发	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Elemental Surge	元素狂潮	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 7 处，引用译名一致（2026-10-01 补录）	
+Entropic Gift	熵之礼物	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 6 处，引用译名一致（2026-10-01 补录）	
+Fire Drake	召唤：火龙	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“火龙”，不带“召唤：”	
+Fold Fate	命运折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Fold Gravity	重力折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Fold Warp	扭曲折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Frightening Presence	恐怖存在	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Galvanic Arcing	电弧放射	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Gelid Host	霜寒宿主	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）	
+Gem Golem	宝石傀儡	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Gesture of Pain	痛苦手势	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）	
+Ghost Walk	游魂行走	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 4 处，引用译名一致（2026-10-01 补录）	
+Grand Oration	隆重演说	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）	
+Gravitic Effulgence	光辉引力	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Healing Nexus	治疗转移	T.GAME.TALENT	talents	talent name	existing	core	状态名 Healing Nexus Redirection 另译“治疗被转移”	
+Hidden Blades	隐匿刀锋	T.GAME.TALENT	talents	talent name	preferred	core	技能使用提示同名；2026-10-01 三方讨论统一	
+Hideous Visions	惊骇幻象	T.GAME.TALENT	talents	talent name	preferred	dlc	Cults 技能；“失智冲击”是 Sanity Warp 的译名，不得混用；2026-10-01 统一	
+High Thaumaturgist	高阶奇术师	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Hymn of Perseverance	坚毅圣诗	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Hymn of Shadows	暗影圣诗	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Ice Shards	寒冰箭	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Ice Storm	冰雪风暴	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Improved Gestalt	强化格式塔	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Incinerating Blows	焚尽强击	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Inner Demons	心魔	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Insidious Poison	阴险毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Irresistible Sun	无御之日	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Kinetic Shield	动能护盾	T.GAME.TALENT	talents	talent name	existing	core	Spiked Kinetic Shield 是另一技能，不按本行要求	
+Last Stand	破釜沉舟	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，其中 0 处含本译名，其余为省略或改写（2026-10-01 补录）	
+Leeching Poison	吸血毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Lucid Dreamer	清晰梦境	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Mana Gale	法力风暴	T.GAME.TALENT	talents	talent name	preferred	core	教学技能；符文与习得提示同名；2026-10-01 三方讨论统一（原技能名“魔法风暴”）	
+Master Summoner	召唤精通	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Metaphasic Spin	相位旋转	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Miasma Engine	瘴气引擎	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Mirror Image	镜像	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Night Terror	梦魇降临	T.GAME.TALENT	talents	talent name	existing	core	技能名；被召唤的生物“暗夜恐魔”是另一实体，不混用	
+Numbing Poison	麻木毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Obliterating Smash	歼灭挥斩	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Orb of Thaumaturgy	奇术之球	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Pain Enhancement System	痛苦强化系统	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Prophecy of Madness	疯狂预言	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Prophecy of Ruin	毁灭预言	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Prophecy of Treason	背叛预言	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Pulverizing Auger	粉碎钻击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Rak'Shor's Cunning	拉克·肖的狡诈	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Reality Fracture	实境撕裂	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Resilience of the Dwarves	钢筋铁骨	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Rime Wraith	凛霜冰魂	T.GAME.TALENT	talents	talent name	preferred	core	技能名与同名技能类型、RIME_WRAITH 效果名；rime 指凛冽凝霜，原「远古」无依据；避开 Rimebark（雾凇），区别于 Gelid Host（霜寒宿主）；技能描述中的简称「冰魂」保留（2026-10-25 按用户指示采纳 Gemini 3.8 Flash 咨询结论）	
+Ritch Flamespitter	召唤：喷火里奇	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“喷火里奇”	
+Rogue's Brew	盗贼佳酿	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Sand Shredder	砂土粉碎	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；物品 Stralite Sand Shredder 译“蓝锆石掘沙者”，不混用	
+Saw Wheels	链锯轮滑	T.GAME.TALENT	talents	talent name	preferred	dlc	借链锯轮高速移动；物品说明引用同名；2026-10-01 三方讨论统一	
+See the Threads	命运螺旋	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Shadow Dance	暗影之舞	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Shield Pummel	盾牌连击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）	
+Shield Wall	盾墙	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，其中 2 处含本译名，其余为省略或改写（2026-10-01 补录）	
+Soul Leech	灵魂吸取	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Spacetime Tuning	时空调谐	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Steady Shot	稳固射击	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）	
+Steam Powered Armour	蒸汽动力装甲	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Steamgun Mastery	蒸汽枪掌握	T.GAME.TALENT	talents	talent name	preferred	dlc	炮台说明引用同名；2026-10-01 三方讨论统一	
+Stone Golem	召唤：岩石傀儡	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“岩石傀儡”	
+Striking Stance	攻击姿态	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Subcutaneous Metallisation	金属内皮	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Sun's Vengeance	阳光之怒	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Sunder Mind	碾碎心灵	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Telekinetic Punt	念力推送	T.GAME.TALENT	talents	talent name	preferred	core	教学技能；符文与习得提示同名；2026-10-01 三方讨论统一（原技能名“念力打击”）	
+Thermal Shield	热能护盾	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Trap Mastery	陷阱专精	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Twist Fate	扭曲命运	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Twisted Evolution	扭曲进化	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Twofold Curse	双重诅咒	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）	
+Unravel Existence	解构存在	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Venomous Strike	剧毒打击	T.GAME.TALENT	talents	talent name	preferred	core	技能名；2026-10-21 Gemini 纯名称裁决由“毒素爆发”改为“剧毒打击”（NAME-RULING-M3-043），投掷飞刀、魔之秘术、盗贼毒素解锁 3 处引用已于窗口-34 同步	
+Virulent Disease	剧毒瘟疫	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Volatile Poison	易爆毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+Vulnerability Poison	脆弱毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
+War Hound	召唤：战争猎犬	T.GAME.TALENT	talents	talent name	existing	core	召唤技能名；说明中指代召唤生物本身时写作“战争猎犬”	
+Warp Mines	时空地雷	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Weapon Folding	武器折叠	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 5 处，引用译名一致（2026-10-01 补录）	
+Weapon of Light	光明之刃	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
+Worm Rot	蠕虫腐疫	T.GAME.TALENT	talents	talent name	preferred	core	腐化/腐烂系疾病技能（施加 EFF_WORM_ROT）；2026-10-22 Gemini 纯名称裁决由“腐肉虫”改为“蠕虫腐疫”（NAME-RULING-M3-060），以区别召唤物腐肉虫群；抵抗日志与效果名、感染/摆脱日志已于窗口-35 同步	
+Worm that Walks	蠕虫合体	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 7 处，引用译名一致（2026-10-01 补录）	
+Stealth	潜行	T.GAME.TALENT	talents	talent name	existing	core	技能名；说明中的潜行状态与潜行强度同用“潜行”	
+Gloom	黑暗光环	T.GAME.TALENT	talents	talent name	existing	core	黑暗光环持续技能；地名 Heart of the Gloom 为“黑暗之心”，不按本行	
+Radiance	光辉	T.GAME.TALENT	talents	talent name	existing	core	光辉光环技能；叙事中的普通 radiance 不按本行	
+Invisibility	隐形	T.GAME.TALENT	talents	talent name	existing	core	技能名；说明中 invisibility power 另有“隐身强度”写法，待一致性复核	
+combat veteran	战斗经验	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	技能树名保持「战斗经验」（界面显示「格斗／战斗经验」），不改为老兵类译法；2026-11-10 用户裁决	

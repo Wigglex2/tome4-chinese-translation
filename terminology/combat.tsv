@@ -1,181 +1,181 @@
-source	target	category	domain	source_tag	status	scope	notes
-physical	物理	T.GAME.DAMAGE	combat	damage type	existing	core	
-fire	火焰	T.GAME.DAMAGE	combat	damage type	existing	core	
-cold	寒冷	T.GAME.DAMAGE	combat	damage type	existing	core	
-lightning	闪电	T.GAME.DAMAGE	combat	damage type	existing	core	
-acid	酸性	T.GAME.DAMAGE	combat	damage type	existing	core	
-nature	自然	T.GAME.DAMAGE	combat	damage type	existing	core	
-blight	枯萎	T.GAME.DAMAGE	combat	damage type	existing	core	
-light	光系	T.GAME.DAMAGE	combat	damage type	existing	core	与装备重量语境的“轻甲”区分
-darkness	暗影	T.GAME.DAMAGE	combat	damage type	existing	core	
-mind	精神	T.GAME.DAMAGE	combat	damage type	existing	core	
-temporal	时空	T.GAME.DAMAGE	combat	damage type	existing	core	
-poison	毒素	T.GAME.DAMAGE	combat	damage type	existing	core	
-bleed	流血	T.GAME.DAMAGE	combat	damage type	existing	core	
-gravity	重力	T.GAME.DAMAGE	combat	damage type	existing	core	
-arcane	奥术	T.GAME.DAMAGE	combat	damage type	existing	global	
-acid blind	酸性致盲	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型
-arcane blast	奥术爆炸	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型
-arcane silence	奥术沉默	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型
-blinding	致盲	T.GAME.DAMAGE	combat	damage type	existing	global	
-fire burn	火焰燃烧	T.GAME.DAMAGE	combat	damage type	existing	global	
-healing	治疗	T.GAME.DAMAGE	combat	damage type	existing	global	治疗型伤害/效果类型
-holy light	圣光	T.GAME.DAMAGE	combat	damage type	existing	global	
-ice	寒冰	T.GAME.DAMAGE	combat	damage type	existing	global	
-life leech	吸血	T.GAME.DAMAGE	combat	damage type	existing	global	
-manaburn arcane	法力燃烧	T.GAME.DAMAGE	combat	damage type	existing	global	燃烧法力、活力、正负能量四种奥术资源；主游戏 Mana Clash 原文明言 This effect is called a manaburn，故 arcane resource burn 的说明性写法也用“法力燃烧”（用户 2026-09-27 裁决，待审 #44）
-physical repulsion	物理排斥	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型
-illumination	照明	T.GAME.DAMAGE	combat	damage type	existing	global	
-freeze	冰冻	T.GAME.DAMAGE	combat	damage type	existing	core	
-voidburn	虚空灼烧	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型
-slowing void	减速之虚	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型
-draining void	汲取之虚	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型
-obliterating void	湮灭之虚	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型
-aging temporal	时空衰老	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Cults of Entropy DLC 伤害类型：temporal 伤害并随机致盲/定身/混乱；P0 审核确认（原“衰老”漏 temporal 维度）
-caustic steam	腐蚀蒸汽	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型
-galvanic	放电	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型
-terrene	寒岩	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage 的土与寒冷复合伤害类型；与“科技法术：寒岩”及技能描述统一，不按普通形容词直译
-chemical	化学	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型
-resource shock	资源冲击	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型
-stun	震慑	T.GAME.EFFECT	combat	effect subtype	existing	core	
-daze	眩晕	T.GAME.EFFECT	combat	effect subtype	preferred	global	与 stun=震慑 区分；daze/LIGHTNING_DAZE 表示眩晕效果，不等同于震慑
-pin	定身	T.GAME.EFFECT	combat	effect subtype	existing	core	
-silence	沉默	T.GAME.EFFECT	combat	effect subtype	existing	core	
-confusion	混乱	T.GAME.EFFECT	combat	effect subtype	existing	core	
-slow	减速	T.GAME.EFFECT	combat	effect subtype	existing	core	
-numbing	麻木	T.GAME.EFFECT	combat	effect subtype	preferred	global	Numbing 族（降低目标造成的伤害）；与 Paralyzed＝麻痹（无法行动）区分（用户 2026-09-27 裁决，待审 #30）
-paralyzed	麻痹	T.GAME.EFFECT	combat	effect subtype	preferred	global	无法行动的瘫痪效果；Numbing 族另作“麻木”
-shield	护盾	T.GAME.EFFECT	combat	effect subtype	existing	core	
-heal	治疗	T.GAME.EFFECT	combat	effect subtype	existing	core	
-resistance	抵抗	T.GAME.EFFECT	combat	effect subtype	existing	core	
-curse	诅咒	T.GAME.EFFECT	combat	effect subtype	existing	core	
-disease	疾病	T.GAME.EFFECT	combat	effect subtype	existing	core	
-fear	恐惧	T.GAME.EFFECT	combat	effect subtype	existing	core	
-blind	致盲	T.GAME.EFFECT	combat	effect subtype	existing	global	
-bleed	流血	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-cut	流血	T.GAME.EFFECT	combat	effect subtype	existing	global	切割造成的流血效果
-disarm	缴械	T.GAME.EFFECT	combat	effect subtype	existing	global	
-frenzy	狂乱	T.GAME.EFFECT	combat	effect subtype	existing	global	与技能名 Frenzy 的译法区分
-madness	疯狂	T.GAME.EFFECT	combat	effect subtype	existing	global	
-regeneration	回复	T.GAME.EFFECT	combat	effect subtype	existing	global	
-sleep	睡眠	T.GAME.EFFECT	combat	effect subtype	existing	global	
-speed	速度	T.GAME.EFFECT	combat	effect subtype	existing	global	
-cooldown	冷却	T.GAME.EFFECT	combat	effect subtype	existing	global	
-teleport	传送	T.GAME.EFFECT	combat	effect subtype	existing	global	
-telekinesis	念力	T.GAME.EFFECT	combat	effect subtype	existing	global	
-antimagic	反魔法	T.GAME.EFFECT	combat	effect subtype	existing	global	
-arcane	奥术	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-physical	物理	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-nature	自然	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-lightning	闪电	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-fire	火焰	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-acid	酸性	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-cold	寒冷	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-light	光系	T.GAME.EFFECT	combat	effect subtype	existing	global	与装备重量“轻甲”区分
-psionic	灵能	T.GAME.EFFECT	combat	effect subtype	existing	global	
-wound	创伤	T.GAME.EFFECT	combat	effect subtype	existing	global	
-blight	枯萎	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-darkness	暗影	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-temporal	时空	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同
-tactic	战术	T.GAME.EFFECT	combat	effect subtype	existing	global	
-tactical	战术	T.GAME.EFFECT	combat	effect subtype	existing	global	与 tactic 同义的变体
-technomancy	科技法术	T.GAME.EFFECT	combat	effect subtype	existing	dlc	
-sense	感知	T.GAME.EFFECT	combat	effect subtype	existing	global	
-Slumber	沉睡	T.GAME.EFFECT	combat	_t	preferred	core	状态名；与同名技能统一
-Constricted	缠绕	T.GAME.EFFECT	combat	_t	preferred	core	状态名及其战斗日志统一使用“缠绕”
-dirge	挽歌	T.GAME.EFFECT	combat	effect subtype	preferred	core	稳定版 1.7.6 的魔法持续效果名称
-insanity	疯狂	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Cults of Entropy DLC 机制效果类型
-entropy	熵	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Cults of Entropy DLC 机制效果类型
-horror	恐怖	T.GAME.EFFECT	combat	effect subtype	preferred	dlc	Cults 恐怖/恐惧系效果类别（Putrescent Pustule、Horrific Display 等）；entity type 语境的“恐魔”保留；P0 审核确认
-demonic	恶魔	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型
-ritual	仪式	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型
-seismic	地震	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型
-affinity	伤害亲和	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型；游戏内 effect subtype 与状态栏均作伤害亲和（受该类伤害时按比例治疗），2026-09-28 窗口47a 纠正
-steam	蒸汽	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Embers of Rage DLC 机制效果类型
-gestalt	格式塔	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Embers of Rage DLC 机制效果类型
-biologic	生物	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Embers of Rage DLC 机制效果类型
-Out of Phase	脱离现实	T.GAME.EFFECT	combat	_t	preferred	core	传送后获得的相位状态名；统一沿用效果定义，不泛化为“传送后加成”
-Beckoned	受召	T.GAME.EFFECT	combat	_t	preferred	core	Beckon 强制目标响应呼唤并移向召唤者的状态；统一状态名和获得/失去日志
-veil	猎杀	T.GAME.EFFECT	combat	effect subtype	preferred	core	仅用于 Stalking/Stalked 的内部效果分类；按猎杀机制语境处理，不作普通名词“面纱”
-Lord of Skulls	骷髅王	T.GAME.EFFECT	combat	_t	preferred	core	同名强化状态；与技能名、状态日志及职业变体统一
-Eldritch Stone Shield	奥术岩盾	T.GAME.EFFECT	combat	_t	preferred	core	Eldritch Stone 产生的同名护盾状态；与技能名统一
-Maligned	恶意缠身	T.GAME.EFFECT	combat	_t	preferred	core	精神诅咒状态名；表示受到恶意影响并降低所有伤害抗性，不引入“感染”含义；说明与日志可按语法写作“受到恶意影响”
-Death Momentum	死亡动量	T.GAME.EFFECT	combat	_t	preferred	dlc	Embers of Rage 白蹄族移动叠层状态；移动时积累并提高速度，未移动时衰减，统一状态名、技能说明和装备加成，不写作“死亡波纹/死亡波动”
-Reviving Phoenix	凤凰涅槃	T.GAME.EFFECT	combat	_t	preferred	core	凤凰复生效果；统一效果标题及正负状态显示键，使用标准写法“涅槃”，不写作“涅磐”
-Curse of Defenselessness	无防备诅咒	T.GAME.EFFECT	combat	_t	preferred	core	同名负面状态；与技能名及召唤物能力列表统一
-blight poison	枯萎毒素	T.GAME.EFFECT	combat	tformat	preferred	core	腐烂系啃噬技能注入的枯萎毒素；与战斗日志和 Blight Poison 状态名统一，不写作“瘟疫病毒”
-Lightblight	光之枯萎	T.GAME.EFFECT	combat	_t	preferred	core	裁决施加的光系负面状态；降低豁免与暴击伤害，并使所受光系伤害按比例范围溅射；与 Illumination“照明”区分
-Thrall	奴仆	T.GAME.EFFECT	combat	_t	preferred	core	精神支配后目标的状态身份；与 Mental Domination“精神控制”能力名区分
-knockback	击退	T.GAME.EFFECT	combat	_t	preferred	core	状态免疫面板 Knockback Resistance；战斗日志“%s抵抗了击退！”
-stone	石化	T.GAME.EFFECT	combat	_t	preferred	core	状态免疫面板 Stoning Resistance；与石化毒素（nature 伤害变体）同词根
-instakill	即死	T.GAME.EFFECT	combat	_t	preferred	core	状态免疫面板 Instadeath Resistance；“%s免疫即死和精神控制效果！”
-Spellpower	法术强度	T.GAME.STAT	combat	_t	existing	core	
-Mindpower: 	精神强度：	T.GAME.STAT	combat	_t	existing	core	源码标签包含尾随空格
-Accuracy:	命中：	T.GAME.STAT	combat	_t	existing	core	带冒号的界面标签
-Defense:	闪避：	T.GAME.STAT	combat	_t	existing	core	带冒号的界面标签
-Armour	护甲值	T.GAME.STAT	combat	_t	existing	core	英式拼写
-Strength	力量	T.GAME.STAT	combat	stat name	existing	global	
-Dexterity	敏捷	T.GAME.STAT	combat	stat name	existing	global	
-Constitution	体质	T.GAME.STAT	combat	stat name	existing	global	
-Willpower	意志	T.GAME.STAT	combat	stat name	existing	global	
-Cunning	灵巧	T.GAME.STAT	combat	stat name	existing	global	
-Magic	魔力	T.GAME.STAT	combat	stat name	existing	global	
-Luck	幸运	T.GAME.STAT	combat	stat name	existing	global	
-str	力量	T.GAME.STAT	combat	stat short_name	existing	global	属性短名
-dex	敏捷	T.GAME.STAT	combat	stat short_name	existing	global	属性短名
-con	体质	T.GAME.STAT	combat	stat short_name	existing	global	属性短名
-wil	意志	T.GAME.STAT	combat	stat short_name	existing	global	属性短名
-cun	灵巧	T.GAME.STAT	combat	stat short_name	existing	global	属性短名
-mag	魔力	T.GAME.STAT	combat	stat short_name	existing	global	属性短名
-lck	幸运	T.GAME.STAT	combat	stat short_name	existing	global	属性短名
-Steampower: 	蒸汽强度：	T.GAME.STAT	combat	_t	existing	dlc	Embers of Rage 界面标签；保留源码尾随空格
-Steam crit. chance: 	蒸汽暴击几率：	T.GAME.STAT	combat	_t	existing	dlc	Embers of Rage 界面标签；保留源码尾随空格
-Steamtech Speed: 	蒸汽速度：	T.GAME.STAT	combat	_t	existing	dlc	Embers of Rage 界面标签；保留源码尾随空格
-Mindpower	精神强度	T.GAME.STAT	combat	tformat	preferred	multi	技能与物品机制说明中的精神强度属性；与 Willpower“意志”区分
-Global speed	整体速度	T.GAME.STAT	combat	_t	preferred	core	角色面板和教程中的整体行动速度；2026-11-20 用户裁决回退为中文社区惯用词“整体速度”，不写作“全局速度”或“全体速度”
-Global speed	整体速度	T.GAME.STAT	combat	tformat	preferred	core	格式化状态说明中的句首机制名；与小写 global speed 统一为“整体速度”
-global speed	整体速度	T.GAME.STAT	combat	_t	preferred	global	装备、技能和叙述中的整体行动速度机制；2026-11-20 用户裁决回退为“整体速度”
-global speed	整体速度	T.GAME.STAT	combat	tformat	preferred	global	技能与状态说明中的整体行动速度机制；不写作“全局速度”或“全体速度”
-global action speed	整体速度	T.GAME.STAT	combat	tformat	preferred	core	效果说明中的整体行动速度全称；沿用界面机制名“整体速度”
-Attack speed	攻击速度	T.GAME.STAT	combat	tformat	preferred	core	角色面板 Speeds/Attack Speed 行；与 Global speed 整体速度区分
-Crit chance	暴击率	T.GAME.STAT	combat	tformat	preferred	core	角色面板 Crit 显示与装备词条；暴击伤害用“暴击伤害”
-Physical Power	物理强度	T.GAME.STAT	combat	tformat	preferred	global	角色面板物理强度；力量属性描述与技能效果统一用此译名
-Physical Save	物理豁免	T.GAME.STAT	combat	_t	preferred	core	角色面板 Physical Save 行；与 Spell Save 法术豁免、Mental Save 精神豁免并列
-Spell Save	法术豁免	T.GAME.STAT	combat	_t	preferred	core	角色面板 Spell Save 行；与 Physical Save 物理豁免、Mental Save 精神豁免并列
-Mental Save	精神豁免	T.GAME.STAT	combat	_t	preferred	core	角色面板 Mental Save 行；与 Physical Save 物理豁免、Spell Save 法术豁免并列
-Resistances	抗性	T.GAME.STAT	combat	_t	preferred	core	角色面板 Resistances base/cap 行；单系抗性为“X抗性”，全抗为 All Resists 全部抗性
-All Resists	全部抗性	T.GAME.STAT	combat	_t	preferred	core	角色面板 All Resists 行；对应 resists.all
-#GOLD#Stat modifiers:	#GOLD#属性修正：	T.GAME.STAT	combat	_t	preferred	core	属性面板格式行（29 处）；标记后不保留空格
-Accuracy	命中	T.GAME.STAT	combat	tformat	existing	global	技能与物品说明中的命中属性（93/93 处一致）；面板标签 Accuracy: 另行记录
-Defense	闪避	T.GAME.STAT	combat	tformat	existing	global	技能与状态说明中的闪避属性（50/53）；专名 Automated Defense System“自动防御系统”不按本行
-critical	暴击	T.GAME.STAT	combat	tformat	existing	global	暴击机制（169/175）；critical chance“暴击率／暴击几率”；“go critical”“critical point”等普通用法不按本行；现有 1 处“爆击”为错字待修
-talent level	技能等级	T.GAME.STAT	combat	tformat	existing	global	技能说明中的技能等级；句式中可写作“等级 N 时”“技能 N 级时”
-Physical save	物理豁免	T.GAME.STAT	combat	_t	existing	core	物理豁免；并列“physical, spell and mental save”可合写“物理、法术、精神豁免”
-Spell save	法术豁免	T.GAME.STAT	combat	_t	existing	core	法术豁免；并列时可合写
-Mental save	精神豁免	T.GAME.STAT	combat	_t	existing	core	精神豁免；并列时可合写
-Melee	近战	T.GAME.STAT	combat	_t	existing	core	近战（208/232 处）；界面术语说明中有“近身”写法
-Armour Hardiness	护甲强度	T.GAME.STAT	combat	_t	existing	core	护甲强度（20/20 处一致）；与 Armour“护甲值”区分
-Life	生命	T.GAME.RESOURCE	combat	_t	preferred	core	角色面板第一资源行；生命值语境统一用“生命值”，面板标签“生命”
-Positive energy	正能量	T.GAME.RESOURCE	combat	_t	preferred	core	太阳骑士/赞歌职业资源；与 Negative energy 负能量区分
-Negative energy	负能量	T.GAME.RESOURCE	combat	_t	preferred	core	星空法师/死亡赞歌职业资源；与 Positive energy 正能量区分
-Souls	灵魂	T.GAME.RESOURCE	combat	_t	preferred	core	死灵法师资源；Maximum souls 灵魂上限
-Air	空气	T.GAME.RESOURCE	combat	_t	preferred	core	核心资源（resources.lua 定义 11 种之一）；面板 Air 行、空气容量/空气值语境统一
-Not enough space to summon!	没有足够的空间召唤。	T.RUNTIME.LOG	combat	logSeen	preferred	global	召唤失败日志（22 处）
-%s resists!	%s抵抗了效果！	T.RUNTIME.LOG	combat	logSeen	preferred	global	通用抵抗日志（18 处）
-%s resists the stun!	%s抵抗了震慑！	T.RUNTIME.LOG	combat	logSeen	preferred	global	震慑抵抗日志（11 处）；与 %s resists! 通用抵抗日志并列
-debilitating acid	弱化酸液	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Orcs 伤害类型：酸液伤害并延长负面效果；debilitating 译为“弱化”，避免“虚弱酸液”被理解为酸液本身较弱
-draining physical	生命汲取（物理）	T.GAME.DAMAGE	combat	damage type	preferred	core	从目标汲取生命造成物理伤害并治疗施法者；名称保留物理类型限定，不写作“物理吸收”；依据固定commit 624a67329fe2ad440c5b344785a9c73fcf22ae63 damage_types.lua:3243-3263。
-item antimagic scouring	物品反魔清除	T.GAME.DAMAGE	combat	damage type	preferred	core	降低攻强类物品伤害类型（Reduces all offensive powers by 20%）；scouring 为清除而非灼烧；P0 审核确认
-pulse detonator	脉冲爆弹	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Orcs 伤害类型；与技能 Pulse Detonator 译名一致，区别于 shock grenade 震荡榴弹；P0 审核确认
-power	强度	T.GAME.EFFECT	combat	effect subtype	preferred	global	效果类别：physical power/spellpower 等强度增益，不是能量；entity keyword 语境仍译“能量”；P0 审核确认
-superiority	优势	T.GAME.EFFECT	combat	effect subtype	preferred	core	superiority 系效果类别（Juggernaut 等）；talent type 语境保持“战术优化”；P0 审核确认
-technique	技巧	T.GAME.EFFECT	combat	effect subtype	preferred	dlc	Orcs 效果类别，近战与射击效果（STRAFING 等）共用；talent category 语境仍译“格斗”；P0 审核确认
-dimensional anchor	空间之锚	T.GAME.DAMAGE	combat	damage type	preferred	core	反传送锚定伤害类型；与技能名/锚定消息'空间之锚'统一（P0 复审子代理 #20，用户确认）；2026-11-07 全职业巡检改名（Gemini 4 Argon）
-flat	固定伤害减免	T.GAME.EFFECT	combat	effect subtype	preferred	global	flat damage reduction 机制；与正文'固定伤害减免'一致（P0 复审子代理 #83，用户确认）
-Exhaustion	力竭	T.GAME.EFFECT	combat	_t	preferred	core	EFF_EXHAUSTION 状态名（翻滚施加，按比例提高主动机动技能的体力消耗并逐回合消退）；与 Fatigue＝疲劳值（护甲疲劳 combatFatigue）区分（用户 2026-10-17 裁决）
-Parrying	招架	T.GAME.EFFECT	combat	_t	preferred	global	PARRY 效果名（招架近战/远程攻击并减少伤害）；parry/parried/parries/parrying 全库统一译“招架”，“格挡”只用于 Block/Blocking（用户 2026-10-25 裁决）
-Jinxed	厄运	T.GAME.EFFECT	combat	_t	preferred	dlc	Forbidden Cults 厄运之触叠加的状态（含层数显示「%d 厄运」与「厄运层数」）；一般义 misfortune 仍可作「不幸」；2026-11-09 用户裁决
-Maim	断筋	T.GAME.EFFECT	combat	_t	preferred	core	Maim/Maimed 状态、技能名与相关描述统一为断筋（cripple 仍为致残；技能树 two-handed maiming＝双手重创不变）；2026-11-10 用户裁决
-See stealth	侦测潜行	T.GAME.STAT	combat	_t	preferred	core	see_stealth 数值：角色面板与物品属性标签；说明中提到该数值统一用“侦测潜行”，与 see_invisible、陷阱 see_traps 区分（2026-11-18 0511）
-See invisible	侦测隐形	T.GAME.STAT	combat	_t	preferred	core	see_invisible 数值：角色面板与物品属性标签；说明中提到该数值统一用“侦测隐形”，与 see_stealth、陷阱 see_traps 区分（2026-11-18 0511）
-detect 'power'	侦测强度	T.GAME.STAT	combat	tformat	preferred	core	仅指陷阱侦测 see_traps（危机感知、解除陷阱、强化感知）；不得用于潜行/隐形侦测（2026-11-18 0511）
+source	target	category	domain	source_tag	status	scope	notes	reject
+physical	物理	T.GAME.DAMAGE	combat	damage type	existing	core		
+fire	火焰	T.GAME.DAMAGE	combat	damage type	existing	core		
+cold	寒冷	T.GAME.DAMAGE	combat	damage type	existing	core		
+lightning	闪电	T.GAME.DAMAGE	combat	damage type	existing	core		
+acid	酸性	T.GAME.DAMAGE	combat	damage type	existing	core		
+nature	自然	T.GAME.DAMAGE	combat	damage type	existing	core		
+blight	枯萎	T.GAME.DAMAGE	combat	damage type	existing	core		
+light	光系	T.GAME.DAMAGE	combat	damage type	existing	core	与装备重量语境的“轻甲”区分	
+darkness	暗影	T.GAME.DAMAGE	combat	damage type	existing	core		
+mind	精神	T.GAME.DAMAGE	combat	damage type	existing	core		
+temporal	时空	T.GAME.DAMAGE	combat	damage type	existing	core		
+poison	毒素	T.GAME.DAMAGE	combat	damage type	existing	core		
+bleed	流血	T.GAME.DAMAGE	combat	damage type	existing	core		
+gravity	重力	T.GAME.DAMAGE	combat	damage type	existing	core		
+arcane	奥术	T.GAME.DAMAGE	combat	damage type	existing	global		
+acid blind	酸性致盲	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型	
+arcane blast	奥术爆炸	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型	
+arcane silence	奥术沉默	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型	
+blinding	致盲	T.GAME.DAMAGE	combat	damage type	existing	global		
+fire burn	火焰燃烧	T.GAME.DAMAGE	combat	damage type	existing	global		
+healing	治疗	T.GAME.DAMAGE	combat	damage type	existing	global	治疗型伤害/效果类型	
+holy light	圣光	T.GAME.DAMAGE	combat	damage type	existing	global		
+ice	寒冰	T.GAME.DAMAGE	combat	damage type	existing	global		
+life leech	吸血	T.GAME.DAMAGE	combat	damage type	existing	global		
+manaburn arcane	法力燃烧	T.GAME.DAMAGE	combat	damage type	existing	global	燃烧法力、活力、正负能量四种奥术资源；主游戏 Mana Clash 原文明言 This effect is called a manaburn，故 arcane resource burn 的说明性写法也用“法力燃烧”（用户 2026-09-27 裁决，待审 #44）	
+physical repulsion	物理排斥	T.GAME.DAMAGE	combat	damage type	existing	global	复合伤害类型	
+illumination	照明	T.GAME.DAMAGE	combat	damage type	existing	global		
+freeze	冰冻	T.GAME.DAMAGE	combat	damage type	existing	core		
+voidburn	虚空灼烧	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型	
+slowing void	减速之虚	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型	
+draining void	汲取之虚	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型	
+obliterating void	湮灭之虚	T.GAME.DAMAGE	combat	damage type	existing	dlc	Cults of Entropy DLC 伤害类型	
+aging temporal	时空衰老	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Cults of Entropy DLC 伤害类型：temporal 伤害并随机致盲/定身/混乱；P0 审核确认（原“衰老”漏 temporal 维度）	
+caustic steam	腐蚀蒸汽	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型	
+galvanic	放电	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型	
+terrene	寒岩	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage 的土与寒冷复合伤害类型；与“科技法术：寒岩”及技能描述统一，不按普通形容词直译	
+chemical	化学	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型	
+resource shock	资源冲击	T.GAME.DAMAGE	combat	damage type	existing	dlc	Embers of Rage DLC 伤害类型	
+stun	震慑	T.GAME.EFFECT	combat	effect subtype	existing	core		
+daze	眩晕	T.GAME.EFFECT	combat	effect subtype	preferred	global	与 stun=震慑 区分；daze/LIGHTNING_DAZE 表示眩晕效果，不等同于震慑	
+pin	定身	T.GAME.EFFECT	combat	effect subtype	existing	core		
+silence	沉默	T.GAME.EFFECT	combat	effect subtype	existing	core		
+confusion	混乱	T.GAME.EFFECT	combat	effect subtype	existing	core		
+slow	减速	T.GAME.EFFECT	combat	effect subtype	existing	core		
+numbing	麻木	T.GAME.EFFECT	combat	effect subtype	preferred	global	Numbing 族（降低目标造成的伤害）；与 Paralyzed＝麻痹（无法行动）区分（用户 2026-09-27 裁决，待审 #30）	
+paralyzed	麻痹	T.GAME.EFFECT	combat	effect subtype	preferred	global	无法行动的瘫痪效果；Numbing 族另作“麻木”	
+shield	护盾	T.GAME.EFFECT	combat	effect subtype	existing	core		
+heal	治疗	T.GAME.EFFECT	combat	effect subtype	existing	core		
+resistance	抵抗	T.GAME.EFFECT	combat	effect subtype	existing	core		
+curse	诅咒	T.GAME.EFFECT	combat	effect subtype	existing	core		
+disease	疾病	T.GAME.EFFECT	combat	effect subtype	existing	core		
+fear	恐惧	T.GAME.EFFECT	combat	effect subtype	existing	core		
+blind	致盲	T.GAME.EFFECT	combat	effect subtype	existing	global		
+bleed	流血	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+cut	流血	T.GAME.EFFECT	combat	effect subtype	existing	global	切割造成的流血效果	
+disarm	缴械	T.GAME.EFFECT	combat	effect subtype	existing	global		
+frenzy	狂乱	T.GAME.EFFECT	combat	effect subtype	existing	global	与技能名 Frenzy 的译法区分	
+madness	疯狂	T.GAME.EFFECT	combat	effect subtype	existing	global		
+regeneration	回复	T.GAME.EFFECT	combat	effect subtype	existing	global		
+sleep	睡眠	T.GAME.EFFECT	combat	effect subtype	existing	global		
+speed	速度	T.GAME.EFFECT	combat	effect subtype	existing	global		
+cooldown	冷却	T.GAME.EFFECT	combat	effect subtype	existing	global		
+teleport	传送	T.GAME.EFFECT	combat	effect subtype	existing	global		
+telekinesis	念力	T.GAME.EFFECT	combat	effect subtype	existing	global		
+antimagic	反魔法	T.GAME.EFFECT	combat	effect subtype	existing	global		
+arcane	奥术	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+physical	物理	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+nature	自然	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+lightning	闪电	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+fire	火焰	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+acid	酸性	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+cold	寒冷	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+light	光系	T.GAME.EFFECT	combat	effect subtype	existing	global	与装备重量“轻甲”区分	
+psionic	灵能	T.GAME.EFFECT	combat	effect subtype	existing	global		
+wound	创伤	T.GAME.EFFECT	combat	effect subtype	existing	global		
+blight	枯萎	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+darkness	暗影	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+temporal	时空	T.GAME.EFFECT	combat	effect subtype	existing	global	与 damage type 同名但语境不同	
+tactic	战术	T.GAME.EFFECT	combat	effect subtype	existing	global		
+tactical	战术	T.GAME.EFFECT	combat	effect subtype	existing	global	与 tactic 同义的变体	
+technomancy	科技法术	T.GAME.EFFECT	combat	effect subtype	existing	dlc		
+sense	感知	T.GAME.EFFECT	combat	effect subtype	existing	global		
+Slumber	沉睡	T.GAME.EFFECT	combat	_t	preferred	core	状态名；与同名技能统一	
+Constricted	缠绕	T.GAME.EFFECT	combat	_t	preferred	core	状态名及其战斗日志统一使用“缠绕”	
+dirge	挽歌	T.GAME.EFFECT	combat	effect subtype	preferred	core	稳定版 1.7.6 的魔法持续效果名称	
+insanity	疯狂	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Cults of Entropy DLC 机制效果类型	
+entropy	熵	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Cults of Entropy DLC 机制效果类型	
+horror	恐怖	T.GAME.EFFECT	combat	effect subtype	preferred	dlc	Cults 恐怖/恐惧系效果类别（Putrescent Pustule、Horrific Display 等）；entity type 语境的“恐魔”保留；P0 审核确认	
+demonic	恶魔	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型	
+ritual	仪式	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型	
+seismic	地震	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型	
+affinity	伤害亲和	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Ashes of Urh'Rok DLC 机制效果类型；游戏内 effect subtype 与状态栏均作伤害亲和（受该类伤害时按比例治疗），2026-09-28 窗口47a 纠正	
+steam	蒸汽	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Embers of Rage DLC 机制效果类型	
+gestalt	格式塔	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Embers of Rage DLC 机制效果类型	
+biologic	生物	T.GAME.EFFECT	combat	effect subtype	existing	dlc	Embers of Rage DLC 机制效果类型	
+Out of Phase	脱离现实	T.GAME.EFFECT	combat	_t	preferred	core	传送后获得的相位状态名；统一沿用效果定义，不泛化为“传送后加成”	
+Beckoned	受召	T.GAME.EFFECT	combat	_t	preferred	core	Beckon 强制目标响应呼唤并移向召唤者的状态；统一状态名和获得/失去日志	
+veil	猎杀	T.GAME.EFFECT	combat	effect subtype	preferred	core	仅用于 Stalking/Stalked 的内部效果分类；按猎杀机制语境处理，不作普通名词“面纱”	
+Lord of Skulls	骷髅王	T.GAME.EFFECT	combat	_t	preferred	core	同名强化状态；与技能名、状态日志及职业变体统一	
+Eldritch Stone Shield	奥术岩盾	T.GAME.EFFECT	combat	_t	preferred	core	Eldritch Stone 产生的同名护盾状态；与技能名统一	
+Maligned	恶意缠身	T.GAME.EFFECT	combat	_t	preferred	core	精神诅咒状态名；表示受到恶意影响并降低所有伤害抗性，不引入“感染”含义；说明与日志可按语法写作“受到恶意影响”	
+Death Momentum	死亡动量	T.GAME.EFFECT	combat	_t	preferred	dlc	Embers of Rage 白蹄族移动叠层状态；移动时积累并提高速度，未移动时衰减，统一状态名、技能说明和装备加成，不写作“死亡波纹/死亡波动”	
+Reviving Phoenix	凤凰涅槃	T.GAME.EFFECT	combat	_t	preferred	core	凤凰复生效果；统一效果标题及正负状态显示键，使用标准写法“涅槃”，不写作“涅磐”	
+Curse of Defenselessness	无防备诅咒	T.GAME.EFFECT	combat	_t	preferred	core	同名负面状态；与技能名及召唤物能力列表统一	
+blight poison	枯萎毒素	T.GAME.EFFECT	combat	tformat	preferred	core	腐烂系啃噬技能注入的枯萎毒素；与战斗日志和 Blight Poison 状态名统一，不写作“瘟疫病毒”	
+Lightblight	光之枯萎	T.GAME.EFFECT	combat	_t	preferred	core	裁决施加的光系负面状态；降低豁免与暴击伤害，并使所受光系伤害按比例范围溅射；与 Illumination“照明”区分	
+Thrall	奴仆	T.GAME.EFFECT	combat	_t	preferred	core	精神支配后目标的状态身份；与 Mental Domination“精神控制”能力名区分	
+knockback	击退	T.GAME.EFFECT	combat	_t	preferred	core	状态免疫面板 Knockback Resistance；战斗日志“%s抵抗了击退！”	
+stone	石化	T.GAME.EFFECT	combat	_t	preferred	core	状态免疫面板 Stoning Resistance；与石化毒素（nature 伤害变体）同词根	
+instakill	即死	T.GAME.EFFECT	combat	_t	preferred	core	状态免疫面板 Instadeath Resistance；“%s免疫即死和精神控制效果！”	
+Spellpower	法术强度	T.GAME.STAT	combat	_t	existing	core		
+Mindpower: 	精神强度：	T.GAME.STAT	combat	_t	existing	core	源码标签包含尾随空格	
+Accuracy:	命中：	T.GAME.STAT	combat	_t	existing	core	带冒号的界面标签	
+Defense:	闪避：	T.GAME.STAT	combat	_t	existing	core	带冒号的界面标签	
+Armour	护甲值	T.GAME.STAT	combat	_t	existing	core	英式拼写	
+Strength	力量	T.GAME.STAT	combat	stat name	existing	global		
+Dexterity	敏捷	T.GAME.STAT	combat	stat name	existing	global		
+Constitution	体质	T.GAME.STAT	combat	stat name	existing	global		
+Willpower	意志	T.GAME.STAT	combat	stat name	existing	global		
+Cunning	灵巧	T.GAME.STAT	combat	stat name	existing	global		
+Magic	魔力	T.GAME.STAT	combat	stat name	existing	global		
+Luck	幸运	T.GAME.STAT	combat	stat name	existing	global		
+str	力量	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
+dex	敏捷	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
+con	体质	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
+wil	意志	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
+cun	灵巧	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
+mag	魔力	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
+lck	幸运	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
+Steampower: 	蒸汽强度：	T.GAME.STAT	combat	_t	existing	dlc	Embers of Rage 界面标签；保留源码尾随空格	
+Steam crit. chance: 	蒸汽暴击几率：	T.GAME.STAT	combat	_t	existing	dlc	Embers of Rage 界面标签；保留源码尾随空格	
+Steamtech Speed: 	蒸汽速度：	T.GAME.STAT	combat	_t	existing	dlc	Embers of Rage 界面标签；保留源码尾随空格	
+Mindpower	精神强度	T.GAME.STAT	combat	tformat	preferred	multi	技能与物品机制说明中的精神强度属性；与 Willpower“意志”区分	
+Global speed	整体速度	T.GAME.STAT	combat	_t	preferred	core	角色面板和教程中的整体行动速度；2026-11-20 用户裁决回退为中文社区惯用词“整体速度”，不写作“全局速度”或“全体速度”	全局速度|全体速度
+Global speed	整体速度	T.GAME.STAT	combat	tformat	preferred	core	格式化状态说明中的句首机制名；与小写 global speed 统一为“整体速度”	全局速度|全体速度
+global speed	整体速度	T.GAME.STAT	combat	_t	preferred	global	装备、技能和叙述中的整体行动速度机制；2026-11-20 用户裁决回退为“整体速度”	全局速度|全体速度
+global speed	整体速度	T.GAME.STAT	combat	tformat	preferred	global	技能与状态说明中的整体行动速度机制；不写作“全局速度”或“全体速度”	全局速度|全体速度
+global action speed	整体速度	T.GAME.STAT	combat	tformat	preferred	core	效果说明中的整体行动速度全称；沿用界面机制名“整体速度”	
+Attack speed	攻击速度	T.GAME.STAT	combat	tformat	preferred	core	角色面板 Speeds/Attack Speed 行；与 Global speed 整体速度区分	
+Crit chance	暴击率	T.GAME.STAT	combat	tformat	preferred	core	角色面板 Crit 显示与装备词条；暴击伤害用“暴击伤害”	
+Physical Power	物理强度	T.GAME.STAT	combat	tformat	preferred	global	角色面板物理强度；力量属性描述与技能效果统一用此译名	
+Physical Save	物理豁免	T.GAME.STAT	combat	_t	preferred	core	角色面板 Physical Save 行；与 Spell Save 法术豁免、Mental Save 精神豁免并列	
+Spell Save	法术豁免	T.GAME.STAT	combat	_t	preferred	core	角色面板 Spell Save 行；与 Physical Save 物理豁免、Mental Save 精神豁免并列	
+Mental Save	精神豁免	T.GAME.STAT	combat	_t	preferred	core	角色面板 Mental Save 行；与 Physical Save 物理豁免、Spell Save 法术豁免并列	
+Resistances	抗性	T.GAME.STAT	combat	_t	preferred	core	角色面板 Resistances base/cap 行；单系抗性为“X抗性”，全抗为 All Resists 全部抗性	
+All Resists	全部抗性	T.GAME.STAT	combat	_t	preferred	core	角色面板 All Resists 行；对应 resists.all	
+#GOLD#Stat modifiers:	#GOLD#属性修正：	T.GAME.STAT	combat	_t	preferred	core	属性面板格式行（29 处）；标记后不保留空格	
+Accuracy	命中	T.GAME.STAT	combat	tformat	existing	global	技能与物品说明中的命中属性（93/93 处一致）；面板标签 Accuracy: 另行记录	
+Defense	闪避	T.GAME.STAT	combat	tformat	existing	global	技能与状态说明中的闪避属性（50/53）；专名 Automated Defense System“自动防御系统”不按本行	
+critical	暴击	T.GAME.STAT	combat	tformat	existing	global	暴击机制（169/175）；critical chance“暴击率／暴击几率”；“go critical”“critical point”等普通用法不按本行；现有 1 处“爆击”为错字待修	
+talent level	技能等级	T.GAME.STAT	combat	tformat	existing	global	技能说明中的技能等级；句式中可写作“等级 N 时”“技能 N 级时”	
+Physical save	物理豁免	T.GAME.STAT	combat	_t	existing	core	物理豁免；并列“physical, spell and mental save”可合写“物理、法术、精神豁免”	
+Spell save	法术豁免	T.GAME.STAT	combat	_t	existing	core	法术豁免；并列时可合写	
+Mental save	精神豁免	T.GAME.STAT	combat	_t	existing	core	精神豁免；并列时可合写	
+Melee	近战	T.GAME.STAT	combat	_t	existing	core	近战（208/232 处）；界面术语说明中有“近身”写法	
+Armour Hardiness	护甲强度	T.GAME.STAT	combat	_t	existing	core	护甲强度（20/20 处一致）；与 Armour“护甲值”区分	
+Life	生命	T.GAME.RESOURCE	combat	_t	preferred	core	角色面板第一资源行；生命值语境统一用“生命值”，面板标签“生命”	
+Positive energy	正能量	T.GAME.RESOURCE	combat	_t	preferred	core	太阳骑士/赞歌职业资源；与 Negative energy 负能量区分	
+Negative energy	负能量	T.GAME.RESOURCE	combat	_t	preferred	core	星空法师/死亡赞歌职业资源；与 Positive energy 正能量区分	
+Souls	灵魂	T.GAME.RESOURCE	combat	_t	preferred	core	死灵法师资源；Maximum souls 灵魂上限	
+Air	空气	T.GAME.RESOURCE	combat	_t	preferred	core	核心资源（resources.lua 定义 11 种之一）；面板 Air 行、空气容量/空气值语境统一	
+Not enough space to summon!	没有足够的空间召唤。	T.RUNTIME.LOG	combat	logSeen	preferred	global	召唤失败日志（22 处）	
+%s resists!	%s抵抗了效果！	T.RUNTIME.LOG	combat	logSeen	preferred	global	通用抵抗日志（18 处）	
+%s resists the stun!	%s抵抗了震慑！	T.RUNTIME.LOG	combat	logSeen	preferred	global	震慑抵抗日志（11 处）；与 %s resists! 通用抵抗日志并列	
+debilitating acid	弱化酸液	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Orcs 伤害类型：酸液伤害并延长负面效果；debilitating 译为“弱化”，避免“虚弱酸液”被理解为酸液本身较弱	
+draining physical	生命汲取（物理）	T.GAME.DAMAGE	combat	damage type	preferred	core	从目标汲取生命造成物理伤害并治疗施法者；名称保留物理类型限定，不写作“物理吸收”；依据固定commit 624a67329fe2ad440c5b344785a9c73fcf22ae63 damage_types.lua:3243-3263。	
+item antimagic scouring	物品反魔清除	T.GAME.DAMAGE	combat	damage type	preferred	core	降低攻强类物品伤害类型（Reduces all offensive powers by 20%）；scouring 为清除而非灼烧；P0 审核确认	
+pulse detonator	脉冲爆弹	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Orcs 伤害类型；与技能 Pulse Detonator 译名一致，区别于 shock grenade 震荡榴弹；P0 审核确认	
+power	强度	T.GAME.EFFECT	combat	effect subtype	preferred	global	效果类别：physical power/spellpower 等强度增益，不是能量；entity keyword 语境仍译“能量”；P0 审核确认	
+superiority	优势	T.GAME.EFFECT	combat	effect subtype	preferred	core	superiority 系效果类别（Juggernaut 等）；talent type 语境保持“战术优化”；P0 审核确认	
+technique	技巧	T.GAME.EFFECT	combat	effect subtype	preferred	dlc	Orcs 效果类别，近战与射击效果（STRAFING 等）共用；talent category 语境仍译“格斗”；P0 审核确认	
+dimensional anchor	空间之锚	T.GAME.DAMAGE	combat	damage type	preferred	core	反传送锚定伤害类型；与技能名/锚定消息'空间之锚'统一（P0 复审子代理 #20，用户确认）；2026-11-07 全职业巡检改名（Gemini 4 Argon）	
+flat	固定伤害减免	T.GAME.EFFECT	combat	effect subtype	preferred	global	flat damage reduction 机制；与正文'固定伤害减免'一致（P0 复审子代理 #83，用户确认）	
+Exhaustion	力竭	T.GAME.EFFECT	combat	_t	preferred	core	EFF_EXHAUSTION 状态名（翻滚施加，按比例提高主动机动技能的体力消耗并逐回合消退）；与 Fatigue＝疲劳值（护甲疲劳 combatFatigue）区分（用户 2026-10-17 裁决）	
+Parrying	招架	T.GAME.EFFECT	combat	_t	preferred	global	PARRY 效果名（招架近战/远程攻击并减少伤害）；parry/parried/parries/parrying 全库统一译“招架”，“格挡”只用于 Block/Blocking（用户 2026-10-25 裁决）	
+Jinxed	厄运	T.GAME.EFFECT	combat	_t	preferred	dlc	Forbidden Cults 厄运之触叠加的状态（含层数显示「%d 厄运」与「厄运层数」）；一般义 misfortune 仍可作「不幸」；2026-11-09 用户裁决	
+Maim	断筋	T.GAME.EFFECT	combat	_t	preferred	core	Maim/Maimed 状态、技能名与相关描述统一为断筋（cripple 仍为致残；技能树 two-handed maiming＝双手重创不变）；2026-11-10 用户裁决	
+See stealth	侦测潜行	T.GAME.STAT	combat	_t	preferred	core	see_stealth 数值：角色面板与物品属性标签；说明中提到该数值统一用“侦测潜行”，与 see_invisible、陷阱 see_traps 区分（2026-11-18 0511）	
+See invisible	侦测隐形	T.GAME.STAT	combat	_t	preferred	core	see_invisible 数值：角色面板与物品属性标签；说明中提到该数值统一用“侦测隐形”，与 see_stealth、陷阱 see_traps 区分（2026-11-18 0511）	
+detect 'power'	侦测强度	T.GAME.STAT	combat	tformat	preferred	core	仅指陷阱侦测 see_traps（危机感知、解除陷阱、强化感知）；不得用于潜行/隐形侦测（2026-11-18 0511）	

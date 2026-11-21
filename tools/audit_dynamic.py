@@ -997,6 +997,74 @@ def run_dynamic_audit(
     multi.sort(key=lambda x: -x["count"])
     report["s2_3"] = {"count": len(multi), "items": multi[:200]}
 
+    # ---------- S2.4 术语红线阻断检查（reject 列） ----------
+    # 规则：
+    #   - source_tag 为 "" 或 "nil"：跨全部 tag 的不区分大小写词边界匹配（如材质名 stralite）
+    #   - source_tag 为 "_t" 或 "tformat"：匹配同 tag 下的不区分大小写词边界（如说明文中的 global speed）
+    #   - 其余特定命名 tag（birth descriptor name / talent name / entity name 等）：精确 source + 精确 tag 匹配
+    prose_wildcard_tags = frozenset({"", "nil"})
+    prose_scoped_tags = frozenset({"_t", "tformat"})
+    rejected_hits = []
+    for r in rows:
+        reject_raw = (r.get("reject") or "").strip()
+        if not reject_raw:
+            continue
+        reject_terms = [part.strip() for part in reject_raw.split("|") if part.strip()]
+        if not reject_terms:
+            continue
+        term_src = r["source"]
+        term_tag = (r.get("source_tag") or "").strip()
+        term_scope = r["scope"]
+        if term_tag in prose_wildcard_tags or term_tag in prose_scoped_tags:
+            src_re = re.compile(
+                rf"(?<![A-Za-z0-9_]){re.escape(term_src)}(?![A-Za-z0-9_])",
+                re.IGNORECASE,
+            )
+            for comp, src, tag, tgt in entries:
+                if not _scope_matches(term_scope, comp):
+                    continue
+                if term_tag in prose_scoped_tags and not _source_tag_matches(term_tag, tag):
+                    continue
+                if not src_re.search(src):
+                    continue
+                for rej in reject_terms:
+                    if rej in tgt:
+                        rejected_hits.append({
+                            "line": r["_line"],
+                            "file": r.get("_source", ""),
+                            "term_source": term_src,
+                            "preferred": r["target"],
+                            "rejected": rej,
+                            "term_tag": term_tag,
+                            "scope": term_scope,
+                            "component": comp,
+                            "entry_tag": tag,
+                            "entry_source": src,
+                            "entry_target": tgt,
+                        })
+        else:
+            for comp, tag, tgt in by_source.get(term_src, ()):
+                if not _scope_matches(term_scope, comp):
+                    continue
+                if not _source_tag_matches(term_tag, tag):
+                    continue
+                for rej in reject_terms:
+                    if rej in tgt:
+                        rejected_hits.append({
+                            "line": r["_line"],
+                            "file": r.get("_source", ""),
+                            "term_source": term_src,
+                            "preferred": r["target"],
+                            "rejected": rej,
+                            "term_tag": term_tag,
+                            "scope": term_scope,
+                            "component": comp,
+                            "entry_tag": tag,
+                            "entry_source": term_src,
+                            "entry_target": tgt,
+                        })
+    report["s2_4_rejected"] = {"count": len(rejected_hits), "items": rejected_hits}
+
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "audit_dynamic.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -1020,13 +1088,20 @@ def run_dynamic_audit(
             for v in it["variants"]
         )
         md.append(f"- ({it['count']}) `{it['source']}` → {vs}")
+    md += ["", "## S2.4 术语红线阻断检查（reject 列）", f"共 {len(rejected_hits)} 条违规", ""]
+    for it in rejected_hits:
+        md.append(
+            f"- [{it['component']}] `{it['entry_source'][:80]}` ({it['entry_tag']}) 命中禁用词 `{it['rejected']}` "
+            f"（应为 `{it['preferred']}`，规则 {it['file']}:L{it['line']}）：`{it['entry_target'][:120]}`"
+        )
     (output_dir / "audit_dynamic.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     run_terminology_inventory(
         manifest=manifest, docs=docs, rows=rows, output_dir=inventory_dir
     )
     write_projection_report(run_projection(docs=docs, rows=rows), inventory_dir)
     print("dynamic audit done:", report["entries"], "entries")
-    print("  unused:", len(unused), "| mismatch:", len(mismatch), "| candidates:", len(candidates), "| multi:", len(multi))
+    print("  unused:", len(unused), "| mismatch:", len(mismatch), "| candidates:", len(candidates),
+          "| multi:", len(multi), "| rejected:", len(rejected_hits))
     return report
 
 
@@ -1039,7 +1114,7 @@ def main(
 ) -> int:
     signal.alarm(300)
     try:
-        run_dynamic_audit(
+        report = run_dynamic_audit(
             manifest=manifest,
             loader=loader,
             terminology_path=terminology_path,
@@ -1050,6 +1125,17 @@ def main(
         return error.exit_code
     finally:
         signal.alarm(0)
+    rejected = report.get("s2_4_rejected", {})
+    if rejected.get("count", 0) > 0:
+        print(f"dynamic audit failed: {rejected['count']} terminology redline rejection(s):", file=sys.stderr)
+        for it in rejected.get("items", []):
+            print(
+                f"  [{it['component']}] {it['entry_source'][:80]!r} ({it['entry_tag']}) "
+                f"contains rejected {it['rejected']!r} (preferred {it['preferred']!r}; "
+                f"rule {it['file']}:L{it['line']}): {it['entry_target'][:120]!r}",
+                file=sys.stderr,
+            )
+        return 1
     return 0
 
 

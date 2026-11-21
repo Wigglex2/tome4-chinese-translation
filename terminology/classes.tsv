@@ -1,46 +1,46 @@
-source	target	category	domain	source_tag	status	scope	notes
-Berserker	狂战士	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Archer	弓箭手	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Rogue	盗贼	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Warrior	战士系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业描述中使用“战士系”
-Mage	法师系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业描述中使用“法师系”
-Arcane Blade	奥术之刃	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Sun Paladin	太阳骑士	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Anorithil	星月术士	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Doomed	末日使者	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Cursed	被诅咒者	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Reaver	收割者	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Corruptor	腐化者	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Oozemancer	软泥使	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Wyrmic	龙战士	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Stone Warden	岩石守卫	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Temporal Warden	时空守卫	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Paradox Mage	时空法师	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Alchemist	炼金术士	T.GAME.CLASS	classes	birth descriptor name	preferred	core	2026-11-02 Gemini 4 Argon 定名：全库统一“炼金术士”（与炼金术士兄弟会一致），不用“炼金术师”
-Necromancer	死灵法师	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Summoner	召唤师	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Archmage	元素法师	T.GAME.CLASS	classes	birth descriptor name	preferred	core	用户 2026-09-28 裁决：职业名保留元素法师，不改大法师
-Brawler	格斗家	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Bulwark	盾战士	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Celestial	天空系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名
-Chronomancer	时空系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名
-Defiler	堕落系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名
-Marauder	掠夺者	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Mindslayer	心灵杀手	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Psionic	灵能系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名
-Shadowblade	影舞者	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Skirmisher	散兵	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Solipsist	织梦者	T.GAME.CLASS	classes	birth descriptor name	existing	core	
-Wilder	野性系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名
-Annihilator	歼灭者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	兽人战役职业
-Cultist of Entropy	熵教徒	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Cults of Entropy 职业
-Demonologist	恶魔使者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Ashes of Urh'Rok 职业
-Demented	疯狂系	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Cults of Entropy 职业类别名
-Doombringer	毁灭使者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Ashes of Urh'Rok 职业
-Empyreal	高天者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	兽人战役职业
-Possessor	支配者	T.GAME.CLASS	classes	birth descriptor name	preferred	dlc	Possessors 职业；2026-11-20 用户裁决回退为中文社区惯用译名“支配者”
-Sawbutcher	链锯屠夫	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	兽人战役职业
-Writhing One	苦痛者	T.GAME.CLASS	classes	birth descriptor name	preferred	dlc	Cults of Entropy 职业；2026-11-20 用户裁决回退为中文社区惯用译名“苦痛者”，同名技能亦作“苦痛者”
-Tinker	工匠系	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	
-Gunslinger	枪手	T.GAME.CLASS	classes	birth descriptor name	preferred	dlc	Embers of Rage 职业；2026-11-20 用户裁决职业名与技能类型 gunslinging 回退为中文社区惯用译名“枪手”（steam giant gunslinger 等 NPC 保留“快枪手”，与 steam giant gunner 蒸汽巨人枪手区分）
-Psyshot	灵能射手	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	
+source	target	category	domain	source_tag	status	scope	notes	reject
+Berserker	狂战士	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Archer	弓箭手	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Rogue	盗贼	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Warrior	战士系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业描述中使用“战士系”	
+Mage	法师系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业描述中使用“法师系”	
+Arcane Blade	奥术之刃	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Sun Paladin	太阳骑士	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Anorithil	星月术士	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Doomed	末日使者	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Cursed	被诅咒者	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Reaver	收割者	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Corruptor	腐化者	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Oozemancer	软泥使	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Wyrmic	龙战士	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Stone Warden	岩石守卫	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Temporal Warden	时空守卫	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Paradox Mage	时空法师	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Alchemist	炼金术士	T.GAME.CLASS	classes	birth descriptor name	preferred	core	2026-11-02 Gemini 4 Argon 定名：全库统一“炼金术士”（与炼金术士兄弟会一致），不用“炼金术师”	
+Necromancer	死灵法师	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Summoner	召唤师	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Archmage	元素法师	T.GAME.CLASS	classes	birth descriptor name	preferred	core	用户 2026-09-28 裁决：职业名保留元素法师，不改大法师	
+Brawler	格斗家	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Bulwark	盾战士	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Celestial	天空系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名	
+Chronomancer	时空系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名	
+Defiler	堕落系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名	
+Marauder	掠夺者	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Mindslayer	心灵杀手	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Psionic	灵能系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名	
+Shadowblade	影舞者	T.GAME.CLASS	classes	birth descriptor name	existing	core		暗影之刃
+Skirmisher	散兵	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Solipsist	织梦者	T.GAME.CLASS	classes	birth descriptor name	existing	core		
+Wilder	野性系	T.GAME.CLASS	classes	birth descriptor name	existing	core	职业类别名	
+Annihilator	歼灭者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	兽人战役职业	
+Cultist of Entropy	熵教徒	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Cults of Entropy 职业	
+Demonologist	恶魔使者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Ashes of Urh'Rok 职业	
+Demented	疯狂系	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Cults of Entropy 职业类别名	
+Doombringer	毁灭使者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	Ashes of Urh'Rok 职业	
+Empyreal	高天者	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	兽人战役职业	
+Possessor	支配者	T.GAME.CLASS	classes	birth descriptor name	preferred	dlc	Possessors 职业；2026-11-20 用户裁决回退为中文社区惯用译名“支配者”	附身者
+Sawbutcher	链锯屠夫	T.GAME.CLASS	classes	birth descriptor name	existing	dlc	兽人战役职业	
+Writhing One	苦痛者	T.GAME.CLASS	classes	birth descriptor name	preferred	dlc	Cults of Entropy 职业；2026-11-20 用户裁决回退为中文社区惯用译名“苦痛者”，同名技能亦作“苦痛者”	扭曲者
+Tinker	工匠系	T.GAME.CLASS	classes	birth descriptor name	existing	dlc		
+Gunslinger	枪手	T.GAME.CLASS	classes	birth descriptor name	preferred	dlc	Embers of Rage 职业；2026-11-20 用户裁决职业名与技能类型 gunslinging 回退为中文社区惯用译名“枪手”（steam giant gunslinger 等 NPC 保留“快枪手”，与 steam giant gunner 蒸汽巨人枪手区分）	快枪手
+Psyshot	灵能射手	T.GAME.CLASS	classes	birth descriptor name	existing	dlc		
