@@ -7,7 +7,7 @@
 
 - **逐条对照源码核机制**：核心与引擎以 manifest 固定 commit
   `624a67329fe2ad440c5b344785a9c73fcf22ae63` 为准；三个官方 DLC 以本地公开检出为准并标注来源未固定。
-- **A/B 独立双审**：A＝Opus 5.5（claude-opus-5-5），B＝GPT 6.1 Sol（codex/gpt-6.1-sol）。
+- **A/B 独立双审**：A＝Gemini 4 Neon / Carbon（默认 `antigravity/gemini-4-neon`，备选 `antigravity/gemini-4-carbon`，thinking `high`，mode `full-access`；2026-11-26 因 Claude 订阅到期替换原 Opus 5.5），B＝GPT 6.1 Sol（`codex/gpt-6.1-sol`，thinking `medium`，mode `auto-review`）。
   每批的全部条目同时派给 A 和 B（不再区分免 B 项，也就不需要补派 B）。
 - **宿主独立裁决**：模型结论不是事实；`confirmed` 才进修复，名称题交 Gemini 4 Argon 讨论。
 - **运行时键同步**：同一 (source, tag) 的所有出现必须同改。

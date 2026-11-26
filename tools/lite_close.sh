@@ -13,7 +13,11 @@ if [ -n "$(git status --porcelain -- '*.lua' terminology tools tests i18n docs)"
   [ $rc = 0 ] || { echo "GATES-FAIL $B"; grep FAIL /tmp/lite-$B-gates.log; exit 1; }
 fi
 git add -A -- '*.lua' terminology tools/lite_review.py tools/lite_gates.py tools/lite_dispatch.sh tools/lite_close.sh tools/lite_loop.sh tools/lite_queue_names.sh docs/lite-review-workflow-20261101.md docs/README.md handoff.md evidence/lite-review || exit 1
-printf '%s\n\n%s\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n' "$3" "$4" | git commit -q -F - || exit 1
+if [ -n "${LITE_CO_AUTHOR:-}" ]; then
+  printf '%s\n\n%s\n\nCo-Authored-By: %s\n' "$3" "$4" "$LITE_CO_AUTHOR" | git commit -q -F - || exit 1
+else
+  printf '%s\n\n%s\n' "$3" "$4" | git commit -q -F - || exit 1
+fi
 if [ -f $D/gates.json ] && python3 -c "import json,sys;d=json.load(open('$D/gates.json'));sys.exit(0 if d['mode']=='full' and d['passed'] else 1)"; then
   python3 -B tools/lite_gates.py $B --mark || exit 1
 fi

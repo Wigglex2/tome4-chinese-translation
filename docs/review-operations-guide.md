@@ -19,8 +19,8 @@
 | --- | --- | --- |
 | 编排者 | 主代理任 ORCHESTRATOR：范围、裁决、验证、提交与推送 | AGENTS.md |
 | surface 筛查 | `codex/gpt-6.1-sol`，thinking `medium`（显式传），mode `auto-review`，每批 4 条 lane × 20 条 | 用户 2026-09-23；2026-09-30 由 gpt-6-sol 换为 gpt-6.1-sol |
-| contextual 复核 | `claude/claude-opus-5-5`，thinking `medium`，mode `auto`，full-000 只复核 surface 标出的条目 | 用户 2026-09-23 |
-| 修复 EXECUTOR | `codex/gpt-5.6-sol`，`auto-review`，`medium`；REVIEW 用 gpt-6.1-sol，FINAL 用 opus-5-5 | 同上 |
+| contextual 复核 | `antigravity/gemini-4-neon`（备选 `antigravity/gemini-4-carbon`），thinking `high`，mode `full-access`，full-000 只复核 surface 标出的条目 | 用户 2026-11-26（因 Claude 订阅到期替换原 `claude/claude-opus-5-5`） |
+| 修复 EXECUTOR | `codex/gpt-5.6-sol`，`auto-review`，`medium`；REVIEW 用 gpt-6.1-sol，FINAL 用 `antigravity/gemini-4-neon`（备选 `gemini-4-carbon`） | 同上 |
 | 连续运行 | 审核批次逐批自动推进，不必逐批确认；每批完全收口后 push | 用户 2026-09-19 / 09-23 |
 | 修复节奏 | **攒批**：确认的修复先记入积压，累计 ≥20 条再开一个合并修复窗口（取代旧 1:1 交替） | 用户 2026-09-24 |
 | 修复轮次 | 修复窗口 `max_cycles` 默认 5，STATE 同时写 `max_cycles_user_authorized=true` | 用户 2026-09-25 |
@@ -166,11 +166,11 @@ python3 $C/timed_command.py $C/reviewN-contextual-export python3 -B tools/orches
   contextual-export=evidence/quality/production-batches/$B-source-workset.json
 python3 -B tools/orchestration/stage_contextual.py $B --out $C/reviewN-contextual-plan.json
 python3 -B tools/orchestration/dispatch_contextual.py $C/reviewN-contextual-plan.json $C/reviewN-contextual-children.json \
-  --emit $C/reviewN-contextual-emit.json --select-transport mcp --provider claude/claude-opus-5-5 --thinking medium --mode auto
+  --emit $C/reviewN-contextual-emit.json --select-transport mcp --provider antigravity/gemini-4-neon --thinking high --mode full-access
 python3 -B tools/orchestration/review_lifecycle.py create-intent $C/reviewN-contextual-children.json "$B-contextual-000|full-000" --profiles $C/profiles-live-01.json
 ```
 
-create_agent 的 settings 是 `{"modeId":"auto","thinkingOptionId":"medium"}`。live 捕获由上一批的
+create_agent 的 settings 是 `{"modeId":"full-access","thinkingOptionId":"high"}`（备选模型可换 `antigravity/gemini-4-carbon`）。以下 Claude native log 收取说明仅适用于历史 Claude 批次；Antigravity 批次直接按 Paseo 终态输出/结果文件收取。live 捕获由上一批的
 `ctx-live.json` 更新 id、时间戳、sessionId／nativeHandle、candidate_identity 与 task_id 得到；
 claude 的 `runtimeInfo.model` 在运行中为 null，终态捕获里补 `runtimeInfo` 并以
 `persistence.metadata.model` 核验模型。harvest 使用
@@ -215,7 +215,7 @@ bash /tmp/closeN.sh                    # evidence commit → finalize → 回执
    setup 后先跑 `check_siblings.py` 查同一 runtime key 的跨组件兄弟。
 3. EXECUTOR 派发（prompt 文件不带尾换行）→ harvest → 原生工具审计 → 归档确认。
 4. `REVIEW`（gpt-6.1-sol）→ 宿主裁决；有 confirmed 就进入 `FIX`（同一 cycle 的全部 confirmed 合并成一次
-   EXECUTOR 派发）→ `FINAL_REVIEW`（opus-5-5）。v2 的 FINAL 里出现任何 ISSUE（即使宿主判 advisory）都算失败，
+   EXECUTOR 派发）→ `FINAL_REVIEW`（`antigravity/gemini-4-neon` / `gemini-4-carbon`）。v2 的 FINAL 里出现任何 ISSUE（即使宿主判 advisory）都算失败，
    必须回到 `RE_REVIEW`，不能 FINAL→FINAL，否则 DONE 永远不过。
 5. 完整门禁（`tools/ci-gates.sh`，17 项含严格构建）→ `VALIDATE` → 译文提交。
 6. 在译文提交 HEAD 上：queue rebuild → `authoritative-catalog build` → migration plan/check/apply。
@@ -248,7 +248,7 @@ migration 结果里的 successor 要重新审核，不继承 `done`。
 
 surface 与 contextual 的观察分别独立裁决。contextual 判 OK 并不推翻宿主基于客观源码证据的
 confirmed；反之 contextual 的 ISSUE 也要宿主自己核验源码后才能采纳。没把握时走三方讨论
-（gpt-6-astra / opus-5-5 / grok-4.7，同一份实测底稿并发），按多数；三方全不一致则记 pending。
+（`codex/gpt-6-astra` / `antigravity/gemini-4-neon` / `antigravity/gemini-4-carbon`，同一份实测底稿并发），按多数；三方全不一致则记 pending。
 
 ### 6.2 应判 confirmed 的常见类型
 

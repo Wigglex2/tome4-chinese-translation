@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Lightweight review dispatch for one batch: create A (Opus 5.5) and B (GPT 6.1 Sol), wait, collect, archive.
+# Lightweight review dispatch for one batch: create A (Gemini 4 Neon/Carbon) and B (GPT 6.1 Sol), wait, collect, archive.
+# Override defaults via LITE_LANE_A_PROVIDER (e.g. antigravity/gemini-4-carbon), LITE_LANE_A_MODE, LITE_LANE_A_THINKING (and LITE_LANE_B_*).
 # usage: tools/lite_dispatch.sh BATCH            (needs PASEO_AGENT_ID and TOME_PASEO_WORKSPACE in the environment)
 # LITE_LANE=B dispatches only B (B backfill batches, 2026-11-02; also used to re-dispatch one failed lane after
 # moving its /tmp/lite-review/BATCH/*-LANE files aside).
@@ -12,21 +13,27 @@ M=.ai/task/full-review-20261013-takeover-runtime/mcpcall.py
 W=${TOME_PASEO_WORKSPACE:?}
 [ -f $D/input.json ] || { echo "no input for $B"; exit 1; }
 mkdir -p /tmp/lite-review/$B
-create(){ # lane provider mode
-  python3 - "$1" "$2" "$3" > /tmp/lite-review/$B/create-$1.args <<PY
+create(){ # lane provider mode thinking
+  python3 - "$1" "$2" "$3" "$4" > /tmp/lite-review/$B/create-$1.args <<PY
 import json,sys
-lane,prov,mode=sys.argv[1:4]
+lane,prov,mode,thinking=sys.argv[1:5]
 print(json.dumps({"provider":prov,"title":"lite-$B-"+lane,"workspaceId":"$W","notifyOnFinish":True,
  "initialPrompt":open("$D/prompt-"+lane+".txt").read(),
- "settings":{"modeId":mode,"thinkingOptionId":"medium"},
+ "settings":{"modeId":mode,"thinkingOptionId":thinking},
  "labels":{"role":"reviewer","purpose":"lite-review","batch":"$B","lane":lane,"paseo.parent-agent-id":"$PASEO_AGENT_ID"}}))
 PY
   /usr/bin/python3 -B $M create_agent "$(cat /tmp/lite-review/$B/create-$1.args)" /tmp/lite-review/$B/create-$1.json | cut -c1-160 || return 1
   python3 -c "import json;print(json.load(open('/tmp/lite-review/$B/create-$1.json'))['structuredContent']['agentId'])" > /tmp/lite-review/$B/agent-$1
 }
+LANE_A_PROVIDER=${LITE_LANE_A_PROVIDER:-antigravity/gemini-4-neon}
+LANE_A_MODE=${LITE_LANE_A_MODE:-full-access}
+LANE_A_THINKING=${LITE_LANE_A_THINKING:-high}
+LANE_B_PROVIDER=${LITE_LANE_B_PROVIDER:-codex/gpt-6.1-sol}
+LANE_B_MODE=${LITE_LANE_B_MODE:-auto-review}
+LANE_B_THINKING=${LITE_LANE_B_THINKING:-medium}
 for lane in $LN; do
   [ -s /tmp/lite-review/$B/agent-$lane ] && continue
-  if [ $lane = A ]; then create A claude/claude-opus-5-5 auto || exit 1; else create B codex/gpt-6.1-sol auto-review || exit 1; fi
+  if [ $lane = A ]; then create A "$LANE_A_PROVIDER" "$LANE_A_MODE" "$LANE_A_THINKING" || exit 1; else create B "$LANE_B_PROVIDER" "$LANE_B_MODE" "$LANE_B_THINKING" || exit 1; fi
 done
 echo "agents $(for l in $LN; do printf '%s=%s ' $l $(cat /tmp/lite-review/$B/agent-$l); done)"
 for lane in $LN; do

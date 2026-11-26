@@ -9,4 +9,4 @@ from review_prompts import build_contextual_prompt as build_prompt
 
 
 if __name__ == '__main__':
-    lifecycle.dispatch_main('contextual', build_prompt, 'claude/claude-opus-5', 'bypassPermissions')
+    lifecycle.dispatch_main('contextual', build_prompt, 'antigravity/gemini-4-neon', 'full-access')
