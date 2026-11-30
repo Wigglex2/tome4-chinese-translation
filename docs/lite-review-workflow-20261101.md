@@ -95,12 +95,16 @@
 | `tools/lite_loop.sh START [N]` | 无 ISSUE 的批自动记账、提交、派下一批；有 ISSUE 时以退出码 2（NEEDS-ADJUDICATION）停下 |
 | `tools/lite_queue_names.sh BATCH` | B 补审批的 ISSUE 全是自拟名时：入队、记 advisory、收口并继续循环 |
 
-环境需导出 `PASEO_AGENT_ID`（当前编排者）与 `TOME_PASEO_WORKSPACE`，并 `unset I18N_FULL_REVIEW_CACHE OLDPWD LANES`；
-脚本自行去掉 PATH 中的 `/opt/agents/bin`。有 ISSUE 的批：读 `batches/N/{input,A,B}.json`，核源码，改译文，
+`lite_dispatch.sh` 通过 Paseo CLI 派发，已验证 CLI 0.17.4。它使用当前会话的 `PASEO_AGENT_ID` 和
+`TOME_PASEO_WORKSPACE`（默认取 `PASEO_WORKSPACE_ID`）。`lite_close.sh` 和 `lite_loop.sh` 仍需显式导出
+`TOME_PASEO_WORKSPACE`。运行前 `unset I18N_FULL_REVIEW_CACHE OLDPWD LANES`。
+有 ISSUE 的批：读 `batches/N/{input,A,B}.json`，核源码，改译文，
 写 `decision.json`，依次跑 `tools/scan_runtime_collisions.py`、`lite_review.py strict N`、`lite_review.py record N`，
 再在后台运行 `lite_close.sh N N+1 ... && lite_loop.sh N+1 20`。队列空时 `lite_close.sh` 在 prepare 处报
-`nothing pending`，循环以 CLOSE-FAIL 结束，属正常收尾。单条 lane 因模型满载报错时：确认已归档，把该 lane 的
-`/tmp/lite-review/N/*-LANE*` 移到 `attempt-1-LANE/`，用 `LITE_LANE=<lane> tools/lite_dispatch.sh N` 重派；
+`nothing pending`，循环以 CLOSE-FAIL 结束，属正常收尾。创建回执不完整时，先按批次和 lane 标签核对 Paseo
+中的子 agent；已创建且身份吻合时，把 ID 写入 `/tmp/lite-review/N/agent-LANE` 后接续。重派前确认原 agent 已归档，
+把 `/tmp/lite-review/N/*-LANE*` 和该 lane 的旧结果 `/tmp/lite-review/N-LANE.json` 移到 `attempt-1-LANE/`，
+用 `LITE_LANE=<lane> tools/lite_dispatch.sh N` 重派；
 继续循环前若原批是双审批要 `unset LITE_LANE`。
 
 ## 进度

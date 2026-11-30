@@ -22516,8 +22516,8 @@ t([[Your hounds can now survive for up to %d turns after their hit points are re
 		Command Blink will now regenerate your hounds for %d life per turn and increase their global speed by %d%% for five turns.  Hounds below 1 life when this effect occurs will have the bonuses doubled.
 		When you learn this talent, your hounds gain %d%% stun, blind, confusion, and pin resistance.
 		The regeneration scales with your Spellpower.]], [[你的猎犬现在在生命值降至 1 以下后还能生存至多 %d 回合，免疫所有伤害但造成的伤害减少 50%%。
-		闪烁命令将能让猎犬每回合回复 %d 生命并整体速度提升 %d%%， 持续 5 回合。生命 1 以下的猎犬将加倍该效果。
-		当你学会该技能后，你的猎犬获得 %d%% 震慑致盲混乱定身免疫。
+		闪烁命令可使猎犬每回合回复 %d 点生命，并为其提供 %d%% 的整体速度加成，持续 5 回合。生命值低于 1 的猎犬会获得双倍加成。
+		当你学会该技能后，你的猎犬获得 %d%% 的震慑、致盲、混乱和定身免疫。
 		生命回复受法术强度加成。]], "tformat")
 t("Command Hounds: Breathe", "吐息命令", "talent name")
 t("You must have temporal hounds to use this talent.", "你必须拥有时空猎犬来使用该技能。", "logPlayer")
@@ -26776,7 +26776,7 @@ t("shalore", "永恒精灵", "talent type")
 t("Grace of the Eternals", "不朽的恩赐", "talent name")
 t([[Call upon the grace of the Eternals to increase your global speed by %d%% for 5 turns.
 		The speed bonus will increase with your Dexterity or Magic (whichever is higher).]], [[召唤不朽的恩赐之力来增加你 %d%% 的整体速度，持续 5 回合。
-		受敏捷和魔力中较高一项影响，速度会有额外的提升。]], "tformat")
+		速度加成受敏捷和魔力中较高一项影响。]], "tformat")
 t("Magic of the Eternals", "不朽的魔法", "talent name")
 t([[Reality bends slightly in the presence of a Shaloren due to their inherent magical nature.
 		Increases critical chance by %d%% and critical strike power by %d%%.]], [[永恒精灵与生俱来的魔法本性，使其身边的现实发生轻微的扭曲。
