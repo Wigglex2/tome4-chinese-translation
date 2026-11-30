@@ -1,12 +1,12 @@
-# 当前恢复入口（2026-11-30，v0.3.18 已发布，轻量审核队列已清零）
+# 当前恢复入口（2026-11-30，v0.3.18 已发布，0577 双审收口）
 
 **交接快照（2026-11-30，优先阅读）**
 
-- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本次交付的账本与抽检报告已提交到本地 `develop`。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
-- **轻量审核。** 批次 `0576`（`00058e240`）覆盖最后 3 条铭文短描述，两路均为 3 条 OK，源码与格式代入复核通过，账本追加 3 条。当前 29,554 个 release-required 单元中，`reviewed_A=29,295`、`reviewed_B=29,295`、`attested_M=259`、`pending_A=0`、`pending_AB_incl_M=259`、`pending_B_backfill=0`。剩余 259 条为独立的维护者认证。
-- **交叉复核。** 2026-11-26 起 A 路默认 `antigravity/gemini-4-neon`，备选 `antigravity/gemini-4-carbon`（均为 `high`、`full-access`）。B 路为 `codex/gpt-6.1-sol`（`medium`、`auto-review`）。`0576` 与 T3 均验证了 Neon 和 Sol 的派发、结果收取与归档。`lite_dispatch.sh` 在本会话找不到祖先进程的 Paseo MCP 配置，`0576` 通过注入的 agent-scoped Paseo MCP 完成。
+- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本地 `develop` 相比该来源有两条待发布译文修订，均来自 `0577`。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
+- **轻量审核。** `0576`（`00058e240`）覆盖 3 条铭文短描述，两路各 3 条 OK。`0577`（`1b3718704`）修复「不朽的恩赐」速度加成歧义，以及时空猎犬「时空活力」说明的语序和四种免疫分隔。两条新 revision 均通过 A/B 盲审和严格 proposal 校验，17 项完整门禁全绿并已 `--mark`。当前 29,554 个 release-required 单元中，`reviewed_A=29,297`、`reviewed_B=29,297`、`attested_M=257`、`pending_A=0`、`pending_AB_incl_M=257`、`pending_B_backfill=0`。两条旧 revision 的 `M` 认证保留在历史记录中。[0577 门禁凭据](evidence/lite-review/batches/0577/gates.json)
+- **交叉复核。** A 路默认 `antigravity/gemini-4-neon`，备选 `antigravity/gemini-4-carbon`（均为 `high`、`full-access`），B 路为 `codex/gpt-6.1-sol`（`medium`、`auto-review`）。原 `lite_dispatch.sh` 依赖祖先进程的 `--mcp-config`，当前 Codex 进程无此参数。`0577` 改用容器内的 Paseo CLI 0.17.4，已实测派发、等待、收取和归档，重复运行沿用已有 agent ID。[脚本操作说明](docs/lite-review-workflow-20261101.md#驱动脚本2026-11-03-收入-tools)
 - **维护架构。** T1 处理明确错字与已授权术语，S2.4 术语红线阻断；T2 对变更做盲审，机制改动走双路；T3 定期抽查变更及存量。审核状态由快照和增量账本承载，人工裁决留在 `evidence/`，可重生成的过程文件放在 `.artifacts/`。[轻量审核流程](docs/lite-review-workflow-20261101.md)
-- **首轮 T3。** 变更层 30 条（含 `M` 19 条）、存量层 30 条。宿主逐条查证 6 条，确认 2 条均在 `M` 单元的既有正文，分别是「不朽的恩赐」的额外速度加成误读，以及时空猎犬说明的语序与状态列表。存量层未检出问题；「乌瑞斯拉克沉睡处」地名留待重新核定。两处已确认问题可在维护者决定开批后优先按 T2 修订。[T3 抽检报告](evidence/quality/sample-20261130.md)
+- **首轮 T3。** 变更层 30 条（含 `M` 19 条）、存量层 30 条。宿主逐条查证 6 条，确认的两处既有正文缺陷已在 `0577` 修复。存量层未检出问题；「乌瑞斯拉克沉睡处」地名留待重新核定。[T3 抽检报告](evidence/quality/sample-20261130.md)
 - 2026-11-20 库内指标：
   - 规范译文：**30,317 条**（11 组件；`tools/i18n lint --strict` 0 errors / 0 warnings）；术语库：**931 行**（11 领域，`terminology/*.tsv` 保持 931 行不变）。
   - 相对固定官方 1.7.6 locale 改动量（`tools/i18n status`）：`tome` `same=10,990 / changed=8,017 / new=130 / official-only=7`；`engine` `same=726 / changed=223 / new=2`；`boot` `same=180 / changed=56 / new=7 / official-only=3`。
@@ -78,7 +78,7 @@
   - 规模与产物：13,880 条＝核心 8,214＋引擎 205＋DLC 5,461，locale sha256 `4b6df1a8…`；资产 `tome-chn-mod.teaa`，5,044,246 字节，sha256 `5cdfc3f1…`，33 个文件（ZIP_STORED，0 deflated）。
   - 技术核对：对 `f6e64afc0` 跑完整 `tools/ci-gates.sh`（17/17 `ALL GATES PASSED`，`PATH` 前置 `/opt/agents/pi/current/node_modules/.bin`）；`publish` dry-run 与 apply 运行时校验一致（19,144 键，0 missing/mismatched/redundant/unexpected）；`smoke_release.py` 通过（DLC 743/1569/3149 精确一致）；`tests/test_dynamic_desc_fixes.lua` 对新 locale 与源码均 `ALL OK`（含 0.3.14/0.3.15 矩阵），`tests/test_talent_description_diff.lua` 与全量 `luajit -bl` 通过；上传后回下载 `tome-chn-mod.teaa` 与 `git archive 772d6f5c` 逐字节一致且与 GitHub digest 一致。
   - 凭据：`evidence/releases/addon-0.3.15.json`，说明：`evidence/releases/addon-0.3.15-release-notes.md`。`i18n/versions/tome-1.7.6.json` 中的 `repositories.addon.commit` pin 保持未动。
-- 维护者于 2026-11-18 授权「请作为助手自主推进 dcss 和 tome4 翻译完善」。此前按 lite 流程实施、双审、门禁及过滤镜像推送，本次 `0576` 与 T3 按维护者要求仅交付本地提交。是否开下一批译文修订或发布由维护者决定。
+- 维护者于 2026-11-18 授权「请作为助手自主推进 dcss 和 tome4 翻译完善」。此前按 lite 流程实施、双审、门禁及过滤镜像推送。`0576`、T3 和 `0577` 按维护者要求在本地提交，交宿主机核验后统一推送。是否开下一批译文修订或发布由维护者决定。
 
 **v0.3.14 包含的本轮完成工作（0511–0538，均已提交、推送并随 0.3.14 发布）**
 - 0511–0513 已知缺口：剩余 12 组技能撞名 10 改 2 留；Cults Persistant Will→偏执意念；Clork 保留「克拉克」（官方 14/15，有据保留）；侦测潜行/侦测隐形统一，「侦测强度」只指陷阱（`terminology/combat.tsv` +3 行，测试行数断言 928→931）；Ice Bolt 寒冰伤害。
@@ -95,7 +95,7 @@
 
 **未决与可选的下一步**
 
-- **后续译文修订。** 本轮 T3 的两处确认缺陷已登记，等待维护者决定是否开 T2 修订批。「乌瑞斯拉克沉睡处」待确认项涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
+- **待发布修订。** `0577` 的两处已审修订待维护者安排发版。「乌瑞斯拉克沉睡处」仍待确认，涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
 - **发布后玩家反馈。** 在 `tome4-chn-mod` GitHub Issues 收集 `v0.3.18` 的实机验收反馈。
 - **历史 advisory 未处理**：共享 `" and "` 连接词（岩石尖刺）、熵之魔杖上游 6/10 回合不一致、0530–0536 记录的 13 条上游 Type ③ 数值/逻辑不一致、将真实 I18N harness 并入插件长期测试。
 - **未授权项（勿自主扩大）**：技能撞名的其余跨类候选、潜行/隐形侦测术语进一步统一；22 条死键按原决定保留；实机未覆盖项只作玩家检查点，现行流程不再开本地实测。
