@@ -1,21 +1,23 @@
-# 当前恢复入口（2026-11-20 交接：**`develop` 含待发布批次 `0575`**，当前公开最新插件仍为 **`v0.3.17`**）
+# 当前恢复入口（2026-11-30，v0.3.18 已发布，轻量审核队列已清零）
 
-**交接快照（2026-11-20，最新，优先阅读）**
-- 仓库状态：
-  - 译文仓库 `tome4-chinese-translation`（`develop`）最新内容批次为 **`0575`**（提交 `de3ff2869`，过滤镜像 `b20db50e86`，按维护者指示**暂留 `develop`，尚未发布 `v0.3.18`**），已通过 17/17 完整 `tools/ci-gates.sh`；工作树干净，无进行中的门禁或子代理。
-  - 发布仓库 `tome4-chn-mod`（`master`）停留在 **`v0.3.17`**（提交 `c1c17b91`，tag `v0.3.17`，GitHub Release id `452645190`）；工作树干净。
-- 当前库内实时指标（2026-11-20 核实）：
+**交接快照（2026-11-30，优先阅读）**
+
+- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本次交付的账本与抽检报告已提交到本地 `develop`。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
+- **轻量审核。** 批次 `0576`（`00058e240`）覆盖最后 3 条铭文短描述，两路均为 3 条 OK，源码与格式代入复核通过，账本追加 3 条。当前 29,554 个 release-required 单元中，`reviewed_A=29,295`、`reviewed_B=29,295`、`attested_M=259`、`pending_A=0`、`pending_AB_incl_M=259`、`pending_B_backfill=0`。剩余 259 条为独立的维护者认证。
+- **交叉复核。** 2026-11-26 起 A 路默认 `antigravity/gemini-4-neon`，备选 `antigravity/gemini-4-carbon`（均为 `high`、`full-access`）。B 路为 `codex/gpt-6.1-sol`（`medium`、`auto-review`）。`0576` 与 T3 均验证了 Neon 和 Sol 的派发、结果收取与归档。`lite_dispatch.sh` 在本会话找不到祖先进程的 Paseo MCP 配置，`0576` 通过注入的 agent-scoped Paseo MCP 完成。
+- **维护架构。** T1 处理明确错字与已授权术语，S2.4 术语红线阻断；T2 对变更做盲审，机制改动走双路；T3 定期抽查变更及存量。审核状态由快照和增量账本承载，人工裁决留在 `evidence/`，可重生成的过程文件放在 `.artifacts/`。[轻量审核流程](docs/lite-review-workflow-20261101.md)
+- **首轮 T3。** 变更层 30 条（含 `M` 19 条）、存量层 30 条。宿主逐条查证 6 条，确认 2 条均在 `M` 单元的既有正文，分别是「不朽的恩赐」的额外速度加成误读，以及时空猎犬说明的语序与状态列表。存量层未检出问题；「乌瑞斯拉克沉睡处」地名留待重新核定。两处已确认问题可在维护者决定开批后优先按 T2 修订。[T3 抽检报告](evidence/quality/sample-20261130.md)
+- 2026-11-20 库内指标：
   - 规范译文：**30,317 条**（11 组件；`tools/i18n lint --strict` 0 errors / 0 warnings）；术语库：**931 行**（11 领域，`terminology/*.tsv` 保持 931 行不变）。
   - 相对固定官方 1.7.6 locale 改动量（`tools/i18n status`）：`tome` `same=10,990 / changed=8,017 / new=130 / official-only=7`；`engine` `same=726 / changed=223 / new=2`；`boot` `same=180 / changed=56 / new=7 / official-only=3`。
-  - 轻量审核队列（`tools/lite_review.py status`）：29,554 个 release-required 单元中 `reviewed_A=29,292 / reviewed_B=29,292 / attested_M=259 / pending_A=3 / pending_AB_incl_M=262 / pending_B_backfill=0`。其中 `0571–0575` 的 259 条纯术语/专名回调已记入独立 `M` lane（不计入 A/B），仅剩 3 条 `0571` `mod-tome/data/talents/misc/inscriptions.lua` `short_info` 非替换润色留在 `pending_A` 待 T2 审核。
-- **2026-11-20/21 `evidence/` 精简与维护期三档审核架构落地（本地 `develop`，尚未推送远端）**：
+- **2026-11-20/21 `evidence/` 精简与维护期三档审核架构落地**：
   - 清理前快照已打注释标签 `archive/evidence-pre-cleanup-20261120`（指向 `f805400b3`），同步移除干净的 `.worktrees/automation-pilot` 工作树（分支 `codex/automation-pilot` 保留）。
   - `evidence/` 由 177 GB / 149,601 文件精简至 **17 MB / 1,012 文件**（移除冻结的 `full-review/`、旧代流水线遗产、`seed-R296.json`、122 个空 `decision.json`、400 个历史 `gates.json` [保留锚点 `0549/gates.json`]、已关闭批次过程日志及 `live-test-202611*` 原始截图与过程日志 [保留全部 `REPORT.md`/`ADJUDICATION.md`]）。
   - 状态层升级为 `evidence/lite-review/state-snapshot.json`（4.1 MB，schema v2，`compact` 自动验等价）+ 增量 `ledger.jsonl`（116 KB）；`lite_review.py` 新增 `compact`、`attest`（独立 `M` lane）、盲审 `--from-diff` + `--expand-runtime-keys`、单路 `--lane {A,B}`、0-ISSUE 免空 `decision.json` 及双分层盲抽 `sample-t3`（不附逐条 `preferred` 提示）；`lite_gates.py` 仅在完整门禁 PASS 时写入 `evidence/.../gates.json`。
   - 术语红线机器阻断：`terminology/*.tsv` 11 个文件统一扩展为 9 列（新增可选 `reject` 列，兼容 8 列旧夹具），填入 18 条零歧义社区红线（含 `Gunslinger` 按 `birth descriptor name` 限定不误伤 NPC `快枪手`）；`tools/audit_dynamic.py` 新增 S2.4 红线检查，命中即返回退出码 1；新增单测 `tests/i18n/test_lite_review_and_reject_gate.py` 并注册于 `tests/i18n/test_groups.json`。
-- **`develop` 待发布内容（位于 `v0.3.17` 来源 `10c6cf260` 之上）**
+- **`v0.3.18` 内容批次（位于 `v0.3.17` 来源 `10c6cf260` 之上）**
   - **0575 墓穴召唤与地窖地名/伴随文案统一（`de3ff2869`，过滤镜像 `b20db50e86`，维护批，17/17 完整门禁通过）**：`mod-tome.lua` 共 12 处精确编辑（`terminology/*.tsv` 保持 931 条不变）：① 亡灵系技能 `Call of the Crypt` 回调为 `墓穴召唤`（原 `地宫召唤`）；② `Shadow Crypt` 回调为 `阴影地窖`、`Entrance to a dark crypt` 回调为 `阴影地窖入口`（2 处区名 + 1 处入口）；③ `Dark crypt`（`crypt-kryl-feijan`）伴随文案（区名 `Crypt`、遭遇提示/选项、`greater-crypt` 地形变化、卡洛·斐济逃脱任务日志、梅琳达对话共 8 处）由 `地宫` 统一为 `地窖`（`Forsaken Crypt` 保持 `废弃地宫`）。
-- 当前最新公开插件：**v0.3.17**（2026-11-20 发布，发布仓库 `tome4-chn-mod` master `c1c17b91`，tag `v0.3.17`，Release id `452645190`，工作树干净）。
+- 上一版公开插件 **v0.3.17**（2026-11-20 发布，发布仓库 `tome4-chn-mod` 的 `v0.3.17` tag 指向 `c1c17b91`，Release id `452645190`）。
   - 来源：`10c6cf260`（批次 `0569–0574`，位于 `v0.3.16` 来源 `0a73abb35` 之上）。
   - 规模与产物：13,821 条＝核心 8,153＋引擎 207＋DLC 5,461（Ashes 743 / Cults 1,569 / Embers 3,149），locale sha256 `a8cf3560…`；资产 `tome-chn-mod.teaa`，5,044,600 字节，sha256 `2899d7c1…`，33 个文件（`ZIP_STORED`，0 deflated）；`data/null_translation.lua` 443 条独立加载。
   - 技术核对：对 `10c6cf260` 跑完整 `tools/ci-gates.sh`（17/17 `ALL GATES PASSED`）；`publish` dry-run 与 apply 运行时校验一致（19,144 键，0 missing/mismatched/redundant/unexpected）；`smoke_release.py` 通过（13,821 条；DLC 743/1,569/3,149 精确一致；null_translation 443 条）；`tests/test_dynamic_desc_fixes.lua` 对新 locale 与源码对比 `v0.3.16` 均 `ALL OK`，`tests/test_talent_description_diff.lua` 与全量 32 个文件 `luajit -bl` 通过；上传后回下载 `tome-chn-mod.teaa` 与 `git archive c1c17b91` 逐字节一致且与 GitHub digest 一致。
@@ -76,7 +78,7 @@
   - 规模与产物：13,880 条＝核心 8,214＋引擎 205＋DLC 5,461，locale sha256 `4b6df1a8…`；资产 `tome-chn-mod.teaa`，5,044,246 字节，sha256 `5cdfc3f1…`，33 个文件（ZIP_STORED，0 deflated）。
   - 技术核对：对 `f6e64afc0` 跑完整 `tools/ci-gates.sh`（17/17 `ALL GATES PASSED`，`PATH` 前置 `/opt/agents/pi/current/node_modules/.bin`）；`publish` dry-run 与 apply 运行时校验一致（19,144 键，0 missing/mismatched/redundant/unexpected）；`smoke_release.py` 通过（DLC 743/1569/3149 精确一致）；`tests/test_dynamic_desc_fixes.lua` 对新 locale 与源码均 `ALL OK`（含 0.3.14/0.3.15 矩阵），`tests/test_talent_description_diff.lua` 与全量 `luajit -bl` 通过；上传后回下载 `tome-chn-mod.teaa` 与 `git archive 772d6f5c` 逐字节一致且与 GitHub digest 一致。
   - 凭据：`evidence/releases/addon-0.3.15.json`，说明：`evidence/releases/addon-0.3.15-release-notes.md`。`i18n/versions/tome-1.7.6.json` 中的 `repositories.addon.commit` pin 保持未动。
-- 授权：维护者 2026-11-18「请作为助手自主推进 dcss 和 tome4 翻译完善」。有证据的错译、缺译、语病、术语一致性和有界同名消歧，可按 lite 流程自主实施、双审、门禁、过滤镜像推送；有实质新策略歧义的交维护者。发布仍须维护者当轮直接指示。各阶段经 `node /workspace/project-callback.cjs --source tome --message-file <文件>` 回传助手一次。
+- 维护者于 2026-11-18 授权「请作为助手自主推进 dcss 和 tome4 翻译完善」。此前按 lite 流程实施、双审、门禁及过滤镜像推送，本次 `0576` 与 T3 按维护者要求仅交付本地提交。是否开下一批译文修订或发布由维护者决定。
 
 **v0.3.14 包含的本轮完成工作（0511–0538，均已提交、推送并随 0.3.14 发布）**
 - 0511–0513 已知缺口：剩余 12 组技能撞名 10 改 2 留；Cults Persistant Will→偏执意念；Clork 保留「克拉克」（官方 14/15，有据保留）；侦测潜行/侦测隐形统一，「侦测强度」只指陷阱（`terminology/combat.tsv` +3 行，测试行数断言 928→931）；Ice Bolt 寒冰伤害。
@@ -91,10 +93,10 @@
   - Automated Repair System：只读 `compute_vals[id]` 中的三个增量。
   - 限制：回退路径仍显示上游自身不准的数值（但不再错配措辞）；单元测试使用测试桩数值，未在实机运行；代码复审 advisory 建议把真实 I18N harness 并入长期测试，尚未做。
 
-**未决与可选的下一步（均未开始）**
-- **待发布队列（需维护者指示发版）**：`develop` 当前领先 `v0.3.17` 来源 1 个内容批次 **`0575`**（`de3ff2869`：`墓穴召唤`、`阴影地窖`、`黑暗地窖` 伴随文案统一），按指示暂留 `develop`，等待后续一并发布 **`v0.3.18`**。
-- **维护批复审可选项**：`lite_review.py status` 当前显示 `pending_A=262`（对应维护批 `0571–0575` 经维护者直接授权修改后的 revision 变更），如需让轻量账本回到 `pending_A=0`，可按盲审规则对这 262 条补跑一轮轻量复审或保持现状。
-- **发布后玩家反馈**：持续关注玩家对 `v0.3.17`（含 `v0.3.14–v0.3.17` 的动态数值挂钩、说明精简、铭文短描述及社区术语回调）在 `tome4-chn-mod` GitHub Issues 的实机验收反馈。
+**未决与可选的下一步**
+
+- **后续译文修订。** 本轮 T3 的两处确认缺陷已登记，等待维护者决定是否开 T2 修订批。「乌瑞斯拉克沉睡处」待确认项涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
+- **发布后玩家反馈。** 在 `tome4-chn-mod` GitHub Issues 收集 `v0.3.18` 的实机验收反馈。
 - **历史 advisory 未处理**：共享 `" and "` 连接词（岩石尖刺）、熵之魔杖上游 6/10 回合不一致、0530–0536 记录的 13 条上游 Type ③ 数值/逻辑不一致、将真实 I18N harness 并入插件长期测试。
 - **未授权项（勿自主扩大）**：技能撞名的其余跨类候选、潜行/隐形侦测术语进一步统一；22 条死键按原决定保留；实机未覆盖项只作玩家检查点，现行流程不再开本地实测。
 
@@ -102,7 +104,7 @@
 - 运行 `tools/ci-gates.sh` 或 `tools/lite_gates.py <N> --full`（特别是 `04-quality-facts-unit-tests`）时需前置 `PATH=/opt/agents/pi/current/node_modules/.bin:$PATH`，并设置 `TOME_LUAJIT=/usr/bin/luajit`、`TOME_LUAROCKS_ROOT=/opt/tome4-luarocks`。
 - `terminology/*.tsv` 当前总行数由 `tests/i18n/test_toolchain_static_audit.py` 断言为 **931 行**；非必要不增删行数，修改译名时同步更新对应行即可。
 - `i18n/versions/tome-1.7.6.json` 中的 `repositories.addon.commit` pin 保持不动。
-- 每批先写 `decision.json`（或维护批写 `maintenance.json`），再 `strict` → `record` → `lite_close`（或 `lite_gates.py N --full` + `tools/push_github.sh`）；需要追加 prompt/context 的批次，用 `lite_review.py prepare N --units` 后手工追加，再 `lite_dispatch.sh`。`lite_close` 的 NEXT 留空。
+- 双路覆盖完整且 0 ISSUE 时直接 `record`；有 ISSUE 时先写 `decision.json`，有确认修复时运行 `strict` 与适用门禁。仅本地的批次用 `git commit` 收尾。`lite_close.sh` 会推送远端。
 - 发布仓库后续若继续维护，`master` 已包含 `code/dynamic-desc-fixes`（`3580885`），可按需清理旧分支。
 - Workspace `wks_420314270844170b`。
 
