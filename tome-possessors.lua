@@ -100,7 +100,7 @@ t([[When you assume a form you may cannibalize a body in your reserve to repleni
 section "tome-possessors/data/talents/psionic/deep-horror.lua"
 
 t("Mind Steal", "精神窃取", "talent name")
-t("%s resists the mind steal!", "%s抵制了精神窃取！", "logSeen")
+t("%s resists the mind steal!", "%s抵抗了精神窃取！", "logSeen")
 t("%s has no stealable talents.", "%s没有可以窃取的技能。", "logPlayer")
 t("Mind Steal", "精神窃取", "_t")
 t("Choose a talent to steal:", "选择要窃取的技能：", "_t")
@@ -135,9 +135,9 @@ t("%s resists your attack!", "%s抵抗了你的攻击！", "logPlayer")
 t([[Your psionic powers have no limits. You are now able to assault a target and clone its body without killing it.
 		The form is only temporary, lasting %d turns and subject to the same restrictions as your normal powers.
 		While using a stolen form your health is bound to your target. (Your life%% will always be identical to your target's life%%)
-		]], [[你的灵能力量没有限制。你现在能够攻击一个目标，克隆它的身体，且不需要杀死它。
-		身体只是暂时的，持续 %d 回合并受到你正常力量的限制。
-		该身体的生命值与你目标的生命值绑定在一起。（你的血量百分比和目标的血量百分比相同）
+		]], [[你的灵能力量没有极限。你现在能够攻击一个目标，在不杀死它的情况下克隆它的身体。
+		该形态只是暂时的，持续 %d 回合，并受到与你正常能力相同的限制。
+		使用窃取的形态时，你的生命值与目标绑定。（你的生命%%始终与目标的生命%%相同）
 		]], "tformat")
 
 ------------------------------------------------
@@ -156,8 +156,8 @@ t("Destroy Body", "摧毁身体", "talent name")
 t("You have no stored bodies to delete.", "你没有存储的身体，无需删除。", "logPlayer")
 t([[Discard a body from your psionic reserve.
 		Bodies possessed:
-		%s]], [[从你的灵能仓库中丢弃身体。
-		拥有的身体 :
+		%s]], [[从你的灵能仓库中丢弃一个身体。
+		拥有的身体：
 		%s]], "tformat")
 t("Assume Form", "附身", "talent name")
 t("You have no stored bodies to use.", "你没有可以用于附身的身体。", "logPlayer")
@@ -286,7 +286,7 @@ t("Learn to possess the bodies of your foes!", "学会附身敌人的身体！",
 t("body snatcher", "躯体夺取", "talent type")
 t("Manipulate your dead foes bodies for power and success!", "操纵敌人的尸体，获取力量与胜利！", "_t")
 t("psionic menace", "灵能威吓", "talent type")
-t("Laught terrible mind attacks to wear down your foes from afar with your double mindstars!", "使用双持灵晶远程击败敌人", "_t")
+t("Laught terrible mind attacks to wear down your foes from afar with your double mindstars!", "使用双持灵晶发动可怕的精神攻击，从远处削弱敌人！", "_t")
 t("psychic blows", "灵能打击", "talent type")
 t("Wield a two handed weapon to channel your psionics into your foes' faces!", "用灵能操控双手武器攻击对手！", "_t")
 t("battle psionics", "灵能战斗", "talent type")
@@ -303,7 +303,7 @@ t("You are disarmed.", "你被缴械了。", "logPlayer")
 t("You require a two handed weapon to use this talent.", "你需要装备一把双手武器来施展这个技能。", "logPlayer")
 t("Psychic Crush", "精神粉碎", "talent name")
 t("%s's Psychic Image", "%s的精神影像", "tformat")
-t("A temporary psionic imprint.", "一个临时的心灵印记", "_t")
+t("A temporary psionic imprint.", "一个临时的心灵印记。", "_t")
 t("#ROYAL_BLUE#%s's psychic imprint appears!", "#ROYAL_BLUE#%s的心灵印记浮现了！", "logSeen")
 t("%s resists the psychic blow!", "%s抵抗了精神打击！", "logSeen")
 t([[Using both your mind and your arms you propel your two handed weapon to deal a huge strike doing %d%% weapon mind damage.
@@ -345,7 +345,7 @@ t([[You feed on the pain of all foes in sight. For each one of them with life un
 		]], "tformat")
 t("Channel Pain", "痛苦连接", "talent name")
 t("#ORANGE#%s channels pain to %s!", "#ORANGE#%s将痛苦传导给%s！", "logSeen")
-t("#ORANGE#%s channels pain!", "#ORANGE#%s连接痛苦！", "logSeen")
+t("#ORANGE#%s channels pain!", "#ORANGE#%s引导了痛苦！", "logSeen")
 t([[As long as you have at least a stack of Sadist whenever you take damage you use %d psi to harness your stacks of Sadist to divide the damage by your stacks + 1.
 		Each time this happens a random foe in sight with 80%% or less life left will take a backlash of %d%% of the absorbed damage as mind damage.
 		This effect can only happen once per turn and only triggers for hits over 10%% of your max life.]], [[当你至少有一层虐待狂效果时，每当你受到伤害，你消耗 %d 灵能值，利用你的虐待狂叠加层数将伤害除以（层数 + 1）。
@@ -369,16 +369,16 @@ t("possession", "支配", "effect subtype")
 t("Ominous Form", "不祥躯体", "_t")
 t("You stole your current form and share damage and healing with it.", "你偷取了当前躯体，并和它共享伤害与治疗。", "_t")
 t("Assume Form", "附身", "_t")
-t("You use the body of one of your fallen victims. You can not heal in this form.", "你使用你最近消灭的敌人的身体。在这个状态下你不能被治疗。", "_t")
+t("You use the body of one of your fallen victims. You can not heal in this form.", "你正在使用一名被你击倒的受害者的身体。在此形态下你无法被治疗。", "_t")
 t("#CRIMSON#While you assume a form you may not levelup. All exp gains are delayed and will be granted when you reintegrate your own body.", "#CRIMSON#当你附身一个身体的时候，你不能升级。所有获得的经验值都会被保存，在你回到自己的身体的时候获得。", "_t")
 t("#CRIMSON#Your body died! You quickly return to your normal one but the shock is terrible!", "#CRIMSON#你的身体死掉了！你快速回到了你原来的身体，但是这对你产生了极大的冲击！", "say")
-t("was killed by possession aftershock", "被附身的影响杀死", "_t")
+t("was killed by possession aftershock", "死于支配余震", "_t")
 t("Kryl-Feijan", "卡洛·斐济", "_t")
 t("Your possessed body's eyelids briefly flutter, and a tear rolls down its cheek. You didn't tell it to do that.", "你控制的身躯眼睑微微颤动，眼泪顺着脸颊滚落。你没有让它这么做。", "_t")
 t("Shasshhiy'Kaish", "莎西·凯希", "_t")
 t("The flames surrounding Shasshhiy'Kaish slowly die as she falls to her knees.  \"Fiend...  and I thought #{italic}#I#{normal}# could cause suffering.  It's the one thing Eyalites always did best,\" she spits.  \"I heard what had happened to him, and my followers have given more than enough of their life to restore me after this.  All you've accomplished here - [cough] - is giving us a worthwhile new goal...  and target.  All will be repaid tenfold, Eyalite.\"  Her coughing grows weaker, until she abruptly bursts into flame; her ashes scatter into the wind.", "莎西·凯希跪倒在地，她周围的火焰慢慢熄灭。“你们才是真正的恶魔……我以为#{italic}#我#{normal}#是制造痛苦的大师。但现在看来，你们埃亚尔人才是最擅长带来折磨的人。”她啐了一口唾沫。“我听说了他所发生的事情，我的追随者给了我足够的生命，让我可以东山再起。你对我所做的一切——【咳嗽】——只是给了我一个新的目标……一个复仇的对象。你们所做的一切都将被十倍偿还，埃亚尔人。”她的咳嗽声越来越轻，直到最终迸发成一团火焰。她的灰烬散落在风中。", "_t")
 t("High Sun Paladin Aeryn", "高阶太阳骑士艾琳", "_t")
-t("Aeryn's bewildered and terrified cries grow quiet, but...  your ears don't ring or hurt as screams of horror and rage surround you, louder than should be deafening.  When they shift to accusations, an unfamiliar guilt dominates your thoughts; you are forced to abandon your body before it can compel you to punish yourself.", "艾琳困惑而惊恐的哭声渐渐平静下来，但是……当恐惧和愤怒的尖叫声围绕着你，比震耳欲聋还要响亮的时候，你的耳朵不会响也不会痛。当他们转向指责时，一种陌生的罪恶感支配着你的思想；在它迫使你惩罚自己之前，你被迫放弃你的身体。", "_t")
+t("Aeryn's bewildered and terrified cries grow quiet, but...  your ears don't ring or hurt as screams of horror and rage surround you, louder than should be deafening.  When they shift to accusations, an unfamiliar guilt dominates your thoughts; you are forced to abandon your body before it can compel you to punish yourself.", "艾琳困惑而惊恐的哭喊渐渐低了下去，但是……恐惧与愤怒的尖叫声将你包围，响亮得本该震耳欲聋，你的耳朵却既不嗡鸣也不疼痛。当这些尖叫转为指责时，一种陌生的罪恶感占据了你的思绪；在它驱使你惩罚自己之前，你被迫舍弃了这具身体。", "_t")
 t("stun", "震慑", "effect subtype")
 t("Possession Aftershock", "支配余震", "_t")
 t("The target is reeling from the aftershock of a destroyed possessed body, reducing damage by 60%%, reducing movement speed by 50%%.", "目标正承受附身躯体被摧毁后的余震，伤害减少 60%%, 移动速度减少 50%%。", "tformat")
@@ -410,9 +410,9 @@ t("#Target# stole a talent!", "#Target#偷取了一个技能！", "_t")
 t("#Target# forgot a talent.", "#Target#忘掉了一个技能。", "_t")
 t("%s can not use %s because it was stolen!", "%s无法使用%s，因为它被偷走了！", "_t")
 t("Writhing Psionic Mass", "扭动灵能团", "_t")
-t("All resists increased by %d%%, chance to be crit reduced by %d%%.", "全部抗性增加 %d%%, 被暴击率减少 %d%%。", "tformat")
+t("All resists increased by %d%%, chance to be crit reduced by %d%%.", "全部抗性增加 %d%%，被暴击率减少 %d%%。", "tformat")
 t("#Target#'s body writhe in psionic energies!", "#Target#的身体在灵能中扭曲！", "_t")
-t("#Target#'s body looks more at rest.", "#Target#的身体恢复了原状。", "_t")
+t("#Target#'s body looks more at rest.", "#Target#的身体平静了下来。", "_t")
 t("damage", "伤害", "effect subtype")
 t("Psionic Disruption", "灵能瓦解", "_t")
 t("%d stacks. Each stack deals %0.2f mind damage per turn.", "%d 层。每层效果每回合造成 %0.2f 精神伤害。", "tformat")

@@ -38,7 +38,7 @@ t("Demonologist", "恶魔使者", "birth descriptor name")
 t("Most simply run, but I understand: a distant planet, ravaged and damned. Burnt creations seek righteous vengeance, Urh'Rok's ashes, now destruction's engines. Harness their power! Capture and tame! I call on you, demons - UNLEASH THE FLAMES!", "多数人只会逃跑，但我明白：遥远的星球，饱受蹂躏，深陷诅咒。焦灼的造物寻求正义的复仇，乌鲁洛克的余烬，如今已成毁灭的工具。驾驭他们的力量！捕获并驯服他们！我召唤你们，恶魔——释放烈焰！", "_t")
 t("Contrary to popular beliefs Demonologists are not the pawns of demons, they enact pacts with them but always very carefully.", "与众人的看法不同，恶魔使者并非恶魔的走卒。他们只是小心谨慎地与恶魔签订契约。", "_t")
 t("They use those demonic powers for their own purpose, often evil but a few have been known to use demonic powers to fight demons.", "他们利用恶魔之力达成自己的目的，往往用于作恶，但也有少数人会用恶魔之力对抗恶魔。", "_t")
-t("Demonologists are melee fighters, bashing their foes skulls with their shields while calling down rains of fire and darkness.", "恶魔使者是近身格斗的战士，用盾牌击碎敌人的头颅，同时能呼唤黑暗与火焰之力。", "_t")
+t("Demonologists are melee fighters, bashing their foes skulls with their shields while calling down rains of fire and darkness.", "恶魔使者是近身格斗的战士，他们用盾牌击碎敌人的头颅，同时召唤火焰与黑暗之雨。", "_t")
 t("#LIGHT_BLUE# * +3 Strength, +0 Dexterity, +2 Constitution", "#LIGHT_BLUE# * +3 力量，+0 敏捷，+2 体质", "_t")
 t("#LIGHT_BLUE# * +4 Magic, +0 Willpower, +0 Cunning", "#LIGHT_BLUE# * +4 魔力，+0 意志，+0 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# +2", "#GOLD#每等级生命加值：#LIGHT_BLUE# +2", "_t")
@@ -94,8 +94,8 @@ section "tome-ashes-urhrok/data/general/events/demon-statue.lua"
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving no traces.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，没留下一点痕迹。", "logSeen")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty looking %s nearby.", "#CRIMSON#恶魔空间的力量触及了%s，随后消散，在附近留下了一个面目狰狞的%s。", "logSeen")
-t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个负面效果。", "logPlayer")
-t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个奇怪的效果。", "logPlayer")
+t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，在你身上留下了一个负面效果。", "logPlayer")
+t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，在你身上留下了一个奇怪的效果。", "logPlayer")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange item behind.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个奇怪的物品。", "logSeen")
 
 ------------------------------------------------
@@ -199,11 +199,11 @@ t("#RED#The ring refuses to be removed!", "#RED#戒指拒绝被卸下！", "logP
 t("Cannot be unequipped or rerolled until level %d.", "在达到等级%d之前，不能解除装备和重置。", "tformat")
 t("Can be unequipped, can't be rerolled.", "能解除装备，不能重置。", "_t")
 t("Can be unequipped or rerolled.", "能解除装备或重置。", "_t")
-t("re-generate the item with random stats. Can only be done three levels after the last reroll. Cannot be unequipped unless a reroll is available, or you are level 50", "重置戒指属性。每3级能重置一次。除非有重置机会或者人物50级，否则不能解除装备。", "_t")
+t("re-generate the item with random stats. Can only be done three levels after the last reroll. Cannot be unequipped unless a reroll is available, or you are level 50", "重新生成物品的随机属性。距离上次重置须再提升3级后才能再次重置。除非可以重置或你已达到50级，否则无法卸下", "_t")
 t("#RED#The ring does not react.", "#RED#戒指没有反应。", "logPlayer")
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
 t("Wheel of Fate", "命运之轮", "_t")
-t("#GREEN#The skull embossed in the ring twists around momentarily. ...Did it just laugh?", "#GREEN#戒指里的头骨似乎扭曲了一瞬间……它刚才笑了么？", "logPlayer")
+t("#GREEN#The skull embossed in the ring twists around momentarily. ...Did it just laugh?", "#GREEN#戒指上浮雕的骷髅短暂地扭动了一下。……它刚才是不是笑了？", "logPlayer")
 t("Helm of the Dominated", "受支配者之盔", "entity name")
 t("horned helm", "长角的头盔", "_t")
 t("An experimental helmet designed to enhance the effects of the Doomelf corruption.", "这是一顶实验性头盔，旨在增强魔化精灵所受腐化的效果。", "_t")
@@ -506,7 +506,7 @@ Operation to secure <?=player.name?> failure.  Primary defense force routed by t
 #{italic}#最后一笔拖出一条线直到页尾，仿佛笔被猛地拽走；那条线随后连到一幅涂鸦，画中的你手持双刃武士刀，与一个标着“忍者阿塔玛森”的巨型构装体交战。你的霸气一定打断了这个恶魔的书写。#{normal}#
 ]], "_t")
 t("first mural painting", "第一幅壁画", "_t")
-t("#{italic}#\"To honor the Masters\" - A thrall#{normal}#", "#{italic}#“吾主万岁”——您的奴仆#{normal}#", "_t")
+t("#{italic}#\"To honor the Masters\" - A thrall#{normal}#", "#{italic}#“谨以此敬献诸位主人”——一名奴仆#{normal}#", "_t")
 t("second mural painting", "第二幅壁画", "_t")
 t("third mural painting", "第三幅壁画", "_t")
 t("fourth mural painting", "第四幅壁画", "_t")
@@ -661,7 +661,7 @@ You must find a way to escape, again.
 
 ]], "_t")
 t("#LIGHT_GREEN#* You have found your way out of the primary ambush.#WHITE#", "#LIGHT_GREEN#* 你已从第一场伏击中脱身。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have destroyed Rogroth the Eater of Souls and made your escape possible. Flee!#WHITE#", "#LIGHT_GREEN#* 你已经消灭了罗格洛斯灵魂吞噬者，趁现在赶快逃！#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have destroyed Rogroth the Eater of Souls and made your escape possible. Flee!#WHITE#", "#LIGHT_GREEN#* 你已经消灭了灵魂吞噬者罗格洛斯，逃脱的机会就在眼前。快逃！#WHITE#", "_t")
 t("#SLATE#* Find a way back to Eyal.#WHITE#", "#SLATE#* 寻找回到埃亚尔的路。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have escaped the Anteroom of Agony.#WHITE#", "#LIGHT_GREEN#* 你已逃离痛苦前厅。#WHITE#", "_t")
 -- untranslated text
@@ -783,7 +783,7 @@ t([[Randomly (%d%% chance) hurls up to %d flame bolts dealing %0.2f fire damage 
 		伤害受法术强度加成。]], "tformat")
 t("Fiery Cleansing", "火焰净化", "talent name")
 t("%s is cured!", "%s被治愈！", "logSeen")
-t("Deals 20%% of your total life to cleanse your afflictions, removing up to %d physical, mental or magical detrimental effects.", "消耗 20%% 最大生命值来净化自己，移除最多 %d 个物理，精神或魔法负面效果。", "tformat")
+t("Deals 20%% of your total life to cleanse your afflictions, removing up to %d physical, mental or magical detrimental effects.", "消耗 20%% 最大生命值来净化自己，移除最多 %d 个物理、精神或魔法负面效果。", "tformat")
 t("Farstrike", "远程打击", "talent name")
 t("You send your weapon flying to the target, dealing %d%% weapon damage.", "扔出武器攻击远处敌人，造成 %d%% 武器伤害。", "tformat")
 t("Corrosive Slashes", "腐蚀鞭笞", "talent name")
@@ -966,7 +966,7 @@ section "tome-ashes-urhrok/data/talents/corruptions/demonic-pact.lua"
 
 t("13%% chance to trigger a Blood Spray cast of level %d", "13%%几率触发等级 %d 的鲜血喷射", "tformat")
 t("Reduces duration of detrimental effects by 40%", "降低负面效果的持续时间40%", "_t")
-t("+2 to all Demon Seeds, Spellblaze and Demonic Pact talents", "所有恶魔种子，魔法大爆炸系和恶魔契约系技能等级+2", "_t")
+t("+2 to all Demon Seeds, Spellblaze and Demonic Pact talents", "所有恶魔种子、魔法大爆炸系和恶魔契约系技能等级+2", "_t")
 t("%s (%d/%d life, level %d)", "%s (%d/%d 生命值，等级 %d)", "tformat")
 t("demon seed", "恶魔种子", "_t")
 t("The seed of a demon.", "恶魔的种子。", "_t")
@@ -1135,7 +1135,7 @@ t([[Taking example from Mal'Rok, the demon's homeworld you harden yourself.
 t("Demonic Madness", "疯狂旋转", "talent name")
 t([[You spin around madly with your shield, bashing all those around you for %d%% shield damage as darkness, confusing your foes for %d turns.
 		At level 4 you also automatically block at the end.]], [[你疯狂旋转你的盾牌，攻击周围生物，造成 %d%% 暗影盾牌伤害并使其混乱 %d 回合。
-		技能等级 4 时，你自动进入格挡状态。]], "tformat")
+		技能等级 4 时，攻击结束后你还会自动进行格挡。]], "tformat")
 t("Blighted Shield", "枯萎之盾", "talent name")
 t([[Your shield is infused with a powerful blight. Anytime you block and apply a counterstrike effect the target is also afflicted by a curse of impotence.
 		Cursed creatures have all their damage decreased by %d%% for 5 turns.
@@ -1427,7 +1427,7 @@ t("-Demon Blade", "-恶魔之刃", "_t")
 t("curse", "诅咒", "effect subtype")
 t("Fiery Torment", "灼魂之罚", "_t")
 t("The target's fire resistance is reduced by %d%%, and the target is highly vulnerable to the flames of the fearscape. When the effect ends, the target will take %d fire damage. This damage will increase by %d%% of all damage taken while under torment", "目标的火焰抗性下降 %d%%，并且极易受到恶魔空间火焰的伤害。效果结束时将受到 %d 火焰伤害，该伤害还会增加效果期间所受总伤害的 %d%%。", "tformat")
-t("#Target# is surrounded by a vile flame!", "#Target#被邪恶的火焰包围", "_t")
+t("#Target# is surrounded by a vile flame!", "#Target#被邪恶的火焰包围！", "_t")
 t("+Fiery Torment", "+灼魂之罚", "_t")
 t("The black flame around #Target# dies down", "#Target#周围的黑色火焰熄灭了", "_t")
 t("-Fiery Torment", "-灼魂之罚", "_t")
@@ -1698,7 +1698,7 @@ section "tome-ashes-urhrok/data/zones/searing-halls/npcs.lua"
 t("demon", "恶魔", "entity type")
 t("minor", "小恶魔", "entity subtype")
 t("demonic clerk", "恶魔职员", "entity name")
-t("A small demon, he looks alarmed at your seeming freedom.", "一个小恶魔，他对你的自由感到非常惊惶。", "_t")
+t("A small demon, he looks alarmed at your seeming freedom.", "一个小恶魔，看到你似乎重获自由，他显得十分惊慌。", "_t")
 t("mutilator", "恶魔切割者", "entity name")
 t("A demon with 3 arms, ready to mutilate you. For experiment. Not for fun. Nope.", "一个长着三条手臂的恶魔，准备肢解你。为了实验，不是为了取乐。才不是。", "_t")
 t("investigator", "恶魔调查者", "entity name")
@@ -1754,7 +1754,7 @@ Features:
 ------------------------------------------------
 section "tome-ashes-urhrok/overload/data/chats/ashes-urhrok-walrog-pop.lua"
 
-t("Vengeance for...  companions...", "为同胞…复仇…", "_t")
+t("Vengeance for...  companions...", "为……同伴……复仇……", "_t")
 t([[As the %s falls dead, bubbles start forming beneath you, then frothing as the water grows uncomfortably warm.
 #AQUAMARINE#"Thank you...  interloper..."#WHITE# a low voice rumbles.
 #AQUAMARINE#"Two obstacles to my rule of the sea...  too cowardly to fight themselves for me to finish off the victor..."#WHITE#

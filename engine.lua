@@ -140,7 +140,7 @@ t("main", "主线", "ft-illusory-castle branch name")
 t("right", "右线", "ft-illusory-castle branch name")
 t("nil", "空", "ft-illusory-castle branch name")
 -- old translated text
-t("shortcut to chapter \"%s\"", "通向章节\"%s\"的近路", "tformat")
+t("shortcut to chapter \"%s\"", "通向章节“%s”的近路", "tformat")
 t("[actual level %d, on branch %s]", "[实际楼层%d，分支%s]", "tformat")
 t("Illusory Castle", "虚幻城堡", "_t")
 t("Something blocks the way to this chapter...", "有东西挡住了通往这一章的路……", "_t")
@@ -289,7 +289,7 @@ t("Drop items", "丢弃物品", "_t")
 t("Wield/wear items", "装备/穿戴物品", "_t")
 t("Takeoff items", "脱下物品", "_t")
 t("Use items", "使用物品", "_t")
-t("Quick switch weapons set", "快速切换武器", "_t")
+t("Quick switch weapons set", "快速切换武器组", "_t")
 
 ------------------------------------------------
 section "engine/data/keybinds/move.lua"
@@ -584,8 +584,8 @@ section "engine/engine/dialogs/AudioOptions.lua"
 
 t("Audio Options", "音频设置", "_t")
 t("Enable audio", "启用声音", "_t")
-t("Music: ", "音乐：", "_t")
-t("Effects: ", "音效：", "_t")
+t("Music: ", "音乐： ", "_t")
+t("Effects: ", "音效： ", "_t")
 
 ------------------------------------------------
 section "engine/engine/dialogs/ChatChannels.lua"
@@ -885,7 +885,7 @@ t("", "", "_t")
 ------------------------------------------------
 section "engine/engine/dialogs/Talkbox.lua"
 
-t("Say: ", "说：", "_t")
+t("Say: ", "说： ", "_t")
 t("Accept", "接受", "_t")
 t("Cancel", "取消", "_t")
 t("Target: ", "目标：", "_t")
@@ -901,7 +901,7 @@ t("", "", "_t")
 ------------------------------------------------
 section "engine/engine/dialogs/UseTalents.lua"
 
-t("Use Talents: ", "使用技能：", "tformat")
+t("Use Talents: ", "使用技能： ", "tformat")
 t([[You can bind a talent to a hotkey be pressing the corresponding hotkey while selecting a talent.
 Check out the keybinding screen in the game menu to bind hotkeys to a key (default is 1-0 plus control or shift).
 ]], [[选中技能时，按下对应的快捷键即可将其绑定。
@@ -1103,7 +1103,7 @@ t("#{italic}##UMBER#Bonus vault slots from this order: #ROYAL_BLUE#%d#{normal}#"
 t([[For every purchase of #{italic}##GREY#%s#LAST##{normal}# you gain a permanent additional vault slot.
 #GOLD##{italic}#Because why not!#{normal}#]], [[每消费 #{italic}##GREY#%s#LAST##{normal}#，你就会永久获得一个额外的在线仓库格。
 #GOLD##{italic}#为什么不呢！#{normal}#]], "_t")
-t("#{italic}##UMBER#Voratun Coins available from your donations: #ROYAL_BLUE#%d#{normal}#", "#{italic}##UMBER#可用沃瑞钽硬币数：#ROYAL_BLUE#%d#{normal}#", "_t")
+t("#{italic}##UMBER#Voratun Coins available from your donations: #ROYAL_BLUE#%d#{normal}#", "#{italic}##UMBER#捐赠所得的可用沃瑞钽硬币：#ROYAL_BLUE#%d#{normal}#", "_t")
 t([[For every donations you've ever made you have earned voratun coins. These can be spent purchasing expansions or options on the online store. This is the amount you have left, if your purchase total is below this number you'll instantly get your purchase validated, if not you'll need to donate some more first.
 #GOLD##{italic}#Thanks for your support, every little bit helps the game survive for years on!#{normal}#]], [[你的每一笔捐赠都会获得沃瑞钽硬币，可用于购买扩展包或在线商店中的商品。这里显示的是你剩余的硬币数量；如果购买总额低于此数值，购买会立即生效，否则你需要先追加捐赠。
 #GOLD##{italic}#感谢你的支持，每一分助力都能让这款游戏长久延续下去！#{normal}#]], "_t")
@@ -1127,7 +1127,7 @@ t("  (%d items in cart, %s)", "  (购物车中有%d件物品，%s)", "tformat")
 t("Cart", "购物车", "_t")
 t("Cart is empty!", "购物车是空的！", "_t")
 t([[In-game browser is inoperant or disabled, impossible to auto-install shimmer pack.
-Please go to https://te4.org/ to download it manually.]], [[无法启动游戏内浏览器，因此无法自动安装时装包。
+Please go to https://te4.org/ to download it manually.]], [[游戏内浏览器无法运行或已被禁用，无法自动安装时装包。
 请前往 https://te4.org/ 手动下载。]], "_t")
 t("Shimmer pack installed!", "时装包安装成功！", "_t")
 t([[Could not dynamically link addon to current character, maybe the installation weng wrong.
@@ -1184,7 +1184,7 @@ Make sure you have #GOLD##{bold}#Allow online events#WHITE##{normal}# in the #GO
 ]], "_t")
 t("This pack is already installed and in use for your character.", "这个包已经安装，并且正在你的角色上使用中。", "_t")
 t("You are about to use a charge of this option. You currently have %d charges remaining.", "你准备使用这个选项，这将消耗一次使用次数。你当前还剩 %d 次。", "tformat")
-t("Please wait while contacting the server...", "请稍候，正在与服务器进行通信", "_t")
+t("Please wait while contacting the server...", "请稍候，正在与服务器通信……", "_t")
 t("The option has been activated.", "选项已激活。", "_t")
 t("There was an error from the server: %s", "服务器发生错误：%s", "tformat")
 t("Online Store", "在线商店", "_t")
@@ -1218,7 +1218,7 @@ t("%s can not wear: %s.", "%s不能装备%s。", "logSeen")
 ------------------------------------------------
 section "engine/engine/interface/ActorLife.lua"
 
-t("#{bold}#%s killed %s!#{normal}#", "#{bold}#%s杀死了%s!#{normal}#", "logSeen")
+t("#{bold}#%s killed %s!#{normal}#", "#{bold}#%s杀死了%s！#{normal}#", "logSeen")
 t("something", "某物", "_t")
 t("%s attacks %s.", "%s攻击了%s。", "logSeen")
 
@@ -1667,7 +1667,7 @@ t("Game Version", "游戏版本", "_t")
 section "engine/modules/boot/dialogs/Credits.lua"
 
 t("Project Lead", "首席制作人", "_t")
-t("Lead Coder", "领衔程序设计", "_t")
+t("Lead Coder", "首席程序员", "_t")
 t("World Builders", "世界构建", "_t")
 t("Graphic Artists", "视觉艺术", "_t")
 t("Expert Shaders Design", "着色器设计专家", "_t")
