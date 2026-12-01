@@ -349,3 +349,4 @@ Gloom	黑暗光环	T.GAME.TALENT	talents	talent name	existing	core	黑暗光环�
 Radiance	光辉	T.GAME.TALENT	talents	talent name	existing	core	光辉光环技能；叙事中的普通 radiance 不按本行	
 Invisibility	隐形	T.GAME.TALENT	talents	talent name	existing	core	技能名；说明中 invisibility power 另有“隐身强度”写法，待一致性复核	
 combat veteran	战斗经验	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	技能树名保持「战斗经验」（界面显示「格斗／战斗经验」），不改为老兵类译法；2026-11-10 用户裁决	
+Sol	烈日	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Embers of Rage 高天者技能树（日光球、太阳风等）；原译“太阳”与 celestial/sun 太阳骑士技能树同名	

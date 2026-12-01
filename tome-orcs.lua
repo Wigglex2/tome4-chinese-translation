@@ -24,7 +24,7 @@ t("Made Nektosh use up the last of his power, then left the area and ignored him
 t("True Savior", "真正的救星", "achievement name")
 t("Freed all the Orc Prides without killing a single mind-controlled orc.", "释放所有兽人部落，并且不杀死任何一名被精神控制的兽人。", "_t")
 t("Mender", "修复者", "achievement name")
-t("Destroyed the bosses of the Primal Forest without killing any uncorrupted treants.", "杀死原始森林的boss，同时不杀死任何一名未腐化的树精。", "_t")
+t("Destroyed the bosses of the Primal Forest without killing any uncorrupted treants.", "杀死原始森林的Boss，同时不杀死任何一名未腐化的树精。", "_t")
 t("Sufficiently Advanced Technology", "高科技", "achievement name")
 t("Put five points into each of the tinker-crafting talents as any mage class.", "以任意法师职业，在每个蒸汽配件制造技能上各投入5点技能点。", "_t")
 t("Radiant Horrorc", "光芒恐兽人", "achievement name")
@@ -1408,7 +1408,7 @@ t("%s razor edge", "%s锐利刀片", "tformat")
 t("BODY", "躯体", "entity on slot")
 t("%s armour reinforcement", "%s装甲加固", "tformat")
 t("%s crystal edge", "%s水晶刀刃", "tformat")
-t("Deals high light damage and increases critical multiplier.", "造成大量光系伤害，增加暴击系数。", "_t")
+t("Deals high light damage and increases critical multiplier.", "造成大量光系伤害，增加暴击伤害。", "_t")
 t("flashes light on your target dealing %d damage", "闪光攻击敌人，造成%d伤害。", "tformat")
 t("%s crystal plating", "%s水晶镀层", "tformat")
 t("armor", "护甲", "entity type")
@@ -1443,7 +1443,7 @@ t("remove %d magical effects and grants a fiery aura (%s fire, light and lightni
 t("%s water salve", "%s静水药剂", "tformat")
 t("remove %d mental effects and grants a water aura (%s blight, mind and acid affinity).", "清除%d项精神负面效果并制造静水光环，获得%s枯萎、精神和酸性伤害亲和。", "tformat")
 t("%s unstoppable force salve", "%s势不可挡药剂", "tformat")
-t("increases all saves by %d and healing factor by half", "增加全豁免%d点，并使治疗系数提高该数值的一半（按百分比计）", "_t")
+t("increases all saves by %d and healing factor by half", "增加所有豁免%d点，并使治疗系数提高该数值的一半（按百分比计）", "_t")
 t("armor", "护甲", "entity type")
 t("light", "轻甲", "entity subtype")
 t("Life Support Suit", "生命支持服", "entity name")
@@ -1489,7 +1489,7 @@ If you're very careful.]], [[这套鞋子似乎是被一位具有……创造力
 大概吧。
 只要你非常非常小心。]], "_t")
 t("These boots have a %d%% chance to fail to operate properly (reduced by Cunning).", "这套鞋子有%d%%几率无法正常运作（随灵巧降低）。", "tformat")
-t("jump to a nearby location within range %d, blasting everything within radius 2 (%d burning fire damage, 2 tile knockback) of the jump point and within radius 3 (%d burning fire damage, 3 tile knockback) of the landing point (damage based on Cunning)", "跳向半径%d格范围内的地点，轰炸起跳点附近半径2格范围内的一切目标 (%d 火焰燃烧伤害，击退2格)以及落地点附近半径3格范围内的一切目标 (%d 火焰燃烧伤害，击退3格)（伤害随灵巧值提升）", "tformat")
+t("jump to a nearby location within range %d, blasting everything within radius 2 (%d burning fire damage, 2 tile knockback) of the jump point and within radius 3 (%d burning fire damage, 3 tile knockback) of the landing point (damage based on Cunning)", "跳向半径%d格范围内的地点，轰炸起跳点附近半径2格范围内的一切目标 (%d 火焰燃烧伤害，击退2格)以及落地点附近半径3格范围内的一切目标 (%d 火焰燃烧伤害，击退3格)（伤害随灵巧提升）", "tformat")
 t("#LIGHT_RED#You see no place to land near there.", "#LIGHT_RED#附近没有可以着陆的地点。", "logPlayer")
 t("#Source# ignites %s %s, creating a #LIGHT_RED#blast of fire#LAST# that %s!", "#Source#点燃了%s%s，创造出一股#LIGHT_RED#火焰爆炸#LAST#%s！", "logCombat")
 t("engulfs %s spectacularly", "，壮观的火焰吞没了%s", "tformat")
@@ -1498,7 +1498,7 @@ t("#Source# lands in a #LIGHT_RED#firey explosion#LAST#!", "#Source#在#LIGHT_RE
 t("Assassin's Surprise", "暗杀奇袭", "entity name")
 t("glistening steel gauntlets", "闪耀光辉的钢铁手套", "_t")
 t("These steel gauntlets feature a hidden contraption embedded in the left index finger that fires poisonous bolts.", "这对钢铁手套的左手食指中藏有一个能发射毒箭的精巧机关。", "_t")
-t("fire a poisonous bolt out to range %d that deals %d nature damage and afflicts the target with crippling poison (%d%% fail chance) that deals %d addition nature damage over %d turns (damage based on Cunning)", "发射一支射程最远为 %d 格的毒箭，造成 %d 点自然伤害，并使目标感染致残毒素（%d%% 使用技能失败几率），在 %d 回合内造成 %d 点额外自然伤害（伤害受灵巧值加成）", "tformat", {1,2,3,5,4})
+t("fire a poisonous bolt out to range %d that deals %d nature damage and afflicts the target with crippling poison (%d%% fail chance) that deals %d addition nature damage over %d turns (damage based on Cunning)", "发射一支射程最远为 %d 格的毒箭，造成 %d 点自然伤害，并使目标感染致残毒素（%d%% 使用技能失败几率），在 %d 回合内造成 %d 点额外自然伤害（伤害受灵巧加成）", "tformat", {1,2,3,5,4})
 t("#Source# fires a bolt of #GREEN#poison#LAST# at #target# from %s %s!", "#Source#使用%s%s朝#target#发射#GREEN#毒液#LAST#！", "logCombat")
 t("something", "某物", "_t")
 t("Nacrush's Decimator", "纳克拉什的屠杀者", "entity name")
@@ -1659,7 +1659,7 @@ t("You move 3 spaces at once.", "一次走3格。", "_t")
 t("Band of Protection", "守护腰带", "entity name")
 t("reinforced belt", "强化的腰带", "_t")
 t("This belt utilizes an enchanted gem to focus a burst of steam into a powerful barrier.", "这条腰带利用一颗附魔宝石，将喷涌的蒸汽聚集为一道强力屏障。", "_t")
-t("generate a personal shield that absorbs up to %d damage and damages attackers striking the wearer for %d fire damage while it lasts (based on Cunning)", "产生护盾，吸收至多%d伤害；护盾持续期间，近战攻击穿戴者的敌人会受到%d火焰伤害（基于灵巧值）", "tformat")
+t("generate a personal shield that absorbs up to %d damage and damages attackers striking the wearer for %d fire damage while it lasts (based on Cunning)", "产生护盾，吸收至多%d伤害；护盾持续期间，近战攻击穿戴者的敌人会受到%d火焰伤害（基于灵巧）", "tformat")
 t("%s summons a barrier of steam from %s %s!", "%s使用%s%s召唤出蒸汽屏障！", "logSeen")
 t("Viletooth", "恶毒锯齿", "entity name")
 t("rusted steamsaw", "生锈的蒸汽链锯", "_t")
@@ -1759,7 +1759,7 @@ The circuit will do one of:
 ]], [[当你释放科技法术的时候，你有20%几率（释放普通法术的时候几率为10%）激活长袍内部的防御电路。
 防御电路会带来以下效果之一：
 #AQUAMARINE#如果近战范围内有超过一个敌人#LAST#：将所有敌人传送走
-#AQUAMARINE#如果生命值在50%以下#LAST#：提升所有抗性20%，持续5回合
+#AQUAMARINE#如果生命值在50%以下#LAST#：提升全部抗性20%，持续5回合
 #AQUAMARINE#如果蒸汽值低于20#LAST#：超载奥术发电机，每10点法力值额外产生4蒸汽，持续5回合
 #AQUAMARINE#其他情况#LAST#：重置目前剩余冷却时间最长的法术的冷却时间
 ]], "_t")
@@ -3915,7 +3915,7 @@ t("No medical injector available, values are indicative only.", "没有可用的
 section "tome-orcs/data/talents/celestial/celestial-empyreal.lua"
 
 t("celestial", "天空", "talent category")
-t("Sol", "太阳", "talent type")
+t("Sol", "烈日", "talent type")
 t("Cosmic", "宇宙", "talent type")
 t("Energies", "能量", "talent type")
 t("Reflection", "反射", "talent type")
@@ -3987,7 +3987,7 @@ t("Mirror Self", "自我镜像", "talent name")
 t("Mirror Image (%s)", "镜像 (%s)", "tformat")
 t("A cloned image of you.", "你的克隆影像。", "_t")
 t("Mirror Self", "自我镜像", "_t")
-t("Summons a clone for %d turns which casts all the spells you cast, dealing %d%% damage and having %d%% health. Additionally, all light damage the clone deals becomes darkness damage and all darkness damage becomes light damage.", "召唤一个镜像，持续 %d 回合。镜像会施放你施放的所有法术，造成 %d%% 的伤害，并拥有 %d%% 的生命值。此外，镜像造成的所有光伤害转换为暗影伤害，所有暗影伤害转换为光伤害。", "tformat")
+t("Summons a clone for %d turns which casts all the spells you cast, dealing %d%% damage and having %d%% health. Additionally, all light damage the clone deals becomes darkness damage and all darkness damage becomes light damage.", "召唤一个镜像，持续 %d 回合。镜像会施放你施放的所有法术，造成 %d%% 的伤害，并拥有 %d%% 的生命值。此外，镜像造成的所有光系伤害转换为暗影伤害，所有暗影伤害转换为光系伤害。", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/celestial/sol.lua"
@@ -4034,7 +4034,7 @@ t([[Gaze at your foes and turn them to stone for %d turns.
 		被石化的生物无法行动或恢复生命，而且非常脆弱。
 		如果一次攻击对被石化生物造成超过其生命值 30%% 的伤害，它就会碎裂并被摧毁。
 		被石化生物对火焰和闪电具有极高抗性，对物理攻击也具有一定抗性。
-		此法术可能无法作用于具有震慑抵抗、石化免疫的生物或某些首领。]], "tformat")
+		此法术可能无法作用于具有震慑抵抗、石化免疫的生物或某些Boss。]], "tformat")
 t("Gnashing Maw", "撕咬", "talent name")
 t([[Hits the target with your weapon, doing %d%% damage. If the attack hits, the target's Accuracy is reduced by %d for %d turns.
 		Accuracy reduction chance increases with your Physical Power.]], [[用武器攻击目标，造成 %d%% 伤害。若攻击命中，目标的命中降低 %d 点，持续 %d 回合。
@@ -4159,10 +4159,10 @@ t("Resilient Body", "坚韧身躯", "talent name")
 t([[Your yeti's body is very resilient to detrimental effects.
 		Each time you are hit by a physical, magical, or mental detrimental effect your body reacts with a burst of healing.
 		This effect heals for %d and can only occur up to 3 times per turn.
-		It increases with your Constitution stat.]], [[你的雪人身躯面对负面状态十分坚韧。
-		每当你被物理、魔法或精神负面状态击中时，你的身体会反射性地触发恢复之力。
+		It increases with your Constitution stat.]], [[你的雪人身躯面对负面效果十分坚韧。
+		每当你被物理、魔法或精神负面效果击中时，你的身体会反射性地触发恢复之力。
 		这个效果会治疗你 %d 生命值，且每回合最多触发 3 次。
-		治疗值会受体质值加成。]], "tformat")
+		治疗值会受体质加成。]], "tformat")
 t("Mindwave", "脑波冲击", "talent name")
 t([[You willingly fry a few parts of your yeti's brain to trigger a huge psionic blast in cone of radius %d.
 		Any foes caught in the blast will suffer %0.2f mind damage and be confused (35%% power) for %d turns.
@@ -4222,7 +4222,7 @@ t("Negative Biofeedback", "负反馈", "talent name")
 t([[Any time you deal damage with a psionic ability you incur a negative biofeedback in your foes, stacking up to %d times for 5 turns.
 		Each stack reduces their physical save by %d, defense and armour by %d.
 		This effect may only occur once per turn.]], [[每当你使用精神技能造成伤害时，你对你的敌人施加一个负反馈，能叠加至 %d 层并持续 5 回合。
-		每层都会使其物理豁免降低 %d 点，闪避与护甲降低 %d 点。
+		每层都会使其物理豁免降低 %d 点，闪避与护甲值降低 %d 点。
 		这个效果每回合只能作用于一个目标，但同一目标在该回合内可多次叠层。]], "tformat")
 
 ------------------------------------------------
@@ -4247,7 +4247,7 @@ t("You must have either a psionic damage shield active or Improved Gestalt avail
 t([[Instantly channel all of your remaining steam to replenish your psi energies and either enhance your active psionic damage shield or trigger a new one.
 		The (new or existing) shield duration is increased by 3 turns and its power is boosted by %d%% of the steam used.
 		You restore psi equal to %d%% of the steam used.
-		This talent requires Gestalt to be active and either an active psionic damage shield or Improved Gestalt off cooldown.]], [[瞬间引导你剩余的所有蒸汽来补充你的灵能并强化已激活的精神护盾或制造一个新的精神护盾。
+		This talent requires Gestalt to be active and either an active psionic damage shield or Improved Gestalt off cooldown.]], [[瞬间引导你剩余的所有蒸汽来补充你的灵能值并强化已激活的精神护盾或制造一个新的精神护盾。
 		护盾的持续时间会增加 3 回合，并能额外吸收相当于所消耗蒸汽量 %d%% 的伤害。
 		你回复相当于所消耗蒸汽量 %d%% 的灵能。
 		此技能需要格式塔处于激活状态，并且有一个精神护盾或强化格式塔不在冷却中。]], "tformat")
@@ -4368,10 +4368,10 @@ t([[You imbue a steamsaw with arcane and temporal forces, making it spin very fa
 
 		#{italic}#When you first learn this talent you also learn the Steamsaw tinker creation if you didn't already know it.#{normal}#
 		]], [[你把奥术和时空能量注入一把蒸汽链锯，让它绕着你的腰飞速旋转（无视装备需求）。
-		链锯的高速旋转扰乱了你周围的时空，使你的法术强度最多提高 %d， 法术暴击率最多提高 %d， 法力回复最多提高 %0.1f （取决于蒸汽链锯的材质等级）。
+		链锯的高速旋转扰乱了你周围的时空，使你的法术强度最多提高 %d， 法术暴击率最多提高 %d， 法力值回复最多提高 %0.1f （取决于蒸汽链锯的材质等级）。
 		对你造成伤害的近战攻击命中时，会自动触发一次必定命中的蒸汽链锯反击，造成 %d%% 玄机（奥术和时空）武器伤害；同一攻击者每回合至多触发一次。
 		使用这种方法装备的蒸汽链锯会提供与正常装备时相同的属性加成，但你不能使用它来格挡。
-		增加蒸汽链锯的武器伤害 %d%%， 并在使用蒸汽链锯时用魔力值代替力量值计算伤害。
+		增加蒸汽链锯的武器伤害 %d%%， 并在使用蒸汽链锯时用魔力值代替力量计算伤害。
 		如果你激活了以太之体，所有科技法术：玄机系的技能都可以在其持续期间使用，并且所有玄机伤害都会转化为纯净的奥术伤害。
 
 		#{italic}#当你第一次学会这一技能的时候，如果你还没有掌握蒸汽链锯的配方，你还会同时学会这一配方。#{normal}#
@@ -4601,7 +4601,7 @@ t("Net Projector", "束网弹射器", "talent name")
 t("%s resists the net.", "%s抵抗了束网。", "logSeen")
 t([[Sends a lightly electrified net of radius 2 toward a target, all creatures caught inside will be pinned in place for 5 turns.
 		While the electricity is not enough to do damage it does shock their body, reducing all resistances by %d%%.]], [[向目标发射一张半径 2 格的轻微带电网，范围内的所有敌人会被定身 5 回合。
-		电流虽不足以造成伤害，却会电击它们的身体，使所有抗性降低 %d%%。]], "tformat")
+		电流虽不足以造成伤害，却会电击它们的身体，使全部抗性降低 %d%%。]], "tformat")
 t("Sawfield", "飞锯领域", "talent name")
 t([[For 4 turns many small saws circle around the target in radius %d, making any creature caught inside bleed for %0.2f physical damage.
 		Damage increases with your steampower.]], [[在目标周围半径 %d 格内释放大量小型飞锯，持续 4 回合，使其中的所有生物流血并受到 %0.2f 点物理伤害。
@@ -4615,7 +4615,7 @@ t("@Source@ tessellates @hisher@ cloak!", "@Source@在@hisher@披风上布满金
 t("You require a cloak to use this talent.", "你需要有披风才能使用这一技能。", "logPlayer")
 t([[You tessellate your cloak with small pieces of metal, providing %d damage reduction against all attacks.
 		The myriad metal scraps also help against incoming projectiles, providing a %d%% chance of deflecting them to a nearby spot.]], [[在披风上布满小块金属，对所有攻击提供 %d 的伤害减免。
-		大量的金属碎片还能帮助抵御飞来的投射物，有 %d%% 的概率将其偏转至附近的位置。]], "tformat")
+		大量的金属碎片还能帮助抵御飞来的投射物，有 %d%% 的几率将其偏转至附近的位置。]], "tformat")
 t("Cloak Gesture", "披风花招", "talent name")
 t("@Source@ weaves @hisher@ cloak!", "@Source@挥舞@hisher@披风！", "_t")
 t([[With a gesture of your cloak, you drop a small incendiary device in front of you, creating a wall of thick steam of %d length that burns creatures passing it for %0.2f fire damage and blocks sight for 5 turns.
@@ -4701,7 +4701,7 @@ t("Grinding Shield", "利齿护盾", "talent name")
 t([[Spin your saws wildly around you to create a wall of steamy sawteeth.
 		All melee damage against you is reduced by %d%%, you have %d%% chance to evade projectiles and you can never take a blow that deals more than %d%% of your max life.
 		#{italic}#Split their bones on the saws of death!#{normal}#]], [[围绕自身快速旋转链锯，形成一堵由链锯齿构成的墙壁。
-		你受到的所有近战伤害降低 %d%%， 有 %d%% 的概率回避投射物，并且受到的一击伤害不会超过最大生命值的 %d%%。
+		你受到的所有近战伤害降低 %d%%， 有 %d%% 的几率回避投射物，并且受到的一击伤害不会超过最大生命值的 %d%%。
 		#{italic}#用死亡链锯拆了他们的骨头！#{normal}#]], "tformat")
 t("Punishment", "惩戒", "talent name")
 t("#CRIMSON#%s unleashes a punishing strike for %d%% bonus damage!", "#CRIMSON#%s释放一次惩罚打击，造成%d%%额外伤害！", "logSeen")
@@ -4732,7 +4732,7 @@ t("Endless Endurance", "永不疲倦", "talent name")
 t([[Working long hours at a forge has made you incredibly slow to tire and given you endless vitality.
 		Your healing factor is increased by %d%% and your life regeneration by %0.2f.
 		Stopping you is nearly impossible; your pinning resistance is increased by %d%%.]], [[长时间的锻造工作让你拥有不可思议的持久力和无尽的活力。
-		你的治疗系数增加 %d%%， 生命恢复增加 %0.2f。
+		你的治疗系数增加 %d%%， 生命回复增加 %0.2f。
 		几乎没有什么能拦住你，定身抗性增加 %d%%。]], "tformat")
 t("Life in the Flames", "浴火而生", "talent name")
 t([[Slaving for many years at the forge has made you more resilient to physical pain and fire burns.
@@ -4768,8 +4768,8 @@ t([[You swap your bullets for more massive ones for %d turns.
 		When striking a creature, these bullets have a %d%% chance of knocking it back 3 tiles and a %d%% chance of stunning it for 3 turns.
 		The chances to knockback and stun increase with your Steampower.
 		Only one bullet enhancement can be used at once.]], [[为了提高子弹的冲击力，换用了巨型子弹。
-		接下来的 %d 回合内，你的子弹击中时有 %d%% 概率击退目标 3 格，同时有 %d%% 概率震慑目标 3 回合。
-		击退和震慑概率受蒸汽强度影响。
+		接下来的 %d 回合内，你的子弹击中时有 %d%% 几率击退目标 3 格，同时有 %d%% 几率震慑目标 3 回合。
+		击退和震慑几率受蒸汽强度影响。
 		一次只能使用一种弹药强化能力。]], "tformat")
 t("Combustive Bullets", "爆炸子弹", "talent name")
 t([[You coat your bullets with flammable materials, for the next %d turns each bullet will explode when it hits its target, dealing %0.2f fire damage to all foes within radius 2 (most of your shooting talents fire two bullets at once).
@@ -4794,7 +4794,7 @@ t([[Continuously swing your steamsaws around you, dealing %d%% weapon damage to 
 		Damage avoidance chance increases with Steampower.
 		#{italic}#Make the metal talk!#{normal}#]], [[持续挥舞你的链锯，每回合你首次近战命中时对周围敌人造成 %d%% 武器伤害。
 		你狂乱的动作使你很难被命中， %d%% 几率无视伤害。
-		伤害无效概率随蒸汽强度提高。
+		伤害无效几率随蒸汽强度提高。
 		#{italic}#感受金属之怒吧！#{normal}#]], "tformat")
 t("Overcharge Saws", "链锯过载", "talent name")
 t([[You temporarily overcharge the saw motors, increasing the effective talent level of all saw talents by %d%% for %d turns.
@@ -4836,7 +4836,7 @@ t([[Allows you to create therapeutic tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[允许你制造 %d 等级的治疗学配件。
 		你将在 1 级时学会一个新配方。
-		之后每提升一个技能等级，你有 20%% 的概率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
+		之后每提升一个技能等级，你有 20%% 的几率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
 		%s]], "tformat")
 t("Chemistry", "化学", "talent name")
 t([[Allows you to create chemical tinkers of level %d.
@@ -4844,7 +4844,7 @@ t([[Allows you to create chemical tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[允许你制造 %d 等级的化学配件。
 		你将在 1 级时学会一个新配方。
-		之后每提升一个技能等级，你有 20%% 的概率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
+		之后每提升一个技能等级，你有 20%% 的几率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
 		%s]], "tformat")
 t("Explosives", "爆炸学", "talent name")
 t([[Allows you to create explosive tinkers of level %d.
@@ -4852,7 +4852,7 @@ t([[Allows you to create explosive tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[允许你制造 %d 等级的爆炸学配件。
 		你将在 1 级时学会一个新配方。
-		之后每提升一个技能等级，你有 20%% 的概率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
+		之后每提升一个技能等级，你有 20%% 的几率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
 		%s]], "tformat")
 t("Steam Power", "蒸汽动力", "talent name")
 t("Increases the efficiency of all steamtech you operate, granting %d steampower.", "提高所有蒸汽设备的效果，获得 %d 点蒸汽强度。", "tformat")
@@ -4919,7 +4919,7 @@ t([[Fire a psionic-enhanced shot at a foe doing %d%% mind weapon damage and infe
 		Each turn the worm will do %0.2f mind damage and restore %d psi to you, double if stunned or feared.
 		Also each turn the worm has 25%% chances to spread to a nearby foe in radius 3.
 		When a creature infected by Psy Worm dies it spreads to all enemies in a radius of 3.]], [[对一个敌人进行一次灵能强化射击，造成 %d%% 精神武器伤害，同时使目标感染持续 8 回合的灵能蠕虫。
-		蠕虫每回合造成 %0.2f 精神伤害，并为你回复 %d 点灵能；若目标被震慑或恐惧，效果翻倍。
+		蠕虫每回合造成 %0.2f 精神伤害，并为你回复 %d 点灵能值；若目标被震慑或恐惧，效果翻倍。
 		此外，蠕虫每回合有 25%% 几率传播给宿主半径 3 格内所有尚未感染的敌人。
 		感染灵能蠕虫的生物死亡时，蠕虫会传播给半径 3 格内的所有敌人。]], "tformat")
 t("No Hope", "无助深渊", "talent name")
@@ -4958,7 +4958,7 @@ t("Emergency Steam Purge", "紧急蒸汽排出", "talent name")
 t([[You open all steam valves at once, releasing a radius %d wave of superheated steam around yourself which deals %0.2f fire damage (but can not be a critical hit).
 		If you had at least 35 steam, the vapours will be so hot that they can burn sensory organs, blinding affected creatures for %d turns.
 		The effects scale with your current steam value; at 1 steam they are only 15%% as effective as at 50 or more (current factor %d%%).]], [[你同时打开所有蒸汽阀，在自身周围释放半径 %d 的过热蒸汽波，造成 %0.2f 火焰伤害（无法暴击）。
-		若你有至少 35 点蒸汽，气体的温度将变得极高，能烧伤感知器官，令受影响的生物目盲 %d 回合。
+		若你有至少 35 点蒸汽，气体的温度将变得极高，能烧伤感知器官，令受影响的生物致盲 %d 回合。
 		效果受当前蒸汽值加成。1 点蒸汽值时，强度约为 50 点或更高蒸汽值时的 31%%（当前强度系数 %d%%）。]], "tformat")
 t("Innovation", "创新", "talent name")
 t([[Your knowledge of physical laws allows you to use and improve equipment in ways their creators never dreamed.
@@ -5244,7 +5244,7 @@ section "tome-orcs/data/talents/steam/magnetism.lua"
 t("Static Shock", "静电震击", "talent name")
 t([[Using your Block talent surrounds you and your minions in a static barrier for 4 turns, increasing all resistances by %d%%. If an enemy deals damage to you or your minions, the barrier will shock them for %d%% of your shield damage.
 		This effect cannot damage the same target more than once per turn, and will not interact with Counterstrike.
-You now also use your Cunning in place of Strength when equipping shields as well as when calculating shield damage.]], [[当你使用格挡技能的时候，你会在自己和你的炮台身边产生一个静电屏障，增加所有抗性 %d%%， 持续 4 回合。如果有敌人对你或炮台造成伤害，屏障会电击它们，造成 %d%% 盾牌伤害。
+You now also use your Cunning in place of Strength when equipping shields as well as when calculating shield damage.]], [[当你使用格挡技能的时候，你会在自己和你的炮台身边产生一个静电屏障，增加全部抗性 %d%%， 持续 4 回合。如果有敌人对你或炮台造成伤害，屏障会电击它们，造成 %d%% 盾牌伤害。
 		这一效果每回合对同一目标最多造成一次伤害，且不会与反击效果相互作用。
 装备盾牌时，你以灵巧代替力量满足属性需求；计算盾牌伤害时，也以灵巧代替力量。]], "tformat")
 t("Magnetic Field", "磁性力场", "talent name")
@@ -5265,7 +5265,7 @@ t("Lightning Web", "闪电之网", "talent name")
 t("lightning web", "闪电之网", "_t")
 t([[Project a radius 3 electric field from your shield lasting %d turns. Enemies within this field will take an automatic shield strike for %d%% lightning damage each turn, while allies will gain flat damage reduction equal to %d%% (%d) of block value.
 		All damage reduced by this effect will be stored for Capacitor Discharge.]], [[从盾牌投射一道半径 3 格、持续 %d 回合的电场。电场内的敌人每回合会自动受到一次盾牌攻击，造成 %d%% 闪电盾牌伤害；盟友则获得相当于格挡值 %d%% （%d） 的固定伤害减免。
-		此效果减免的全部伤害都会为“电力放出”储存。]], "tformat")
+		此效果减免的所有伤害都会为“电力放出”储存。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/mecharachnid.lua"
@@ -5342,7 +5342,7 @@ t("#Target# resists the pincer strike from #Source#!", "#Target#抵抗了#Source
 t("You strike the target with your tailsaw for %d%% damage. If this hits, you attempt to clamp them with your pincers for %d turns. This pins, reduces their attack, spell and mind speed by %d%%, and lets you make a free, unavoidable strike with your tailsaw against them each turn for %d%% damage. This ends if you move more than 1 tile from the target.", "你用尾部蒸汽链锯攻击目标，造成 %d%% 伤害。若命中，你会尝试用钳爪将目标钳制 %d 回合，使其定身，并使其攻击、法术和精神速度降低 %d%%。 在此期间，你每回合都会用尾部蒸汽链锯对其发动一次额外且无法闪避的攻击，造成 %d%% 伤害。若你与目标的距离超过 1 格，该效果结束。", "tformat")
 t("Automated Repair System", "自动修复系统", "talent name")
 t([[On falling below 0 life, you engage an automated repair mode. While in this mode you cannot act, but can survive below -%d life, heal for %0.1f life each turn and have all resistances increased by %d%%. This will last until you are destroyed or until you are fully healed.
-		This effect has a cooldown.]], [[当生命值降低到 0 点以下的时候，你会启动自动修理模式。在自动修理模式下，你不能活动，生命值下限为 -%d， 每回合恢复 %0.1f 生命值，并且所有抗性增加 %d%%。 这一效果直到你的生命值完全恢复或者你被摧毁才会终止。
+		This effect has a cooldown.]], [[当生命值降低到 0 点以下的时候，你会启动自动修理模式。在自动修理模式下，你不能活动，生命值下限为 -%d， 每回合恢复 %0.1f 生命值，并且全部抗性增加 %d%%。 这一效果直到你的生命值完全恢复或者你被摧毁才会终止。
 		这一效果具有冷却时间。]], "tformat")
 t("Gauss Cannon", "电磁炮", "talent name")
 t("You require a tail-mounted steamgun for this talent.", "你必须在尾部安装蒸汽枪才能使用这一技能。", "logPlayer")
@@ -5499,7 +5499,7 @@ t([[Shatters the mind of your victim, giving you full control over its actions f
 		This effect does not work on rares, bosses, or undead.
 		.]], [[粉碎受害者的心智，使你完全控制其行动 6 回合。
 		当效果结束时，你抽离自己的思维，受害者的身体随之倒地死亡。
-		稀有怪、boss、亡灵不受控制。
+		稀有怪、Boss、亡灵不受控制。
 		.]], "tformat")
 t("Shocking Touch", "电击之触", "talent name")
 t([[Touch a creature to release a nasty electrical charge into them, doing %0.2f lightning damage.
@@ -5648,7 +5648,7 @@ t([[You fire a special corrosive shot with your steamgun(s) at a target for %d%%
 		The acid released by the shot will also corrode the target, reducing its accuracy, defense and armour by %d.
 		This talent does not use ammo as it is the ammo.
 		Corrosion strength scales with Steampower.]], [[你用蒸汽枪向目标发射一枚特殊腐蚀弹，造成 %d%% 酸性武器伤害。
-		弹丸释放的酸液还会腐蚀目标，使其命中、闪避和护甲降低 %d 点。
+		弹丸释放的酸液还会腐蚀目标，使其命中、闪避和护甲值降低 %d 点。
 		此技能不会消耗弹药，因为弹丸本身就是弹药。
 		腐蚀强度随蒸汽强度提升。]], "tformat")
 t("Toxic Shell", "毒性弹", "talent name")
@@ -5690,7 +5690,7 @@ t([[Allows you to create smithed tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[允许你制造 %d 等级的铁匠配件。
 		你将在 1 级时学会一个新配方。
-		之后每提升一个技能等级，你有 20%% 的概率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
+		之后每提升一个技能等级，你有 20%% 的几率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
 		%s]], "tformat")
 t("Mechanical", "机械", "talent name")
 t([[Allows you to create mechanical tinkers of level %d.
@@ -5698,7 +5698,7 @@ t([[Allows you to create mechanical tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[允许你制造 %d 等级的机械配件。
 		你将在 1 级时学会一个新配方。
-		之后每提升一个技能等级，你有 20%% 的概率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
+		之后每提升一个技能等级，你有 20%% 的几率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
 		%s]], "tformat")
 t("Electricity", "电力", "talent name")
 t([[Allows you to create electrical tinkers of level %d.
@@ -5706,7 +5706,7 @@ t([[Allows you to create electrical tinkers of level %d.
 		Each other talent level, you have a 20%% chance to learn one more random schematic, if you have not gained it by level 5 you are guaranteed it (unless all are known).
 		%s]], [[允许你制造 %d 等级的电力配件。
 		你将在 1 级时学会一个新配方。
-		之后每提升一个技能等级，你有 20%% 的概率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
+		之后每提升一个技能等级，你有 20%% 的几率再学会一个随机配方；如果到 5 级仍未学会，则必定学会（除非已学会全部配方）。
 		%s]], "tformat")
 t("Compact Steam Tank", "蒸汽容量强化", "talent name")
 t("Increases the capacity of your steam tank by %d.", "增加你的蒸汽容量 %d。", "tformat")
@@ -5901,7 +5901,7 @@ t("Not enough space to summon!", "没有足够的空间召唤！", "logPlayer")
 t("steamgun turret", "蒸汽枪炮台", "_t")
 t("An automated turret equipped with a steamgun.", "一个装备蒸汽枪的自动炮台。", "_t")
 t("Turret", "炮台", "_t")
-t("Deploy a turret mounted with a steamgun that fires at foes within range for %d%% steamgun damage. The turret gains +%d Dexterity, Constitution and Cunning and %0.2f Steamgun Mastery.", "部署一个装备蒸汽枪的炮台，会自动射击射程内的敌人，造成 %d%% 蒸汽枪伤害。炮台具有 +%d 额外敏捷、体质、灵巧值和 %0.2f 蒸汽枪掌握。", "tformat")
+t("Deploy a turret mounted with a steamgun that fires at foes within range for %d%% steamgun damage. The turret gains +%d Dexterity, Constitution and Cunning and %0.2f Steamgun Mastery.", "部署一个装备蒸汽枪的炮台，会自动射击射程内的敌人，造成 %d%% 蒸汽枪伤害。炮台具有 +%d 额外敏捷、体质、灵巧和 %0.2f 蒸汽枪掌握。", "tformat")
 t("Rocket Launcher", "火箭发射器", "talent name")
 t("You require a steamgun for this talent.", "你需要一把蒸汽枪才能使用这一技能。", "logPlayer")
 t("Fire a missile dealing steamgun damage as fire in radius 2.", "发射导弹，在 2 格范围内造成火焰蒸汽枪伤害。", "tformat")
@@ -5910,7 +5910,7 @@ t("Gain a second steamgun that deals %d%% damage.", "获得第二把蒸汽枪，
 t("Flame Turret", "火焰炮台", "talent name")
 t("flame turret", "火焰炮台", "_t")
 t("An automated turret equiped with a flamethrower.", "一个装备火焰喷射器的自动炮台。", "_t")
-t("Deploy a turret mounted with a flamethrower, scorching nearby targets. The turret gains +%d Dexterity, Constitution and Cunning.", "部署一个装备喷火器的炮台，会灼烧周围的敌人。炮台具有 +%d 额外敏捷、体质和灵巧值。", "tformat")
+t("Deploy a turret mounted with a flamethrower, scorching nearby targets. The turret gains +%d Dexterity, Constitution and Cunning.", "部署一个装备喷火器的炮台，会灼烧周围的敌人。炮台具有 +%d 额外敏捷、体质和灵巧。", "tformat")
 t("Flamethrower", "火焰喷射器", "talent name")
 t([[Throw a cone of flame with radius %d, dealing %0.2f fire damage.
 		The damage will increase with your Steampower.]], [[喷射出半径 %d 格扇形的火焰，造成 %0.2f 火焰伤害。
@@ -5922,7 +5922,7 @@ t([[Project a radius %d vortex of superheated air, dealing %0.2f fire damage and
 t("Medic Turret", "医疗炮台", "talent name")
 t("medic turret", "医疗炮台", "_t")
 t("An automated turret emitting a healing mist.", "一个可以喷射治疗迷雾的自动炮台。", "_t")
-t("Deploy a turret that emits a healing mist in radius 3. The turret gains +%d Dexterity, Constitution and Cunning.", "部署一个在 3 格范围内喷出治疗之雾的炮台。炮台具有 +%d 额外敏捷、体质和灵巧值。", "tformat")
+t("Deploy a turret that emits a healing mist in radius 3. The turret gains +%d Dexterity, Constitution and Cunning.", "部署一个在 3 格范围内喷出治疗之雾的炮台。炮台具有 +%d 额外敏捷、体质和灵巧。", "tformat")
 t("Overclock", "炮台超载", "talent name")
 t([[Send a surge of power into all turrets in sight, extending their duration by %d turns and granting them a charged shield absorbing %d damage for 10 turns. While the shield holds, each turn the turret will project a bolt of lightning dealing %0.2f lightning damage to a random enemy in radius 6, with a 25%% chance to daze.
 		The effects will increase with your Steampower.]], [[向你召唤的所有炮台注入能量（不受视野限制），使其持续时间延长 %d 回合，并获得一个吸收 %d 伤害的护盾，持续 10 回合。在护盾消失之前，每个炮台每回合都会向半径 6 格内的随机敌人发射闪电弹，造成 %0.2f 闪电伤害，并有 25%% 的几率眩晕敌人。
@@ -5939,7 +5939,7 @@ t("Hunker Down", "炮台守卫", "talent name")
 t("guardian turret", "守卫炮台", "_t")
 t("An advanced turret equipped with dual steamguns.", "一个装备双蒸汽枪的高级炮台。", "_t")
 t([[Deploy a defensive emplacement around you, summoning 2 guardian turrets in adjacent tiles for %d turns. Guardian turrets redirect %d%% of all damage taken by other adjacent allies (other than fellow guardian turrets) to themselves, and each is armed with a powerful turret capable of firing piercing bullets.
-			Guardian Turrets gain %0.2f ranks in Steamgun Mastery based on your Hunker Down talent level.]], [[在身边部署防御阵地，在相邻格召唤 2 个守卫炮台，持续 %d 回合。守卫炮台会将身边其他盟友（不含其他守卫炮台）所受全部伤害的 %d%% 转移到自己身上，并且各自装备有能发射贯穿子弹的强力炮台。
+			Guardian Turrets gain %0.2f ranks in Steamgun Mastery based on your Hunker Down talent level.]], [[在身边部署防御阵地，在相邻格召唤 2 个守卫炮台，持续 %d 回合。守卫炮台会将身边其他盟友（不含其他守卫炮台）所受所有伤害的 %d%% 转移到自己身上，并且各自装备有能发射贯穿子弹的强力炮台。
 			守卫炮台获得 %0.2f 级蒸汽枪掌握，等级取决于你的炮台守卫技能等级。]], "tformat")
 t("Gauss Cannon", "电磁炮", "talent name")
 t("Fire your twin-linked gauss cannons, dealing 100%% steamgun damage as lightning in a piercing beam that bypasses all armor. This does not harm friendly targets.", "发射你的双联电磁炮，在一条贯穿直线上造成 100%% 闪电蒸汽枪伤害，无视护甲。这一效果不会伤害友好目标。", "tformat")
@@ -5966,7 +5966,7 @@ t([[You are adept at wreaking havoc onto your foes!
 		任何时候你对一个生物造成伤害，你会对它施加灾祸临近效果，持续20回合。
 		每次你（或其他任何人）尝试对这个生物施加越层效果时，也将尝试施加其他两个越层效果。
 		此外，你的物理，蒸汽，法术和精神强度增加 %d。
-		强度增加值受灵巧值加成。]], "tformat")
+		强度增加值受灵巧加成。]], "tformat")
 t("Rak'Shor's Cunning", "拉克·肖的狡诈", "talent name")
 t("Quaffed the Blood of Undeath, not already undead and not antimagic.", "喝下不死之血，不是不死族，也不是反魔。", "_t")
 t("Rak'Shor's Cunning", "拉克·肖的狡诈", "_t")
@@ -6082,9 +6082,9 @@ t("a technomancy spell", "科技法术", "_t")
 section "tome-orcs/data/timed_effects/floor.lua"
 
 t("Warm", "温暖", "_t")
-t("The target is warm from the campfire. Increasing steam regeneration by 6/turn, stun immunity by 30% and stamina regeneration by 4/turn.", "目标被营火温暖。蒸汽回复每回合 +6，震慑免疫 +30%，体力回复每回合 +4。", "_t")
+t("The target is warm from the campfire. Increasing steam regeneration by 6/turn, stun immunity by 30% and stamina regeneration by 4/turn.", "目标被营火温暖。蒸汽回复每回合 +6，震慑免疫 +30%，体力值回复每回合 +4。", "_t")
 t("Sun Radiance", "日光", "_t")
-t("The target is under the effect of the sun. Increasing lite and sight radius by 2, blindness immunity by 30%, stealth seeing by 20 and light resistance by 30%.", "目标处于阳光照耀下，照明与视野半径增加 2 格，目盲免疫提高 30%，侦测潜行提高 20 点，光系抗性提高 30%。", "_t")
+t("The target is under the effect of the sun. Increasing lite and sight radius by 2, blindness immunity by 30%, stealth seeing by 20 and light resistance by 30%.", "目标处于阳光照耀下，照明与视野半径增加 2 格，致盲免疫提高 30%，侦测潜行提高 20 点，光系抗性提高 30%。", "_t")
 t("Moon Radiance", "月光", "_t")
 t("The target is under the effect of the moons. Decreasing lite and sight radius by 1, increasing stun immunity by 30%, granting 10 stealth and darkness resistance by 30%.", "目标处于月光的效果下。照明与视野半径减少 1 格，震慑免疫提高 30%，潜行提高 10 点，暗影抗性提高 30%。", "_t")
 
@@ -6155,7 +6155,7 @@ t("Electron Incantation", "电子咒式", "_t")
 t("Arcane Dynamo returns %d more steam per 10 mana spent.", "奥术发电机每消耗 10 法力值多产生 %d 蒸汽。", "tformat")
 t("Defensive Circuit: Dynamo Boost", "防御电路：发电机强化", "_t")
 t("Defensive Circuit: Resistances Boost", "防御电路：抗性强化", "_t")
-t("All resistances increased by %d%%.", "所有伤害抗性提升 %d%%。", "tformat")
+t("All resistances increased by %d%%.", "全部抗性提升 %d%%。", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/timed_effects/mental.lua"
@@ -6165,11 +6165,11 @@ t("gestalt", "格式塔", "effect subtype")
 t("Gestalt", "格式塔", "_t")
 t("Steampower increased by %d.", "获得 %d 蒸汽强度。", "tformat")
 t("Forced Gestalt", "强制格式塔", "_t")
-t("All powers increased by %d.", "获得 %d 全体强度。", "tformat")
+t("All powers increased by %d.", "获得 %d 所有强度。", "tformat")
 t("#Target# is drains all powers around #himher#.", "#Target#正在吸取#himher#周围的各种力量。", "_t")
 t("#Target# is less powerful.", "#Target#的强化消失了。", "_t")
-t("All powers reduced by %d.", "全体强度下降%d。", "tformat")
-t("#Target# is drained of all powers.", "#Target#的全部强度被吸干了。", "_t")
+t("All powers reduced by %d.", "所有强度下降%d。", "tformat")
+t("#Target# is drained of all powers.", "#Target#的所有强度被吸干了。", "_t")
 t("#Target# is more powerful.", "#Target#的强度恢复了。", "_t")
 t("steam", "蒸汽", "effect subtype")
 t("disrupt", "干扰", "effect subtype")
@@ -6253,7 +6253,7 @@ t("Countdown", "倒计时", "_t")
 t("At the end of this effect, your missile will explode!", "导弹会在该效果到时间后爆炸！", "tformat")
 t("Locked On", "目标锁定", "_t")
 t("Automatically firing a missile barrage against a target for %d%% increased damage.", "自动朝目标发射火箭弹幕，伤害增加 %d%%。", "tformat")
-t("The target has been marked by a rocket pod, reducing defence by %d and negating all evasion effects.", "目标被火箭巢锁定，降低闪避值 %d，且躲闪效果失效。", "tformat")
+t("The target has been marked by a rocket pod, reducing defence by %d and negating all evasion effects.", "目标被火箭巢锁定，降低闪避 %d，且躲闪效果失效。", "tformat")
 t("#Target# has been marked by a rocket pod!", "#Target#被火箭巢锁定！", "_t")
 t("+Locked On", "+目标锁定", "_t")
 t("#Target# is no longer being marked by a rocket pod.", "#Target#不再被火箭巢锁定。", "_t")
@@ -6280,7 +6280,7 @@ t("Catalyst", "催化剂", "_t")
 t("The target has been injected with chemicals, reducing all saves by %d.", "目标被化学药剂注射，降低所有豁免 %d。", "tformat")
 t("healing", "治疗", "effect subtype")
 t("Automated Repair System", "自动修复系统", "_t")
-t("Engaged in automated repairs, preventing any action but increasing life regen by %d, all resistances by %d%% and preventing death until falling below -%d life.", "进入自动修复模式，无法行动，但生命恢复速率增加 %d，全部抗性提升 %d%%，且生命值降至 -%d 以下前不会死亡。", "tformat")
+t("Engaged in automated repairs, preventing any action but increasing life regen by %d, all resistances by %d%% and preventing death until falling below -%d life.", "进入自动修复模式，无法行动，但生命回复增加 %d，全部抗性提升 %d%%，且生命值降至 -%d 以下前不会死亡。", "tformat")
 t("#Target# shuts down and engages its automated repair system.", "#Target#关机，启动自动修复系统。", "_t")
 t("+Automated Repair System", "+自动修复系统", "_t")
 t("#Target#'s repairs are complete.", "#Target#修复完成。", "_t")
@@ -6326,7 +6326,7 @@ t("+Bullet Mastery", "+子弹掌握", "_t")
 t("Bullet Mastery: Supercharged", "子弹掌握：增压", "_t")
 t("Bullets shot are supercharged:  They can pass through multiple targets and have %d additional armour penetration.", "子弹经过增压：能够穿透多个目标，同时提高护甲穿透 %d 点。", "tformat")
 t("Bullet Mastery: Percussive", "子弹掌握：冲击", "_t")
-t("Bullets shot are percussive:  When striking, they have a %d%% chance to knock back and a %d%% chance to stun.", "子弹处于冲击状态：命中时有 %d%% 概率击退，%d%% 概率震慑。", "tformat")
+t("Bullets shot are percussive:  When striking, they have a %d%% chance to knock back and a %d%% chance to stun.", "子弹处于冲击状态：命中时有 %d%% 几率击退，%d%% 几率震慑。", "tformat")
 t("Bullet Mastery: Combustive", "子弹掌握：爆炸", "_t")
 t("Bullets shot are combustive:  When striking their target, they explode (radius 2) for %d fire damage.", "发射的子弹具有爆炸性：命中目标时会爆炸（半径 2），造成 %d 点火焰伤害。", "tformat")
 t("Uncanny Reload", "神秘装填", "_t")
@@ -6368,7 +6368,7 @@ t("+Water Salve", "+静水药剂", "_t")
 t("-Water Salve", "-静水药剂", "_t")
 t("tech", "科技", "effect subtype")
 t("Unstoppable Force Salve", "势不可挡药剂", "_t")
-t("Increases all saves by %d and healing factor by %d%%.", "增加全豁免 %d，增加治疗系数 %d%%。", "tformat")
+t("Increases all saves by %d and healing factor by %d%%.", "增加所有豁免 %d，增加治疗系数 %d%%。", "tformat")
 t("#Target# uses an unstoppable force salve.", "#Target#使用了势不可挡药剂。", "_t")
 t("+Unstoppable Force", "+势不可挡", "_t")
 t("-Unstoppable Force", "-势不可挡", "_t")
@@ -6417,7 +6417,7 @@ t("-Explosive Wounds", "-爆炸伤口", "_t")
 t("The saw drags #Source# towards #Target#!", "链锯将#Source#拖向#Target#！", "logCombat")
 t("resistance", "抵抗", "effect subtype")
 t("Subcutaneous Metallisation", "金属内皮", "_t")
-t("All damage reduced by %d.", "全伤害减免%d。", "tformat")
+t("All damage reduced by %d.", "所有伤害减免%d。", "tformat")
 t("#Target# internal structure metallises.", "#Target#的内部结构金属化了。", "_t")
 t("+Subcutaneous Metallisation", "+金属内皮", "_t")
 t("#Target# internal structure returns to normal.", "#Target#的内部结构恢复正常。", "_t")
@@ -6431,7 +6431,7 @@ t("#Target# no longer feels strong.", "#Target#不再强壮。", "_t")
 t("-Pain Enhancement System", "-痛苦强化系统", "_t")
 t("pin", "定身", "effect subtype")
 t("Net Projector", "束网弹射器", "_t")
-t("The target has been pinned by an electrified net, reducing all resistances by %d%%.", "目标被带电的网定身，所有抗性降低 %d%%。", "tformat")
+t("The target has been pinned by an electrified net, reducing all resistances by %d%%.", "目标被带电的网定身，全部抗性降低 %d%%。", "tformat")
 t("#Target# is trapped by the net.", "#Target#被网住了。", "_t")
 t("+Net Projector", "+束网弹射器", "_t")
 t("#Target# is free from the net.", "#Target#从网中脱离了。", "_t")
@@ -6582,7 +6582,7 @@ t("%d%% chance to fully absorb any damaging actions.", "%d%% 几率完全吸收�
 t("Miasma", "瘴气", "_t")
 t("Affected by toxic chemicals. Has %d%% talent failure, %d%% reduced healing, and takes %0.2f additional acid damage from melee and ranged attacks.", "被有毒化学物质影响。%d%% 技能失败率，降低 %d%% 治疗效果，受到近战或远程攻击时额外承受 %0.2f 酸性伤害。", "tformat")
 t("Death From Above", "死亡天降", "_t")
-t("Hovering in place, gaining %d%% evasion, %d%% movement speed and launching a powerful rocket barrage each turn.", "目标悬浮在空中，获得 %d%% 躲闪概率，%d%% 移动速度，并每回合发射一轮强力火箭弹幕。", "tformat")
+t("Hovering in place, gaining %d%% evasion, %d%% movement speed and launching a powerful rocket barrage each turn.", "目标悬浮在空中，获得 %d%% 躲闪几率，%d%% 移动速度，并每回合发射一轮强力火箭弹幕。", "tformat")
 t("#Target# takes flight!", "#Target#起飞！", "_t")
 t("+Death From Above", "+死亡天降", "_t")
 t("#Target# lands.", "#Target#落地。", "_t")
@@ -6629,7 +6629,7 @@ section "tome-orcs/data/tinkers/electricity.lua"
 t("Lightning Coil", "闪电线圈", "_t")
 t("Lightning coils can be attached to melee weapons to generate a short range beam of electricity on melee crits.", "闪电线圈可以被安装在近战武器上，在近战暴击时释放一道短程闪电射线。", "_t")
 t("Mana Coil", "魔力线圈", "_t")
-t("Mana coils can be attached to staves to improve mana regeneration and cast a lightning spell on spell hits.", "魔力线圈可以安装在法杖上，提高法力回复，并在法术命中时有 25% 的几率施放一道闪电法术。", "_t")
+t("Mana coils can be attached to staves to improve mana regeneration and cast a lightning spell on spell hits.", "魔力线圈可以安装在法杖上，提高法力值回复，并在法术命中时有 25% 的几率施放一道闪电法术。", "_t")
 t("sapphire", "蓝宝石", "_t")
 t("Arcane Dynamo", "奥术发电机", "_t")
 t("Arcane Dynamos build a bridge between arcane forces and steamtech, regenerating steam supplies when casting spells and allowing the use of Technomancy.", "奥术发电机在奥术力量和蒸汽技术之间架起一座桥梁，在施法时产生蒸汽，并允许使用科技法术。", "_t")
@@ -6643,7 +6643,7 @@ t("Fortify your shield with electricity and prepare to unleash GALVANIC RETRIBUT
 t("Shocking Edge", "电击之刃", "_t")
 t("Attaching a capacitor to your weapon in just the right way is a great way to shock your enemies.", "在你的武器上安装一个电容器，电击那些被你击中的敌人。", "_t")
 t("Steamsaw: Stormcutter", "蒸汽链锯：风暴切割者", "_t")
-t("The pinnacle of steamsaws technology. Every one of your hits will unleash the power of the storm onto your foes, chaining between them and stunning them!", "蒸汽链锯技术的巅峰之作。你的每一击都会对敌人施放风暴的力量，在他们之间连锁，并有 25% 的几率使他们眩晕！", "_t")
+t("The pinnacle of steamsaws technology. Every one of your hits will unleash the power of the storm onto your foes, chaining between them and stunning them!", "蒸汽链锯技术的巅峰之作。你的每一击都会对敌人施放风暴的力量，在他们之间连锁，并有 25% 的几率使他们震慑！", "_t")
 t("shocking edge", "电击之刃", "_t")
 t("fire opal", "火蛋白石", "_t")
 t("pearl", "珍珠", "_t")
@@ -6755,7 +6755,7 @@ t("Properly working and tempering a metal can make it harder than normal, and ho
 t("Armour Reinforcement", "装甲加固", "_t")
 t("Want more defense? Wear more armour!", "想要更强的防御？再加一层装甲不就行了！", "_t")
 t("Crystal Edge", "水晶刀刃", "_t")
-t("Adding a crystal blade to your weapon will make it the flashiest around! (with added light damage and increased critical multiplier)", "在你的武器上安装水晶刀刃可以让它闪闪发光！（还能附加光系伤害并增加暴击系数）", "_t")
+t("Adding a crystal blade to your weapon will make it the flashiest around! (with added light damage and increased critical multiplier)", "在你的武器上安装水晶刀刃可以让它闪闪发光！（还能附加光系伤害并增加暴击伤害）", "_t")
 t("Crystal Plating", "水晶镀层", "_t")
 t("Boring armour not fancy enough? Bling it up with crystal plating!  Increases all of your base stats.", "嫌你的护甲太单调、不够华丽？用水晶镀层给它添点光彩吧！提高你的所有基础属性。", "_t")
 t("Hands of Creation", "创造之手", "_t")
@@ -8144,7 +8144,7 @@ t("Powered by ", "力量来源：", "_t")
 t("steamtech", "蒸汽科技", "_t")
 t("%+d #LAST#(%+d eff.)", "%+d #LAST#(%+d 有效值)", "_t")
 t("Steampower: ", "蒸汽强度：", "_t")
-t("Steam crit. chance: ", "蒸汽暴击几率：", "_t")
+t("Steam crit. chance: ", "蒸汽暴击率：", "_t")
 t("Steamtech Speed: ", "蒸汽速度：", "_t")
 t("Steam each turn: ", "每回合蒸汽回复：", "_t")
 t("Maximum steam: ", "蒸汽容量：", "_t")
@@ -8291,7 +8291,7 @@ Your steampower represents how powerful and effective your steamtech abilities a
 It is similar to Physical Power but is improved with Cunning.
 ]], [[#GOLD#蒸汽强度#LAST#
 你的蒸汽强度表现了你的蒸汽科技能力有多强力。
-这和物理强度机制类似，但是蒸汽强度随灵巧值提升。
+这和物理强度机制类似，但是蒸汽强度随灵巧提升。
 ]], "_t")
 t([[#GOLD#Steamtech critical chance#LAST#
 Each time you deal damage with a steamtech - based attack you may have a chance to perform a critical hit that deals extra damage.

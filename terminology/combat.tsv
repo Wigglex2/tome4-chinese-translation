@@ -114,12 +114,12 @@ Mindpower: 	精神强度：	T.GAME.STAT	combat	_t	existing	core	源码标签包�
 Accuracy:	命中：	T.GAME.STAT	combat	_t	existing	core	带冒号的界面标签	
 Defense:	闪避：	T.GAME.STAT	combat	_t	existing	core	带冒号的界面标签	
 Armour	护甲值	T.GAME.STAT	combat	_t	existing	core	英式拼写	
-Strength	力量	T.GAME.STAT	combat	stat name	existing	global		
-Dexterity	敏捷	T.GAME.STAT	combat	stat name	existing	global		
-Constitution	体质	T.GAME.STAT	combat	stat name	existing	global		
-Willpower	意志	T.GAME.STAT	combat	stat name	existing	global		
-Cunning	灵巧	T.GAME.STAT	combat	stat name	existing	global		
-Magic	魔力	T.GAME.STAT	combat	stat name	existing	global		
+Strength	力量	T.GAME.STAT	combat	stat name	preferred	global	属性名不加“值”	
+Dexterity	敏捷	T.GAME.STAT	combat	stat name	preferred	global	属性名不加“值”	
+Constitution	体质	T.GAME.STAT	combat	stat name	preferred	global	属性名不加“值”	
+Willpower	意志	T.GAME.STAT	combat	stat name	preferred	global	属性名不加“值”，不写意志力、意志值	
+Cunning	灵巧	T.GAME.STAT	combat	stat name	preferred	global	属性名不加“值”	
+Magic	魔力	T.GAME.STAT	combat	stat name	preferred	global	属性语境（受魔力加成、基于魔力、魔力值）统一写“魔力”，不加“值”；叙述中的 magic 仍按语境译作魔法	
 Luck	幸运	T.GAME.STAT	combat	stat name	existing	global		
 str	力量	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
 dex	敏捷	T.GAME.STAT	combat	stat short_name	existing	global	属性短名	
@@ -147,7 +147,7 @@ Resistances	抗性	T.GAME.STAT	combat	_t	preferred	core	角色面板 Resistances
 All Resists	全部抗性	T.GAME.STAT	combat	_t	preferred	core	角色面板 All Resists 行；对应 resists.all	
 #GOLD#Stat modifiers:	#GOLD#属性修正：	T.GAME.STAT	combat	_t	preferred	core	属性面板格式行（29 处）；标记后不保留空格	
 Accuracy	命中	T.GAME.STAT	combat	tformat	existing	global	技能与物品说明中的命中属性（93/93 处一致）；面板标签 Accuracy: 另行记录	
-Defense	闪避	T.GAME.STAT	combat	tformat	existing	global	技能与状态说明中的闪避属性（50/53）；专名 Automated Defense System“自动防御系统”不按本行	
+Defense	闪避	T.GAME.STAT	combat	tformat	preferred	global	技能与状态说明中的闪避属性（50/53）；专名 Automated Defense System“自动防御系统”不按本行；属性统一写“闪避”，不写“闪避值”	
 critical	暴击	T.GAME.STAT	combat	tformat	existing	global	暴击机制（169/175）；critical chance“暴击率／暴击几率”；“go critical”“critical point”等普通用法不按本行；现有 1 处“爆击”为错字待修	
 talent level	技能等级	T.GAME.STAT	combat	tformat	existing	global	技能说明中的技能等级；句式中可写作“等级 N 时”“技能 N 级时”	
 Physical save	物理豁免	T.GAME.STAT	combat	_t	existing	core	物理豁免；并列“physical, spell and mental save”可合写“物理、法术、精神豁免”	
@@ -176,6 +176,21 @@ Exhaustion	力竭	T.GAME.EFFECT	combat	_t	preferred	core	EFF_EXHAUSTION 状态�
 Parrying	招架	T.GAME.EFFECT	combat	_t	preferred	global	PARRY 效果名（招架近战/远程攻击并减少伤害）；parry/parried/parries/parrying 全库统一译“招架”，“格挡”只用于 Block/Blocking（用户 2026-10-25 裁决）	
 Jinxed	厄运	T.GAME.EFFECT	combat	_t	preferred	dlc	Forbidden Cults 厄运之触叠加的状态（含层数显示「%d 厄运」与「厄运层数」）；一般义 misfortune 仍可作「不幸」；2026-11-09 用户裁决	
 Maim	断筋	T.GAME.EFFECT	combat	_t	preferred	core	Maim/Maimed 状态、技能名与相关描述统一为断筋（cripple 仍为致残；技能树 two-handed maiming＝双手重创不变）；2026-11-10 用户裁决	
+detrimental effect	负面效果	T.GAME.EFFECT	combat	tformat	preferred	global	不写负面状态	
+beneficial effect	增益效果	T.GAME.EFFECT	combat	tformat	preferred	global	现有译文多数用法；不写正面效果、有益效果	
 See stealth	侦测潜行	T.GAME.STAT	combat	_t	preferred	core	see_stealth 数值：角色面板与物品属性标签；说明中提到该数值统一用“侦测潜行”，与 see_invisible、陷阱 see_traps 区分（2026-11-18 0511）	
 See invisible	侦测隐形	T.GAME.STAT	combat	_t	preferred	core	see_invisible 数值：角色面板与物品属性标签；说明中提到该数值统一用“侦测隐形”，与 see_stealth、陷阱 see_traps 区分（2026-11-18 0511）	
 detect 'power'	侦测强度	T.GAME.STAT	combat	tformat	preferred	core	仅指陷阱侦测 see_traps（危机感知、解除陷阱、强化感知）；不得用于潜行/隐形侦测（2026-11-18 0511）	
+all resistance	全部抗性	T.GAME.STAT	combat	tformat	preferred	global	全抗机制：all resistance(s)、resist all、all damage resistance 统一为“全部抗性”，与 Resistances 行注释一致；不写全体抗性、所有抗性、全体伤害抗性、对全部伤害的抗性；单系抗性仍为“X抗性”	
+all damage	所有伤害	T.GAME.STAT	combat	tformat	preferred	global	全伤害加成/减免与角色面板“所有伤害”一致；不写全体伤害、全部伤害、全伤害	
+all saves	所有豁免	T.GAME.STAT	combat	tformat	preferred	global	含 physical, mental and spell saves 合称；不写全体豁免、全部豁免、全豁免	
+all powers	所有强度	T.GAME.STAT	combat	tformat	preferred	global	物理/法术/精神/蒸汽强度合称；不写全体强度、全部强度	
+all stats	所有属性	T.GAME.STAT	combat	tformat	preferred	global	六项基础属性合称；不写全属性、全部属性	
+critical power	暴击伤害	T.GAME.STAT	combat	tformat	preferred	global	含 critical multiplier、critical damage multiplier；与角色面板 Crit. power 一致；不写暴击系数、暴击倍率	
+evasion	躲闪	T.GAME.STAT	combat	tformat	preferred	global	Evasion（躲闪几率）与 Defense（闪避）是两个属性；同句出现时 Defense 写闪避、Evasion 写躲闪	
+maximum life	最大生命值	T.GAME.STAT	combat	tformat	preferred	global	含 max life；不写生命上限、最大生命	
+life regeneration	生命回复	T.GAME.STAT	combat	tformat	preferred	global	含 life regen；与角色面板 Life regen 一致；不写生命恢复、生命再生	
+casting speed	施法速度	T.GAME.STAT	combat	tformat	preferred	global	含 spell speed（角色面板 Spell speed）；不写法术速度	
+see stealth	侦测潜行	T.GAME.STAT	combat	tformat	preferred	global	含 stealth detection；与 See invisible“侦测隐形”对应；不写潜行侦测、潜行侦查	
+invisibility power	隐形强度	T.GAME.STAT	combat	tformat	preferred	global	隐形数值；不写隐身强度、隐形等级；invisible/invisibility 统一用“隐形”	
+armour	护甲值	T.GAME.STAT	combat	tformat	preferred	global	数值语境（+%d armour、护甲值降低）；装备名称中的 armour 不适用	

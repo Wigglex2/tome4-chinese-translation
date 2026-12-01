@@ -11,3 +11,4 @@ Summon	召唤	T.UI.LABEL	ui	_t	preferred	global	召唤界面/技能按钮（18 �
 Name	名称	T.UI.LABEL	ui	_t	preferred	global	界面标签（17 处）	
 [leave]	[离开]	T.UI.LABEL	ui	_t	preferred	global	地图/传送界面离开选项（16 处），保留半角方括号	
 unknown	未知	T.UI.LABEL	ui	_t	preferred	global	未知条目/名称占位（15 处）	
+boss	Boss	T.UI.LABEL	ui	_t	preferred	core	怪物阶级标签（elite boss 精英Boss）；描述中的 boss/BOSS/首领 统一写 Boss	

@@ -760,7 +760,7 @@ t("black stone armour", "黑色的石头铠甲", "_t")
 t("This 'armour' seems to mostly consist of chunks of a rune etched stone somehow fused with a highly flexible black mesh. The titanic pieces of stone would undoubtedly deflect any blow thrown at you, but you would need obscene strength just to move while wearing this. The glyphs and runes carved into the chunks sometimes light up of their own accord, letting out small bursts of magic.", "这块护甲似乎是由一块块刻有符文的石块组成，它们与某种高度灵活的黑色网状物融为一体。毋庸置疑，巨大的石块能挡下任何袭向你的打击，但你需要巨大的力量才能穿着它移动。刻在石块上的符文有时候会自动点亮，放出小型的魔法爆炸。", "_t")
 t([[15% chance when hit to shatter reality around you creating rifts to help you (free cast of a Reality Fracture talent, level 4). This effect has a 30 turns cooldown.
 #PURPLE#If your constitution drops below requirement while using it, it is so heavy you will automatically unequip it. Beware.#LAST#]], [[被击中时有15%的几率撕裂周围的现实，在身边创造时空裂隙来帮助你（免费释放一次等级4的实境撕裂）。这个效果的冷却时间为30回合。
-#PURPLE#如果使用期间你的体质值降到装备需求以下，它会因为太重而被自动卸下。要小心。#LAST#]], "_t")
+#PURPLE#如果使用期间你的体质降到装备需求以下，它会因为太重而被自动卸下。要小心。#LAST#]], "_t")
 t("#LIGHT_RED#Your %s is too heavy to carry with your punny constitution anymore. You remove it.", "#LIGHT_RED#你的体质已不足以穿戴沉重的%s，你将它卸下了。", "logPlayer")
 t("Fanged Collar", "利牙项环", "entity name")
 t("a necklace with fangs", "有尖牙的项链", "_t")
@@ -826,7 +826,7 @@ t("As you combine the two pair of shoes you make something marvelous: %s", "当�
 t("Rod of Entropy", "熵之魔杖", "entity name")
 t("light sucking rod", "吸收光的魔杖", "_t")
 t("This rod seems to make light die around it. You feel tired just looking at it.", "这根魔杖似乎能够熄灭周围的光。光是看着它你就觉得很累了。", "_t")
-t("temporarily causes the target to receive entropic backlash from any healing they receive for %d turns up to %d%% of the healing done. This effect scales with your Magic stat.", "暂时使目标从所受治疗中受到熵能反冲，在 %d 回合内最多受到相当于治疗量 %d%% 的伤害。效果受魔力值加成。", "tformat")
+t("temporarily causes the target to receive entropic backlash from any healing they receive for %d turns up to %d%% of the healing done. This effect scales with your Magic stat.", "暂时使目标从所受治疗中受到熵能反冲，在 %d 回合内最多受到相当于治疗量 %d%% 的伤害。效果受魔力加成。", "tformat")
 t("%s activates %s %s!", "%s激活了%s%s！", "logSeen")
 t("Seeds of the Black Tree", "黑色树之种", "entity name")
 t("corrupt stone", "被污染的石头", "_t")
@@ -2674,7 +2674,7 @@ All its primary stats will be set to %d (based on your Magic stat), life rating 
 Your increased damage, damage penetration, critical strike chance, and critical strike multiplier stats will all be inherited.]], [[你利用和恐魔的联系召唤三个腐败的吞噬者，持续 %d 回合。
 腐败的吞噬者不能移动，能攻击周围所有敌对生物。它们拥有浴血奋战、咬牙切齿和狂乱撕咬技能。
 它们的所有主属性将设为 %d （基于你的魔力属性），生命成长增加 %d， 所有技能等级设为 %d。 许多其他属性随等级成长。
-它们将继承你的伤害加成、伤害抗性穿透、暴击几率和暴击伤害系数。]], "tformat")
+它们将继承你的伤害加成、伤害抗性穿透、暴击率和暴击伤害系数。]], "tformat")
 t("Decayed Bloated Horror", "腐败的浮肿恐魔", "talent name")
 t("bloated horror", "浮肿恐魔", "_t")
 t("A bulbous humanoid form floats here. Its bald, child-like head is disproportionately large compared to its body, and its skin is pock-marked with nasty red sores.", "一个臃肿的人形生物漂浮在这里。它那孩童般的光头与身体相比大得不成比例，皮肤上布满痘坑，长着狰狞的红色脓疮。", "_t")
@@ -2685,7 +2685,7 @@ Your increased damage, damage penetration, critical strike chance, and critical 
 		]], [[你利用和恐魔的联系召唤一个持续 %d 回合的腐败的浮肿恐魔。
 腐败的恐魔不能移动，能攻击范围内的所有敌对生物。它拥有精神干扰和心灵灼烧技能。
 它的所有主属性将设为 %d （基于你的魔力属性），生命成长增加 %d， 所有技能等级设为 %d。 许多其他属性随等级成长。
-它将继承你的伤害加成、伤害抗性穿透、暴击几率和暴击伤害系数。
+它将继承你的伤害加成、伤害抗性穿透、暴击率和暴击伤害系数。
 		]], "tformat")
 t("Horrific Display", "恐魔具现化", "talent name")
 t("%s resists the horrific assault!", "%s抵抗了骇人的侵袭！", "logSeen")
@@ -2794,7 +2794,7 @@ t([[By bringing the forces of entropy to bear on a target, you prophesize their 
 Level 1: Prophecy of Ruin. Deals %0.2f damage on falling below 75%%, 50%% or 25%% of maximum life.
 Level 3: Prophecy of Treason. %d%% chance each turn to attack an ally or themselves.
 Level 5: Prophecy of Madness. Increases talent cooldowns by %d%%.]], [[对目标释放熵能力量，预言其无可避免的末日。随着技能等级提升，你能解锁更多预言。同一目标不能同时处于两种预言下。
-技能等级 1：毁灭预言。当生命值降至最大生命的 75%%、50%% 或 25%% 以下时，造成 %0.2f 伤害。
+技能等级 1：毁灭预言。当生命值降至最大生命值的 75%%、50%% 或 25%% 以下时，造成 %0.2f 伤害。
 技能等级 3：背叛预言。目标每回合最多累积 %d%% 背叛进度，进度满时攻击相邻的生物，若周围没有生物则攻击自身。
 技能等级 5：疯狂预言。增加 %d%% 技能冷却时间。]], "tformat")
 t("Prophecy of Madness", "疯狂预言", "talent name")
@@ -2911,7 +2911,7 @@ t("Shared Insanity", "共享疯狂", "talent name")
 t([[You establish a powerful mental link with your Worm that Walks.
 		As long as you remain within radius 3 of your worm that walks each of you gains %d%% all resistance for 5 turns.
 		Additionally, your Worm that Walks permanently gains an inscription slot every 2 raw talent levels (%d).]], [[你和蠕虫合体建立强大的精神链接。
-		只要你和它的距离不超过 3 格，你们均获得持续 5 回合的 %d%% 全体抗性。
+		只要你和它的距离不超过 3 格，你们均获得持续 5 回合的 %d%% 全部抗性。
 		该技能每增加两级原始等级，你的蠕虫合体永久获得一个刻印位（当前： %d）。]], "tformat")
 t("Terrible Sight", "恐怖景象", "talent name")
 t("You require your worm that walk to be alive and closeby.", "你需要有一个存活的蠕虫合体伙伴在周围。", "logPlayer")
@@ -3014,7 +3014,7 @@ t("Grab a target and drag it to your side, dealing %d%% weapon damage and taunti
 section "tome-cults/data/talents/demented/oblivion.lua"
 
 t("Nihil", "空无", "talent name")
-t("Your entropy bleeds into the world around you. On having entropic backlash applied or increased to you, %d random enemies you can see within radius 10 will be shrouded in entropic forces for 8 turns. This increases the duration of new negative effects and reduces the duration of new beneficial effects applied to the target by %d%%.", "将你身体上的熵能向周围辐射。每当你被施加熵能反冲或其强度增加时，在你半径 10 格内、未被地形阻隔的随机 %d 个敌人都将被熵能侵蚀 8 回合。这会使施加于目标的新负面效果持续时间增加、正面效果持续时间减少 %d%%。", "tformat")
+t("Your entropy bleeds into the world around you. On having entropic backlash applied or increased to you, %d random enemies you can see within radius 10 will be shrouded in entropic forces for 8 turns. This increases the duration of new negative effects and reduces the duration of new beneficial effects applied to the target by %d%%.", "将你身体上的熵能向周围辐射。每当你被施加熵能反冲或其强度增加时，在你半径 10 格内、未被地形阻隔的随机 %d 个敌人都将被熵能侵蚀 8 回合。这会使施加于目标的新负面效果持续时间增加、增益效果持续时间减少 %d%%。", "tformat")
 t("Unravel Existence", "解构存在", "talent name")
 t("herald of oblivion", "破灭之兆", "_t")
 t("Space warps and blurs around this titanic being, as if reality itself was struggling against it.", "时空在这个巨大的生物的周围扭曲模糊，仿佛现实本身正在和它斗争。", "_t")
@@ -3027,7 +3027,7 @@ t([[Your Nihil unravels the existence of the target, tearing them apart with ent
 		在空无效果结束之前，如果目标身上被施加了 6 个负面魔法效果，将召唤出持续 %d 回合的破灭之兆。
 		之前已有的负面效果、法术冲击、被奥术之眼发现不会计入总数。刷新同一个效果会计入总数。
 		破灭之兆的所有属性获得等同于你魔力属性的加成。其他属性根据本身等级提升。
-		破灭之兆会继承你的伤害加成、伤害穿透、暴击几率和暴击伤害加成。]], "tformat")
+		破灭之兆会继承你的伤害加成、伤害穿透、暴击率和暴击伤害加成。]], "tformat")
 t("Erase", "抹除", "talent name")
 t([[Those affected by your Nihil find themselves increasingly removed from reality, reducing all damage they deal by %d%% and causing them to take %0.2f temporal damage each turn for each negative magical effect they have.
 		The damage will scale with your Spellpower.]], [[受到你空无影响的生物逐渐从现实中被抹除：每具有一个负面魔法效果，其造成的伤害降低 %d%%， 并每回合受到 %0.2f 时空伤害。
@@ -3104,10 +3104,10 @@ t([[Pouring more energy into your rifts, you have a %d%% chance for each one to 
 #PURPLE#Nether Breach:#LAST# Fires a beam dealing %0.2f darkness damage at a random target in radius 10.
 #PURPLE#Temporal Vortex:#LAST# Inflicts %0.2f temporal damage each turn to enemies in radius 4 and reduces their global speed by 30%%.
 #PURPLE#Dimensional Gate:#LAST# Has a 50%% chance each turn to summon a voidling lasting %d turns; a fast melee attacker that can teleport.
-The stats of your Void Skitterers will scale with your Magic stat and level.]], [[向你的裂隙注入能量，每个裂隙在生成时都有 %d%% 概率成为更强大的类型。
+The stats of your Void Skitterers will scale with your Magic stat and level.]], [[向你的裂隙注入能量，每个裂隙在生成时都有 %d%% 几率成为更强大的类型。
 #PURPLE#彼世裂隙：#LAST# 向半径 10 内随机敌人发射光束，造成 %0.2f 暗影伤害。
 #PURPLE#时空漩涡：#LAST# 每回合对半径 4 内的敌人造成 %0.2f 时空伤害，并使其整体速度降低 30%%。
-#PURPLE#维度之门：#LAST# 每回合有 50%% 概率召唤一个持续 %d 回合的虚空疾行者，它是能传送的高速近战攻击者。
+#PURPLE#维度之门：#LAST# 每回合有 50%% 几率召唤一个持续 %d 回合的虚空疾行者，它是能传送的高速近战攻击者。
 你的虚空疾行者属性随你的等级和魔力属性提升。]], "tformat")
 t("Dimensional Skitter", "维度迅击", "talent name")
 t("%s's Dimensional Skitter fizzles!", "%s的维度迅击失败了！", "logSeen")
@@ -3144,7 +3144,7 @@ t([[You breathe a wave of dead maggots in a cone of radius %d. Any target caught
 		Crippling disease slows creatures by %d%% and deals %0.2f blight damage per turn.
 		The damage will increase with your Magic, and the critical chance is based on your Spell crit rate.]], [[你向半径为 %d 的锥形区域内吐出一道由蛆虫尸体组成的波浪。任何在范围内的目标受到 %0.2f 枯萎伤害，并被残废恶疾感染，持续 10 回合。
 		残废恶疾减慢目标 %d%% 速度，并且每回合造成 %0.2f 枯萎伤害。
-		伤害受魔力值加成，暴击率基于法术暴击。]], "tformat")
+		伤害受魔力加成，暴击率基于法术暴击。]], "tformat")
 
 ------------------------------------------------
 section "tome-cults/data/talents/demented/slow-death.lua"
@@ -3255,11 +3255,11 @@ Any actions other than movement will cancel the effect.]], [[扭曲周围时空�
 		你使用偷取的速度强化自身，使自己获得一回合神速状态，移动速度提高 %d%%， 每减速一个目标额外提高 %d%%， 最多计 4 个目标。
 		移动外的任何行动将终止加速效果。]], "tformat")
 t("Switch", "偷换", "talent name")
-t("Release a surge of entropy, cleansing yourself of afflictions while draining the energy from others. All enemies in range 10 will have the duration of %d beneficial effects reduced by %d turns, while you will have an equal number of detrimental effects reduced by the same duration.", "释放熵的浪潮，清除自己的灾祸，同时吸取他人的能量。10 格内所有敌人的 %d 项有益效果持续时间缩短 %d 回合。自身同等数量的有害效果持续时间缩短同等回合。", "tformat")
+t("Release a surge of entropy, cleansing yourself of afflictions while draining the energy from others. All enemies in range 10 will have the duration of %d beneficial effects reduced by %d turns, while you will have an equal number of detrimental effects reduced by the same duration.", "释放熵的浪潮，清除自己的灾祸，同时吸取他人的能量。10 格内所有敌人的 %d 项增益效果持续时间缩短 %d 回合。自身同等数量的有害效果持续时间缩短同等回合。", "tformat")
 t("Suspend", "暂停", "talent name")
 t([[You freeze yourself in time for %d turns, preventing you from taking any action but preventing any damage taken.
 				Negative effects and cooldowns will decrease in duration, while beneficial effects will remain at their current duration.]], [[你在时间中凝固 %d 回合，无法行动但也无法被伤害。
-				负面效果持续时间和技能冷却时间会正常扣减，正面效果持续时间不变。]], "tformat")
+				负面效果持续时间和技能冷却时间会正常扣减，增益效果持续时间不变。]], "tformat")
 t("Split", "分裂", "talent name")
 t("Not enough space to summon!", "没有足够的空间召唤！", "logPlayer")
 t("You can't clone summons!", "你不能克隆召唤物！", "logPlayer")
@@ -3296,7 +3296,7 @@ t("This bizarre oblong shape floats in the air, defying gravity. Its form seems 
 t("Summon", "召唤", "_t")
 t([[Consuming a void star, you use it to summon a void monolith at the targeted location for %d turns. The monolith is very durable, and while immobile it will attempt to daze enemies within radius %d for 2 turns every half a turn using your spellpower.
 			The monolith will gain %d life rating and %d%% all resist based on your Magic stat.]], [[消耗一枚虚空之星，在目标位置召唤持续 %d 回合的虚空巨石。巨石非常坚固，无法移动，每半回合尝试对 %d 格范围内敌人施加 2 回合眩晕（基于你的法术强度）。
-			基于你的魔力属性，巨石获得 %d 生命成长和 %d%% 全体抗性。]], "tformat")
+			基于你的魔力属性，巨石获得 %d 生命成长和 %d%% 全部抗性。]], "tformat")
 t("Essence Reave", "精华收割", "talent name")
 t("%s rends the essence of %s, restoring %d void shards!", "%s撕裂了%s的精华，恢复%d个虚空之星！", "logSeen")
 t([[You rend the very essence of the target, drawing on their life and converting it to void stars. The target takes %0.2f darkness and %0.2f temporal damage, and you gain %d void star(s).
@@ -3395,7 +3395,7 @@ t([[Evolve %d allies within radius 10 in random ways for 5 turns.
 		#ORCHID#Form:#LAST# Increases all stats by %d.
 		#ORCHID#Power:#LAST# Increases all damage by %d%%.]], [[以随机方式进化 10 格范围内至多 %d 名友方单位，持续 5 回合。
 		#ORCHID#速度：#LAST# 增加 %d%% 整体速度。
-		#ORCHID#形态：#LAST# 增加 %d 全属性。
+		#ORCHID#形态：#LAST# 增加 %d 所有属性。
 		#ORCHID#力量：#LAST# 增加 %d%% 伤害。]], "tformat")
 t("golem", "傀儡", "talent category")
 t("glass", "玻璃", "talent type")
@@ -3495,14 +3495,14 @@ t([[Since ziguranth removed those filthy magic runes from your body you have nee
 		When you learn this talent you become so strong you can wield any type of one handed weapon in your offhand.]], [[伊格兰斯除去了你身体内部肮脏的魔法符文，此后你需要另一种力量来维持你的身体。多亏了龙血，你找到了这种力量。
 		龙血强化了你，使你获得 %d%% 震慑抗性， %d%% %s 伤害抗性， %d %s 近战附加伤害。
 		你可以主动开启该技能来改变龙血类型，进而改变相应元素。
-		抗性和附加伤害受意志值加成。
+		抗性和附加伤害受意志加成。
 
 		改变龙血类型需要战斗经验，你必须杀死 100 个敌人后才能使用（当前 %d）。
 
 		当你学会该技能时，你变得如此强大，以至于能双持任何单手武器。]], "tformat", {1,3,2,4,5,6})
 t("Fuel Pain", "升华痛苦", "talent name")
 t([[Your body is used to pain. When you take a hit of 20%% or more of your max life one of your inscriptions is taken off cooldown and infusion saturation is removed.
-		This effect has a cooldown of %d turns.]], [[你的身体习惯于痛苦。每次你受到最大生命 20%% 或以上的伤害时，你的一个刻印将立刻冷却完毕，并移除纹身饱和效果。
+		This effect has a cooldown of %d turns.]], [[你的身体习惯于痛苦。每次你受到最大生命值 20%% 或以上的伤害时，你的一个刻印将立刻冷却完毕，并移除纹身饱和效果。
 		该效果冷却时间为 %d 回合。]], "tformat")
 t("Drakeblood Strike", "龙血打击", "talent name")
 t([[You were created by ziguranth for one purpose only, to wage war on magic!
@@ -3521,7 +3521,7 @@ t([[You try to bite off your foe with your #{italic}#head#{normal}# for %d%% bli
 		If the target falls under 20%% life you have %d%% chances to outright kill it (bosses are immune).
 		Whenever you succesfully bite a foe you regenerate %0.1f life per turn for 5 turns.
 		Instant kill chances and regeneration increase with your Constitution stat and weapon damage increases with the highest of your Strength, Dexterity or Magic stat.]], [[你尝试用 #{italic}#头#{normal}# 咬你的敌人，造成 %d%% 枯萎武器伤害。
-		如果目标被咬后生命不足 20%%，你有 %d%% 几率直接杀死它（对 boss 无效）。
+		如果目标被咬后生命不足 20%%，你有 %d%% 几率直接杀死它（对 Boss 无效）。
 		你咬中以后 5 回合内每回合回复 %0.1f 生命。
 		秒杀几率和生命回复受体质加成，武器伤害受力量、敏捷、魔力中的最高值影响。]], "tformat")
 t("Ultra Instinct", "终极本能", "talent name")
@@ -3666,7 +3666,7 @@ t("+Voidburn", "+虚空灼烧", "_t")
 t("#Target# is no longer ignited.", "#Target#不再被点燃。", "_t")
 t("-Voidburn", "-虚空灼烧", "_t")
 t("Dark Whispers", "黑暗低语", "_t")
-t("The target is being driven mad by the void, taking %0.2f darkness damage per turn and reducing all powers by %d.", "目标被虚空压迫至疯狂，每回合受到 %0.2f 点暗影伤害并且降低 %d 点全部强度。", "tformat")
+t("The target is being driven mad by the void, taking %0.2f darkness damage per turn and reducing all powers by %d.", "目标被虚空压迫至疯狂，每回合受到 %0.2f 点暗影伤害并且降低 %d 点所有强度。", "tformat")
 t("#Target# is haunted by the void!", "#Target#被虚空折磨！", "_t")
 t("+Dark Whispers", "+黑暗低语", "_t")
 t("#Target#'s whispers fade.", "#Target#的低语消退了。", "_t")
@@ -3724,7 +3724,7 @@ t("#ORANGE#The wounds of #Source# appear on #target#!#LAST#", "#ORANGE##Source#�
 t("#CRIMSON#(%d linked)#LAST#", "#CRIMSON#(%d 伤害链接)#LAST#", "tformat")
 t("Nihil", "空无", "_t")
 t([[The target is engulfed in entropy, reducing the duration of new beneficial effects and increasing the duration of new negative effects by %d%%.
-This effect will fade in 2 turns if the source is not in line of sight.]], [[目标被熵笼罩，新施加的有益效果持续时间缩短，负面效果持续时间延长，幅度均为 %d%%。
+This effect will fade in 2 turns if the source is not in line of sight.]], [[目标被熵笼罩，新施加的增益效果持续时间缩短，负面效果持续时间延长，幅度均为 %d%%。
 若效果来源不在视野内，则该效果会在 2 回合后消失。]], "tformat")
 t("#Target# is wreathed in entropy.", "#Target#被熵覆盖。", "_t")
 t("#Target# is free of the entropy.", "#Target#脱离熵影响。", "_t")
@@ -3749,7 +3749,7 @@ t("+Accelerate", "+窃速", "_t")
 t("#Target# slows down.", "#Target#速度减慢了。", "_t")
 t("-Accelerate", "-窃速", "_t")
 t("Suspend", "暂停", "_t")
-t("The target is removed from the normal time stream, unable to act but unable to take any damage. Each turn, beneficial effects decrease in duration.", "目标从常规时间流中移除，无法行动，免疫伤害。每回合有益效果正常衰减。", "_t")
+t("The target is removed from the normal time stream, unable to act but unable to take any damage. Each turn, beneficial effects decrease in duration.", "目标从常规时间流中移除，无法行动，免疫伤害。每回合增益效果正常衰减。", "_t")
 t("#Target# is removed from time!", "#Target#被从时间中移除！", "_t")
 t("+Suspend", "+暂停", "_t")
 t("#Target# is returned to normal time.", "#Target#返回了正常时间。", "_t")

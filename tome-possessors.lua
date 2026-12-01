@@ -32,7 +32,7 @@ t([[You imbue your offhand mindstar with wild psionic forces.
 		Each time you make a melee attack you also add a stack of Psionic Disruption to your target.
 		Each stack lasts for %d turns and deals %0.2f mind damage over the duration (max %d stacks).
 		If you do not have a one handed weapon and a mindstar equiped, but have them in your off set, you instantly automatically switch. The wild psionic powers are incompatible with the focused nature of psiblades.]], [[向副手灵晶灌注狂暴的灵能力量。
-		生效时，灵晶的精神强度和精神暴击几率增加 %d%%。
+		生效时，灵晶的精神强度和精神暴击率增加 %d%%。
 		每次近战攻击，都会给目标附加 1 层灵能瓦解效果。
 		每层效果持续 %d 回合，期间共造成 %0.2f 精神伤害 (最多 %d 层)。
 		如果你没有装备单手武器和灵晶，但在备用武器组里装备了它们，你会立刻自动切换到那组武器。此技能与心灵利刃不兼容。]], "tformat")
@@ -273,7 +273,7 @@ t([[You point your ghastly finger at a foe affected by Ghastly Wail and send a p
 		If the target dies from the Finger and is of a type you can already absorb it is directly absorbed into your bodies reserve.
 		If you do not have two mindstars equiped, but have them in your off set, you instantly automatically switch. The wild psionic powers are incompatible with the focused nature of psiblades.]], [[用可怕的手指指向受到恐怖嚎叫效果影响的敌人，发送一道灵能脉冲令其直接受死。
 		目标将受到相当于其已损失生命值 %d%% 的精神伤害。
-		对 boss 或者更高阶级的目标伤害最高为 %d。
+		对 Boss 或者更高阶级的目标伤害最高为 %d。
 		如果目标死于死亡一指，且其类型是你已经可以吸收的，则直接吸收到你的身体储备中。
 		如果你没有双持灵晶，但在备用武器组里装备了它们，你会立刻自动切换到那组武器。此技能与心灵利刃不兼容。]], "tformat")
 
@@ -316,7 +316,7 @@ t([[Using both your mind and your arms you propel your two handed weapon to deal
 t("Force Shield", "力场盾", "talent name")
 t([[You create a psionic shield from your weapon that prevents you from ever taking blows that deal more than %d%% of your maximum life and gives you %d%% evasion.
 		In addition, each time you take a melee hit the attacker automatically takes revenge strike that deals %d%% weapon damage as mind damage. (This effect can only happen once per turn)
-		If you do not have a two handed weapon equiped, but have it in your off set, you instantly automatically switch.]], [[你通过武器创造灵能力场盾，每次受到伤害时，伤害不会超过最大生命值 %d%%， 并有 %d%% 的几率闪避攻击。
+		If you do not have a two handed weapon equiped, but have it in your off set, you instantly automatically switch.]], [[你通过武器创造灵能力场盾，每次受到伤害时，伤害不会超过最大生命值 %d%%， 并有 %d%% 的几率躲闪攻击。
 		此外，每次受到近战攻击时，攻击者会受到 %d%% 武器精神伤害的反击，（每回合一次）
 		如果你没有装备双手武器，但在备用武器组里装备了它，你会立刻自动切换到那组武器。]], "tformat")
 t("Unleashed Mind", "心灵释放", "talent name")
@@ -410,7 +410,7 @@ t("#Target# stole a talent!", "#Target#偷取了一个技能！", "_t")
 t("#Target# forgot a talent.", "#Target#忘掉了一个技能。", "_t")
 t("%s can not use %s because it was stolen!", "%s无法使用%s，因为它被偷走了！", "_t")
 t("Writhing Psionic Mass", "扭动灵能团", "_t")
-t("All resists increased by %d%%, chance to be crit reduced by %d%%.", "所有抗性增加 %d%%, 被暴击率减少 %d%%。", "tformat")
+t("All resists increased by %d%%, chance to be crit reduced by %d%%.", "全部抗性增加 %d%%, 被暴击率减少 %d%%。", "tformat")
 t("#Target#'s body writhe in psionic energies!", "#Target#的身体在灵能中扭曲！", "_t")
 t("#Target#'s body looks more at rest.", "#Target#的身体恢复了原状。", "_t")
 t("damage", "伤害", "effect subtype")
@@ -473,7 +473,7 @@ t("%s%s (level %d) [Uses: %s]", "%s%s (等级 %d) [使用次数: %s]", "tformat"
 t(" **ACTIVE**", " **使用中**", "_t")
 t("Life: ", "生命值：", "_t")
 t("#FFD700#Accuracy#FFFFFF#: ", "#FFD700#命中值#FFFFFF#：", "_t")
-t("#0080FF#Defense#FFFFFF#:  ", "#0080FF#闪避值#FFFFFF#：", "_t")
+t("#0080FF#Defense#FFFFFF#:  ", "#0080FF#闪避#FFFFFF#：", "_t")
 t("#FFD700#P. power#FFFFFF#: ", "#FFD700#物理强度#FFFFFF#：", "_t")
 t("#0080FF#P. save#FFFFFF#:  ", "#0080FF#物理豁免#FFFFFF#：", "_t")
 t("#FFD700#S. power#FFFFFF#: ", "#FFD700#法术强度#FFFFFF#：", "_t")

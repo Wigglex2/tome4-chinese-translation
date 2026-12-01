@@ -1,3 +1,4 @@
 source	target	category	domain	source_tag	status	scope	notes	reject
 reload rate	每次装填弹药数	T.TECH.FORMAT	tech	tformat	preferred	core	弓与投石索机制属性；实际增加每次自动装填的弹药数量，并非缩短装填耗时	
 Donator	捐赠者	T.GAME.MISC	tech	_t	preferred	core	聊天徽章与成就名称统一为“捐赠者”；不写作“捐助者”	
+chance	几率	T.GAME.MISC	tech	tformat	preferred	global	机制几率统一用“几率”，不写概率、机率；暴击几率写“暴击率”	
